@@ -14,7 +14,7 @@ export default function AboutUsTestimonials() {
         </p>
         <div className="grid md:grid-cols-2 gap-6">
           {ABOUT_TESTIMONIALS.map((t) => (
-            <figure key={t.name} data-testid="about-us-testimonial" className="bg-[#0f1d32] border border-white/10 rounded-sm p-6 flex flex-col">
+            <figure key={t.name} data-testid="about-us-testimonial" className="bg-[#1c2f4a] border border-white/10 rounded-sm p-6 flex flex-col">
               <div className="flex items-center gap-1 mb-3" aria-label="5 out of 5 stars">
                 <Star className="w-4 h-4 fill-[#f59e0b] text-[#f59e0b]" />
                 <Star className="w-4 h-4 fill-[#f59e0b] text-[#f59e0b]" />

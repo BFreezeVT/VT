@@ -26,7 +26,7 @@ export default function AboutUs() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0f1d32]" data-testid="about-us-page">
+    <div className="min-h-screen bg-[#1c2f4a]" data-testid="about-us-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildOrganizationSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildBreadcrumbSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildWebPageSchema()) }} />

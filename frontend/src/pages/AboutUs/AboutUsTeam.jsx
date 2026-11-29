@@ -3,7 +3,7 @@ import { TEAM_MEMBERS } from "./aboutUsData";
 
 export default function AboutUsTeam() {
   return (
-    <section data-testid="about-us-team" className="py-20 bg-[#0f1d32]">
+    <section data-testid="about-us-team" className="py-20 bg-[#1c2f4a]">
       <div className="max-w-6xl mx-auto px-6">
         <p className="overline text-[#0077B3] mb-4 text-center">Meet the Team</p>
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4 text-center" style={{ fontFamily: "Outfit" }}>

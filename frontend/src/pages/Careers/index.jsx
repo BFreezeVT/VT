@@ -59,7 +59,7 @@ export default function Careers() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0f1d32]" data-testid="careers-page">
+    <div className="min-h-screen bg-[#1c2f4a]" data-testid="careers-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildBreadcrumbSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildWebPageSchema()) }} />
 
@@ -107,7 +107,7 @@ export default function Careers() {
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               {WHY_VERACITY.map((item) => (
-                <div key={item.title} data-testid="careers-why-item" className="bg-[#0f1d32] border border-white/10 rounded-sm p-6">
+                <div key={item.title} data-testid="careers-why-item" className="bg-[#1c2f4a] border border-white/10 rounded-sm p-6">
                   <item.icon className="w-8 h-8 text-[#0077B3] mb-4" />
                   <h3 className="text-lg font-bold text-white mb-2" style={{ fontFamily: "Outfit" }}>{item.title}</h3>
                   <p className="text-sm text-[#94a8be] leading-relaxed">{item.text}</p>
@@ -117,7 +117,7 @@ export default function Careers() {
           </div>
         </section>
 
-        <section data-testid="careers-roles" className="py-20 bg-[#0f1d32]">
+        <section data-testid="careers-roles" className="py-20 bg-[#1c2f4a]">
           <div className="max-w-6xl mx-auto px-6">
             <p className="overline text-[#0077B3] mb-4 text-center">Roles on Our Team</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4 text-center" style={{ fontFamily: "Outfit" }}>
@@ -138,7 +138,7 @@ export default function Careers() {
 
         <section data-testid="careers-openings" className="py-20 bg-white">
           <div className="max-w-3xl mx-auto px-6 text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#0f1d32] mb-4" style={{ fontFamily: "Outfit" }}>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#1c2f4a] mb-4" style={{ fontFamily: "Outfit" }}>
               Available Opportunities
             </h2>
             <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">

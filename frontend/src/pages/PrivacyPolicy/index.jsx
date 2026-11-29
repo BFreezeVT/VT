@@ -97,7 +97,7 @@ export default function PrivacyPolicy() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0f1d32]" data-testid="privacy-policy-page">
+    <div className="min-h-screen bg-[#1c2f4a]" data-testid="privacy-policy-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildBreadcrumbSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(buildWebPageSchema()) }} />
 
@@ -122,7 +122,7 @@ export default function PrivacyPolicy() {
         <section data-testid="privacy-policy-sections" className="py-20 bg-[#0a1628]">
           <div className="max-w-4xl mx-auto px-6 space-y-10">
             {SECTIONS.map((section) => (
-              <article key={section.id} data-testid="privacy-policy-section" className="bg-[#0f1d32] border border-white/10 rounded-sm p-6 sm:p-8">
+              <article key={section.id} data-testid="privacy-policy-section" className="bg-[#1c2f4a] border border-white/10 rounded-sm p-6 sm:p-8">
                 <div className="flex items-start gap-4">
                   <section.icon className="w-7 h-7 text-[#0077B3] shrink-0 mt-1" />
                   <div>
@@ -147,13 +147,13 @@ export default function PrivacyPolicy() {
         <section data-testid="privacy-policy-contact" className="py-20 bg-white">
           <div className="max-w-3xl mx-auto px-6 text-center">
             <Mail className="w-10 h-10 text-[#0077B3] mx-auto mb-4" />
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#0f1d32] mb-4" style={{ fontFamily: "Outfit" }}>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#1c2f4a] mb-4" style={{ fontFamily: "Outfit" }}>
               Questions About This Policy
             </h2>
             <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">
               If you have questions about this privacy policy, or about the personal information we have collected from you, contact us and we will help.
             </p>
-            <p className="text-[#0f1d32] text-base font-semibold mb-1">Veracity Technologies</p>
+            <p className="text-[#1c2f4a] text-base font-semibold mb-1">Veracity Technologies</p>
             <p className="text-[#3a5068] text-base mb-1">5929 Baker Rd, Suite 420, Minnetonka, MN 55345</p>
             <p className="text-[#3a5068] text-base mb-1">
               Phone: <a href="tel:9529417333" className="text-[#0077B3] hover:text-[#00a0e4] font-semibold">(952) 941-7333</a>
