@@ -47,7 +47,7 @@ export default function AboutUsServices() {
         </p>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {SERVICES.map((service) => (
-            <div key={service.title} data-testid="about-us-service" className="bg-[#0f1d32] border border-white/10 rounded-sm p-6">
+            <div key={service.title} data-testid="about-us-service" className="bg-[#1c2f4a] border border-white/10 rounded-sm p-6">
               <service.icon className="w-8 h-8 text-[#0077B3] mb-4" />
               <h3 className="text-lg font-bold text-white mb-2" style={{ fontFamily: "Outfit" }}>{service.title}</h3>
               <p className="text-sm text-[#94a8be] leading-relaxed">{service.body}</p>

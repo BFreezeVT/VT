@@ -90,7 +90,7 @@ export default function DiscoveryCall() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0f1d32]" data-testid="discovery-call-page">
+    <div className="min-h-screen bg-[#1c2f4a]" data-testid="discovery-call-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(breadcrumbSchema) }} />
 

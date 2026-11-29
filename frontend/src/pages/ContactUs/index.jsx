@@ -90,7 +90,7 @@ export default function ContactUs() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0f1d32]" data-testid="contact-us-page">
+    <div className="min-h-screen bg-[#1c2f4a]" data-testid="contact-us-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(breadcrumbSchema) }} />
 
