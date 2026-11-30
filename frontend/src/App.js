@@ -36,6 +36,12 @@ const CybersecurityThatWorks = lazy(() => import("./pages/CybersecurityThatWorks
 const AiriaRequest = lazy(() => import("./pages/AiriaRequest"));
 const ContactUs = lazy(() => import("./pages/ContactUs"));
 const DiscoveryCall = lazy(() => import("./pages/DiscoveryCall"));
+const SOC2Compliance = lazy(() => import("./pages/SOC2Compliance"));
+const PressReleases = lazy(() => import("./pages/PressReleases"));
+const SupportCenter = lazy(() => import("./pages/SupportCenter"));
+const ReferralProgram = lazy(() => import("./pages/ReferralProgram"));
+const ServicesHub = lazy(() => import("./pages/ServicesHub"));
+const IndustriesHub = lazy(() => import("./pages/IndustriesHub"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 // Below-fold homepage sections - each ships in its own chunk instead of bloating the
@@ -204,6 +210,12 @@ function App() {
           <Route path="/airia-request" element={<AiriaRequest />} />
           <Route path="/contact" element={<ContactUs />} />
           <Route path="/discovery-call" element={<DiscoveryCall />} />
+          <Route path="/soc-2-compliance" element={<SOC2Compliance />} />
+          <Route path="/press-releases" element={<PressReleases />} />
+          <Route path="/support-center" element={<SupportCenter />} />
+          <Route path="/referral-program" element={<ReferralProgram />} />
+          <Route path="/services" element={<ServicesHub />} />
+          <Route path="/industries" element={<IndustriesHub />} />
           <Route path="/:aiSlug" element={<AIPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

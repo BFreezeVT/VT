@@ -524,10 +524,7 @@ SOC 2 compliance was once considered the domain of large enterprises and SaaS co
 
 ## What Is SOC 2?
 
-SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA that evaluates an organization's controls related to security, availability, processing integrity, confidentiality, and privacy. There are two types:
-
-- **Type I**: Evaluates the design of controls at a specific point in time
-- **Type II**: Evaluates the operating effectiveness of controls over a period (typically 6-12 months)
+SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA that evaluates an organization's controls related to security, availability, processing integrity, confidentiality, and privacy. The audit can evaluate either the design of controls at a specific point in time or the operating effectiveness of controls over a period (typically 6-12 months).
 
 ## Why Small Businesses Need SOC 2
 
@@ -546,7 +543,7 @@ We evaluate your current environment against SOC 2 Trust Service Criteria. This 
 We implement the missing controls - access management, encryption, monitoring, incident response procedures, vendor management, and more. For most small businesses, this involves configuring existing tools properly rather than buying new ones.
 
 ### Phase 3: Evidence Collection (Weeks 11-16)
-For Type II, we help you collect and organize the evidence auditors need - logs, access reviews, change management records, and policy acknowledgments.
+We help you collect and organize the evidence auditors need - logs, access reviews, change management records, and policy acknowledgments.
 
 ### Phase 4: Audit (Weeks 17-20)
 We coordinate with your auditor, provide all documentation, and handle questions on your behalf.

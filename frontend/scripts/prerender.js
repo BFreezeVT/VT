@@ -237,6 +237,8 @@ async function main() {
     "/it-buyers-guide", "/cyber-security-tip-of-the-week", "/mastering-ai", "/maximizing-ai",
     "/cybersecurity-that-works", "/airia-request",
     "/contact", "/discovery-call",
+    "/soc-2-compliance", "/press-releases", "/support-center", "/referral-program",
+    "/services", "/industries",
   ];
   const citySlugs = extractSlugs("cityData.js").map((s) => `/service-areas/${s}`);
   const industrySlugs = extractSlugs("industryData.js").map((s) => `/industries/${s}`);

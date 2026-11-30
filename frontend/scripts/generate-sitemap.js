@@ -72,6 +72,12 @@ const STATIC_META = {
   "/airia-request": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.8" },
   "/contact": { lastmod: "2026-11-24", changefreq: "monthly", priority: "0.8" },
   "/discovery-call": { lastmod: "2026-11-24", changefreq: "monthly", priority: "0.8" },
+  "/soc-2-compliance": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.8" },
+  "/press-releases": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.8" },
+  "/support-center": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.7" },
+  "/referral-program": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.7" },
+  "/services": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.9" },
+  "/industries": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.9" },
 };
 
 const INDUSTRY_META = { lastmod: "2025-12-01", changefreq: "monthly", priority: "0.9" };

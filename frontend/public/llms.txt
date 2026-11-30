@@ -54,7 +54,7 @@ Facebook: https://www.facebook.com/veracitytech
 
 ### Compliance Management
 - CMMC 2.0 (Levels 1-3) - Cybersecurity Maturity Model Certification for DoD contractors
-- SOC 2 Type I and Type II - System and Organization Controls
+- SOC 2 - System and Organization Controls
 - PCI-DSS - Payment Card Industry Data Security Standard
 - HIPAA - Health Insurance Portability and Accountability Act
 - ISO 27001 - Information Security Management
@@ -110,7 +110,7 @@ Process: Submit form → Scheduled within 1 business day → 3-5 day non-invasiv
 Guarantee: If the audit does not identify at least three actionable improvements, Veracity Technologies will donate $100 to the client's chosen industry charity.
 
 ## Credentials & Affiliations
-- SOC 2 Compliant (Type II)
+- SOC 2 Compliant
 - CMMC Registered Provider
 - ISO 27001 Aligned
 - CompTIA Security+ Certified

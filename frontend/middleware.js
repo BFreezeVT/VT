@@ -37,6 +37,12 @@ const STATIC_ROUTES = new Set([
   "/airia-request",
   "/contact",
   "/discovery-call",
+  "/soc-2-compliance",
+  "/press-releases",
+  "/support-center",
+  "/referral-program",
+  "/services",
+  "/industries",
 ]);
 
 // Single-segment AI landing pages served by the /:aiSlug catch-all route.

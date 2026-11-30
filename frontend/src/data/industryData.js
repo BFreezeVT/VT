@@ -25,10 +25,10 @@ const industryData = [
         desc: "Advisors adopt portfolio tools, AI assistants, and communication apps without IT approval. Each one is an unmonitored data leak. We discover, assess, and govern every application touching your network.",
       },
     ],
-    compliance: ["SOC 2 Type I & II", "PCI-DSS", "SEC/FINRA", "NIST CSF", "GLBA"],
+    compliance: ["SOC 2", "PCI-DSS", "SEC/FINRA", "NIST CSF", "GLBA"],
     software: ["Bloomberg Terminal", "Salesforce Financial Cloud", "Orion", "Black Diamond", "Schwab Advisor Center", "Fidelity WealthCentral"],
     deepDive: [
-      { title: "SOC 2 Compliance for Financial Firms", body: "SOC 2 Type II attestation demonstrates ongoing controls around security, availability, and confidentiality - increasingly required by institutional clients, custodians, and partners before they'll share data or integrate systems. We build and maintain the technical controls, access logging, and evidence collection needed to pass a SOC 2 audit without a last-minute scramble, and map overlapping requirements against SEC/FINRA and GLBA to avoid duplicate work." },
+      { title: "SOC 2 Compliance for Financial Firms", body: "SOC 2 attestation demonstrates ongoing controls around security, availability, and confidentiality - increasingly required by institutional clients, custodians, and partners before they'll share data or integrate systems. We build and maintain the technical controls, access logging, and evidence collection needed to pass a SOC 2 audit without a last-minute scramble, and map overlapping requirements against SEC/FINRA and GLBA to avoid duplicate work." },
       { title: "Vendor & Third-Party Risk Management", body: "Financial firms depend on dozens of vendors - custodians, portfolio management platforms, CRM providers - each representing a potential point of compromise. We maintain vendor risk assessments, monitor for fourth-party exposure, and ensure every integration meets the same security bar as your internal systems, satisfying the vendor due diligence documentation regulators now expect during examinations." },
       { title: "AI Governance for Advisory Firms", body: "Advisors are adopting AI tools for research, communications, and portfolio analysis faster than compliance teams can review them. We help financial firms build an AI governance framework - an approved tools list, data classification rules for client PII, and audit logging - so AI adoption accelerates productivity without creating an unmonitored compliance gap." },
       { title: "Business Continuity for Trading Operations", body: "A financial firm's continuity plan has to account for market-hours-sensitive operations: a four-hour outage during trading hours carries very different stakes than the same outage overnight. We build recovery time objectives around your actual trading and settlement windows, with tested failover for the systems that can't afford to be down when markets are open." },
@@ -152,7 +152,7 @@ const industryData = [
         desc: "Most high-compliance organizations face multiple simultaneous frameworks - CMMC + NIST 800-171 + DFARS, or HIPAA + SOC 2 + state privacy laws. We map controls across frameworks to eliminate duplicate work, reduce audit fatigue, and maintain a single source of truth for your compliance posture.",
       },
     ],
-    compliance: ["CMMC 2.0 (Level 1-3)", "NIST 800-171", "HIPAA", "ITAR / EAR", "FedRAMP", "SOC 2 Type II", "DFARS 252.204-7012", "State Privacy Laws"],
+    compliance: ["CMMC 2.0 (Level 1-3)", "NIST 800-171", "HIPAA", "ITAR / EAR", "FedRAMP", "SOC 2", "DFARS 252.204-7012", "State Privacy Laws"],
     software: ["Microsoft GCC High", "Azure Government", "Varonis", "Splunk", "CrowdStrike", "Tenable.io", "ServiceNow GRC"],
     deepDive: [
       { title: "PCI-DSS for Regulated Payment Processing", body: "Organizations handling cardholder data - even indirectly, through a payment processor integration - fall under PCI-DSS requirements covering network segmentation, encryption, and access control for anything touching payment data. We scope your cardholder data environment (CDE), implement the required segmentation and monitoring, and maintain the documentation needed for your Self-Assessment Questionnaire (SAQ) or QSA audit." },

@@ -35,7 +35,7 @@ const services = [
     icon: FileCheck,
     title: "Compliance Services",
     outcome: "Reducing exposure while supporting growth.",
-    features: ["SOC 2 Type I & II", "CMMC / NIST 800-171", "HIPAA / PCI-DSS", "Audit preparation and evidence", "Continuous compliance monitoring"],
+    features: ["SOC 2", "CMMC / NIST 800-171", "HIPAA / PCI-DSS", "Audit preparation and evidence", "Continuous compliance monitoring"],
     link: "/services/compliance-services",
   },
 ];
