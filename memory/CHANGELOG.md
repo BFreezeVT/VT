@@ -1,4 +1,4 @@
-# Changelog — Veracity Technologies Website
+# Changelog , Veracity Technologies Website
 
 Full session-by-session implementation log. See `/app/memory/PRD.md` for the original problem
 statement and architecture, `/app/memory/ROADMAP.md` for pending/backlog items.
@@ -8,17 +8,17 @@ statement and architecture, `/app/memory/ROADMAP.md` for pending/backlog items.
 - Homepage with 15+ sections, scroll-based gradient (useScrollGradient hook in App.js)
 - 45 city landing pages (`/service-areas/:citySlug`), 4 industry pages
   (`/industries/:industrySlug`)
-- 141 migrated blog posts (`/resources`, `/resources/:slug`) — excerpt-only content (P1 backlog)
+- 141 migrated blog posts (`/resources`, `/resources/:slug`) , excerpt-only content (P1 backlog)
 - Cyber Risk Scorecard tool (`/cyber-risk-scorecard`) and Human Risk Simulation game (homepage)
 - 190+ JSON-LD schema blocks, `llms.txt`, 71-URL sitemap targeting veracitytechmn.com
 - 6 lead capture points wired to `/api/leads` + SMTP notifications to bmf.veracitytech@gmail.com
 - GA4 tag `G-3B8WSZ3G58`
 
-### Session 2 (Feb 2026 — this fork) — SEO/AEO/GEO content architecture update
+### Session 2 (Feb 2026 , this fork) , SEO/AEO/GEO content architecture update
 Per user's detailed spec (update-in-place, not overhaul):
 - **Homepage reorder**: Hero → new Trust Indicators strip → Business Technology Assessment
   (moved from position ~15 to position 3) → Core Services → ...rest unchanged → FAQ
-- **Hero**: CTA order swapped — primary "Schedule a Strategy Discussion" (tel link), secondary
+- **Hero**: CTA order swapped , primary "Schedule a Strategy Discussion" (tel link), secondary
   "Take the Business Technology Assessment" (scroll); subheadline copy updated
 - **New pillar page** `/business-technology-assessment`: 12 assessment areas, Technology
   Maturity comparison table, 8 AEO direct-answer boxes, embedded assessment tool, links to all
@@ -27,12 +27,12 @@ Per user's detailed spec (update-in-place, not overhaul):
   `/ai-readiness-assessment`, `/ai-governance`, `/ai-risk-assessment`, `/ai-security-assessment`,
   `/microsoft-copilot-readiness`, `/ai-policy-development`, `/ai-data-governance`,
   `/shadow-ai-risk-assessment`, `/ai-automation-consulting`, `/ai-adoption-strategy`,
-  `/responsible-ai-consulting` — each with AEO answer box, framework/checklist, FAQ schema,
+  `/responsible-ai-consulting` , each with AEO answer box, framework/checklist, FAQ schema,
   funnels to BTA. Routed via catch-all `/:aiSlug` (falls back to NotFound for invalid slugs).
 - **Industry pages**: added mid-page "AI Readiness" CTA section (industry-specific AI page
   links) + bottom CTA, both → `/business-technology-assessment`. Added `aiLinks` field to
   `industryData.js` per industry.
-- **City pages** (all 45, centrally implemented — no per-city data edits): new Technology
+- **City pages** (all 45, centrally implemented , no per-city data edits): new Technology
   Maturity comparison table section, contextual links block with rotating anchor text (3 BTA
   anchors + 1 relevant industry + 2 AI page links, deterministic via `contentLinks.js` hashing),
   2 extra FAQPage schema Q&As (AI readiness related)
@@ -43,9 +43,9 @@ Per user's detailed spec (update-in-place, not overhaul):
 - **sitemap.xml / llms.txt**: updated with 12 new URLs and new BTA/AI cluster reference section
 - Fixed a contrast regression introduced by moving TrustIndicators/FreeAuditOffer higher up the
   scroll gradient (gave both solid dark `#0f1d32` backgrounds instead of `bg-transparent`)
-- Tested via `testing_agent_v4_fork` (iteration_13.json) — 100% pass, zero bugs found
+- Tested via `testing_agent_v4_fork` (iteration_13.json) , 100% pass, zero bugs found
 
-### Session 3 (Feb 2026) — Code quality/security hardening pass
+### Session 3 (Feb 2026) , Code quality/security hardening pass
 Third-party static analysis flagged 23 XSS/dangerouslySetInnerHTML instances, 17 React hook
 dependency warnings, 44 array-index-key instances, silent error handling, missing useMemo, large
 component sizes, and 26.7% backend type-hint coverage. After investigation, most findings were
@@ -53,30 +53,30 @@ false positives for this codebase's actual patterns/data-scale; applied only gen
 - **XSS**: Installed DOMPurify. Sanitized the only 3 real content-rendering `dangerouslySetInnerHTML`
   calls (`BlogPost.jsx` `formatInline()`, whitelisted to `<strong>`/`<em>`). The other 20 flagged
   instances are JSON-LD `<script type="application/ld+json">` schema tags (static, developer-authored,
-  inert to the browser) — intentionally left untouched since DOMPurify would corrupt valid JSON with
+  inert to the browser) , intentionally left untouched since DOMPurify would corrupt valid JSON with
   zero security benefit.
 - **Hook dependencies**: Reviewed all 7 flagged locations individually (`CyberGame.jsx`, `App.js`,
-  `Navigation.jsx`, `HeroSection.jsx`, `BlogPost.jsx`, `BlogIndex.jsx`) — all were false positives
+  `Navigation.jsx`, `HeroSection.jsx`, `BlogPost.jsx`, `BlogIndex.jsx`) , all were false positives
   (module-level constants, refs, or stable setState functions incorrectly flagged as missing deps).
   No changes made to avoid pure churn/risk.
 - **Silent error handling**: Added `console.error`/`console.warn` logging to previously-silent
   `catch` blocks in `CyberGame.jsx` (lead submit, localStorage) and `CyberRiskScorecard.jsx`
-  (booking, email report) — visibility only, no behavior change.
+  (booking, email report) , visibility only, no behavior change.
 - **Array-index-keys**: Swapped `key={i}` → natural stable value where genuinely available and
   static-array risk was real (`FAQSection.jsx` → `faq.q`, `CoreServices.jsx` → feature text/`item.label`,
   `CaseStudy.jsx` → `t.company`, `ServiceAreaPage.jsx` → industry/neighborhood string,
   `CyberRiskScorecard.jsx` → `q.id`/rec text). Left decorative/already-correct instances (e.g. star
   ratings, city/blog lists already keyed by slug) untouched.
-- **useMemo**: Skipped — flagged filter/map operations run on arrays of 4-45 items, not a real
+- **useMemo**: Skipped , flagged filter/map operations run on arrays of 4-45 items, not a real
   performance concern; would add complexity for zero benefit.
 - **Component decomposition / backend full type-hint coverage**: Deferred as separate, larger
-  initiatives — added safe additive return-type hints to all `server.py` route handlers (no logic
+  initiatives , added safe additive return-type hints to all `server.py` route handlers (no logic
   change) but did not split the 5 large-but-working React components, given regression risk on a
   live production site without dedicated refactor testing budget.
-- Tested via `testing_agent_v4_fork` (iteration_14.json) — 100% pass, zero regressions. New
+- Tested via `testing_agent_v4_fork` (iteration_14.json) , 100% pass, zero regressions. New
   regression test file added: `/app/backend/tests/test_leads_blog_regression.py`
 
-### Session 4 (Feb 2026) — Code quality hardening, round 2
+### Session 4 (Feb 2026) , Code quality hardening, round 2
 Same static analysis tool re-scanned and surfaced additional array-index-key locations not
 covered in round 1, plus repeated flags on items already resolved/assessed as false positives.
 - **Array-index-keys**: Fixed 14 more instances with genuinely-available stable keys:
@@ -84,29 +84,29 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   `ServiceAreaPage.jsx` (3 more: svc.title/t.company/anchor text), `IndustryPage.jsx`
   (4: ch.title/compliance string/software string/link.slug), `BusinessReality.jsx` (1: stat.label)
 - **Backend complexity**: Extracted `send_lead_notification`'s email-body construction into 3 pure
-  helper functions (`_resolve_lead_source`, `_build_lead_text_body`, `_build_lead_html_body`) —
+  helper functions (`_resolve_lead_source`, `_build_lead_text_body`, `_build_lead_html_body`) ,
   zero logic change, verified via live email-send test.
 - **Re-confirmed false positives** (no change needed, doubly verified across 2 rounds): all 20
-  JSON-LD `dangerouslySetInnerHTML` "XSS" flags (static SEO schema, not user content — the 3 real
+  JSON-LD `dangerouslySetInnerHTML` "XSS" flags (static SEO schema, not user content , the 3 real
   ones in BlogPost.jsx remain sanitized via DOMPurify from round 1); all hook-dependency flags
-  including 2 new files this round (`EbookPopup.jsx`, `BusinessReality.jsx`) — confirmed using
-  local variables/browser globals/refs, not real stale closures; `useMemo` flags — arrays are
+  including 2 new files this round (`EbookPopup.jsx`, `BusinessReality.jsx`) , confirmed using
+  local variables/browser globals/refs, not real stale closures; `useMemo` flags , arrays are
   4-45 items, not a real perf concern.
-- Tested via `testing_agent_v4_fork` (iteration_15.json) — 100% pass, zero regressions, zero
+- Tested via `testing_agent_v4_fork` (iteration_15.json) , 100% pass, zero regressions, zero
   React duplicate-key console warnings.
 - **Open decision (asked user)**: whether to proceed with the repeatedly-flagged large component
-  decomposition (CyberGame, CyberRiskScorecard, ServiceAreaPage, IndustryPage — 300-460 lines
+  decomposition (CyberGame, CyberRiskScorecard, ServiceAreaPage, IndustryPage , 300-460 lines
   each) given real regression risk vs. a static-analysis line-count/complexity metric with no
   associated functional bug.
 
-### Session 5 (Feb 2026) — Blog content migration completion + component refactor
+### Session 5 (Feb 2026) , Blog content migration completion + component refactor
 - **Blog content migration COMPLETE**: All 131 blog posts in `blog_data.py` now have full
   substantive article content (1500-2700 chars each, `## Heading` markdown format matching
   existing style), replacing thin excerpts. Content for the final 52 posts (picked up from
   post 64/131 handoff point) tailored toward Financial Services, Commercial Construction, and
   Manufacturing decision-makers in Minneapolis-St. Paul, MN per user's explicit direction
   ("AEO/SEO/GEO searchability trumps tone"). Verified via Python script (0 missing, min content
-  length 1584 chars, all unique slugs) + `testing_agent_v4` (iteration_16.json) — 100% pass.
+  length 1584 chars, all unique slugs) + `testing_agent_v4` (iteration_16.json) , 100% pass.
 - **Component decomposition** (previously deferred "open decision" from Session 4, user approved
   proceeding): split all 4 large flagged components into smaller sub-components with extracted
   data/lib files, with zero behavior/visual change:
@@ -120,13 +120,13 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   - `pages/IndustryPage.jsx` (426 lines) → `pages/IndustryPage/{index,IndustryHero,
     IndustryChallenges,IndustryComplianceSoftware,IndustryAICTA,IndustryTestimonials,
     IndustryFormSection}.jsx` + `data/industryTestimonials.js` + `lib/industryStructuredData.js`
-  - Reviewed all `useEffect`/`useCallback` hook dependency arrays codebase-wide — all complete,
+  - Reviewed all `useEffect`/`useCallback` hook dependency arrays codebase-wide , all complete,
     no missing-deps bugs found (no `eslint-disable` comments anywhere in the codebase either)
-  - Tested via `testing_agent_v4` (iteration_17.json) — 100% pass, zero regressions across
+  - Tested via `testing_agent_v4` (iteration_17.json) , 100% pass, zero regressions across
     CyberGame flow, Scorecard flow, 3 city pages, all 4 industry pages, JSON-LD schema output
 - **Perf fix** (flagged by testing agent as minor, pre-existing): `POST /api/leads` was
   synchronously sending SMTP email in the request handler (3-8s response latency on every lead
-  form across the site). Moved to FastAPI `BackgroundTasks` — response now ~0.2s, email still
+  form across the site). Moved to FastAPI `BackgroundTasks` , response now ~0.2s, email still
   sends reliably ~3s later in the background. Verified via curl timing + backend log confirmation.
 - **Related Articles carousel** (user-requested enhancement): replaced the old static 3-post,
   no-category-logic "Related Articles" grid in `BlogPost.jsx` (which also had a broken
@@ -134,32 +134,32 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   built on the existing shadcn/embla `Carousel` component. Prioritizes same-category articles
   first (falls back to other categories to fill up to 8 cards), dynamic "More on {Category}"
   heading, prev/next arrow navigation, responsive (1 card mobile / 2-3 desktop). Tested via
-  `testing_agent_v4` (iteration_18.json) — 100% pass across 4 categories, zero bugs.
+  `testing_agent_v4` (iteration_18.json) , 100% pass across 4 categories, zero bugs.
 
-### Session 7 (Feb 2026) — Security audit fix batch
+### Session 7 (Feb 2026) , Security audit fix batch
 - **Full security audit** requested by user, all 3 findings fixed ("Fix everything"):
-  - **MEDIUM**: Email/header injection risk — raw user-submitted form fields (company,
+  - **MEDIUM**: Email/header injection risk , raw user-submitted form fields (company,
     situation description, etc.) were interpolated unescaped into the internal lead
     notification HTML email, letting a submitted form value inject markup into the email
     your staff opens. Fixed with `html.escape()` on every user-controlled field in
     `_build_lead_html_body()`, plus `_sanitize_header_value()` stripping CR/LF from the
     email Subject line (header injection prevention).
-  - **MEDIUM**: No rate limiting on public `POST /api/leads` — added `check_lead_rate_limit()`
+  - **MEDIUM**: No rate limiting on public `POST /api/leads` , added `check_lead_rate_limit()`
     dependency (5 submissions per IP per hour, tracked in a new `lead_submission_log`
     MongoDB collection with a TTL index auto-created on startup so it never grows unbounded).
     Uses `X-Forwarded-For` with fallback to `request.client.host`.
   - **LOW**: Removed unused, unauthenticated leftover `GET`/`POST /api/status` scaffolding
     endpoints and their `StatusCheck`/`StatusCheckCreate` models entirely (confirmed unused
     anywhere in the frontend before removal).
-  - Tested via `testing_agent_v4` (iteration_21.json) — 100% pass (8/8 backend, 5/5 frontend
+  - Tested via `testing_agent_v4` (iteration_21.json) , 100% pass (8/8 backend, 5/5 frontend
     smoke flows), test artifacts self-cleaned by testing agent.
   - Noted but NOT fixed (pre-existing, out of scope, non-blocking): an e-book download modal
     on the homepage can intermittently overlay/block interaction with lower sections
-    including the Human Risk Simulation game — flagged for a future UX pass if desired.
+    including the Human Risk Simulation game , flagged for a future UX pass if desired.
 
-### Session 8 (Feb 2026) — New AI ROI Calculator SEO landing page
+### Session 8 (Feb 2026) , New AI ROI Calculator SEO landing page
 - **New page `/ai-roi-preview`** (user-requested SEO landing page):
-  - `pages/AIROIPreview/{index,ROICalculator,ROIContent}.jsx` — client-side only, no backend calls
+  - `pages/AIROIPreview/{index,ROICalculator,ROIContent}.jsx` , client-side only, no backend calls
   - Interactive sample calculator: Team Size slider (1-150, default 20) + Manual Hours per
     employee per week slider (1-25, default 8), using shadcn `Slider`. Live calc using
     transparent industry-average assumptions (avg $38/hr fully-loaded labor cost, 45% average
@@ -175,7 +175,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
     (`footer-link-roi-calculator`), route in `App.js`, and `sitemap.xml`
   - Styled consistent with existing assessment/tool pages (dark `#0f1d32`, `#0077B3` accent,
     Outfit headings, `grid-border-card`)
-  - Tested via `testing_agent_v4` (iteration_22.json) — 100% pass: sliders work via both keyboard
+  - Tested via `testing_agent_v4` (iteration_22.json) , 100% pass: sliders work via both keyboard
     and mouse drag, results recalculate live, CTAs/copy/meta tags exact match, nav/footer/sitemap
     regression clean, no console errors.
 
@@ -853,7 +853,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 
 ## Backlog / Next Tasks
 
-### Session 21 (Feb 2026) — AI page FAQ/CTA heading capitalization fix
+### Session 21 (Feb 2026) , AI page FAQ/CTA heading capitalization fix
 - Fixed the lowercase, slug-derived heading bug the testing agent flagged:
   `AIPageFAQ.jsx`/`AIPageCTA.jsx` called `.toLowerCase()` on `page.name` (e.g. "AI Readiness
   Assessment"), which incorrectly lowercased the "AI" prefix too ("ai readiness assessment").
@@ -868,7 +868,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 - Search Console Recheck remains a manual action on the user's end (Google Search Console
   dashboard) - not something fixable from this codebase.
 
-### Session 20 (Feb 2026) — Structural refactors executed (behavior-preserving, zero regressions)
+### Session 20 (Feb 2026) , Structural refactors executed (behavior-preserving, zero regressions)
 - User approved executing the "structural refactor" items from the earlier code-quality report
   after production deployment. All 7 items completed as pure reorganization - no functional or
   visual changes intended or found:
@@ -908,7 +908,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   questions about ai readiness assessment") rather than title-cased - not touched this session,
   candidate for a future polish pass if desired.
 
-### Session 19 (Feb 2026) — Code quality report review (mostly false positives, 13 real key fixes applied)
+### Session 19 (Feb 2026) , Code quality report review (mostly false positives, 13 real key fixes applied)
 - Reviewed an external code-quality report against actual code before changing anything (per
   user's approval of "safe fixes only, skip structural refactors"). Findings:
   - **XSS via `dangerouslySetInnerHTML` (20 flagged instances, 0 real issues)**: 17/20 are
@@ -944,7 +944,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 - Verified: frontend compiles clean, homepage/BTA/Scorecard screenshot smoke-tested (12-Areas
   grid, trust indicators render correctly with new keys), full backend suite still 54/54.
 
-### Session 18 (Feb 2026) — GitHub Actions CI wired up + hardcoded-secret cleanup
+### Session 18 (Feb 2026) , GitHub Actions CI wired up + hardcoded-secret cleanup
 - **Added `.github/workflows/backend-tests.yml`**: runs the full 54-test backend pytest suite
   automatically on every push/PR (user confirmed the repo is already linked to GitHub via
   "Save to GitHub"). Spins up a real MongoDB service container + a real running FastAPI
@@ -968,7 +968,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   confirmation run, 54/54 pass again. Test artifacts and simulation databases cleaned up after
   each run.
 
-### Session 17 (Feb 2026) — Test suite cleanup: stale slugs + cross-file quota isolation
+### Session 17 (Feb 2026) , Test suite cleanup: stale slugs + cross-file quota isolation
 - **Fixed 2 stale blog-slug tests**: `test_stats_and_blog.py` was still targeting
   `what-is-soc-2-compliance`/`what-is-cmmc-compliance`, the duplicate posts that were
   intentionally deleted back in Session 12 when their "In plain terms:" openers were merged
@@ -988,7 +988,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 - **Verified**: full `pytest tests/` run (54 tests, all 6 files) now passes 100% end-to-end,
   confirmed twice in a row with zero manual state pre-clearing between runs.
 
-### Session 16 (Feb 2026) — Security audit + fix (mail-relay abuse vector)
+### Session 16 (Feb 2026) , Security audit + fix (mail-relay abuse vector)
 - **Full security audit requested by user** (`security_audit_agent`) on the codebase deployed to
   Preview. Result: **FAIL - ACTION REQUIRED**, 1 HIGH finding, rest hardening-level.
 - **[HIGH] Fixed - SEC-001, spoofable rate limit turned `/api/reports/email` into an open mail
@@ -1026,7 +1026,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   their comprehensive counterparts back in Session 12 - test files were never updated to match.
   Neither is a regression from this session; flagged for a future test-suite cleanup pass if desired.
 
-### Session 15 (Feb 2026) — Industry insight blurb brought to Cyber Risk Scorecard
+### Session 15 (Feb 2026) , Industry insight blurb brought to Cyber Risk Scorecard
 - Moved `INDUSTRY_INSIGHTS` (the one-line "why this matters" note per industry) from
   `FreeAuditOffer.jsx` into the shared `lib/roiCalculator.js` alongside `INDUSTRY_OPTIONS` /
   `INDUSTRY_HOURLY_RATES` - single source of truth now used by both tools.
@@ -1035,7 +1035,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   consistency with the Assessment. Verified via Playwright `wait_for_selector` after clicking
   "Construction" on the scorecard's industry step.
 
-### Session 14 (Feb 2026) — Follow-up lead alerts + industry insight blurb
+### Session 14 (Feb 2026) , Follow-up lead alerts + industry insight blurb
 - **Follow-Up Lead Alerts**: Cyber Risk Scorecard "Yes, follow up with me" leads (`source_page ==
   "cyber-risk-scorecard-followup"`) now get a distinct email subject line ("Follow-Up Requested:
   {company or name}") instead of the generic "New Audit Lead: {company}" - new
@@ -1047,23 +1047,23 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   generic fallback for Other), via a new `INDUSTRY_INSIGHTS` map. Verified rendering via
   Playwright `wait_for_selector` after selecting an industry option.
 
-### Session 13 (Feb 2026) — Assessment flow reorder + Cyber Scorecard industry-aware ROI + calendar removal
+### Session 13 (Feb 2026) , Assessment flow reorder + Cyber Scorecard industry-aware ROI + calendar removal
 - **Fixed a build-breaking bug inherited from the previous session**: `FreeAuditOffer.jsx` had an
   unclosed `getSteps(answers)` function (missing closing brace) and the function was never invoked
-  (component still referenced an undefined `steps` variable) — frontend failed to compile entirely.
+  (component still referenced an undefined `steps` variable) , frontend failed to compile entirely.
   Fixed the brace, added `const steps = getSteps(answers);` in the component body.
 - **Assessment flow reorder** (`FreeAuditOffer.jsx`): Business Context step now asks Industry
-  question FIRST, Team Size SECOND, in that fixed order — matches the user's required flow.
+  question FIRST, Team Size SECOND, in that fixed order , matches the user's required flow.
   Selecting "Other" reveals a custom industry text input (`other-industry-input`); Next stays
   disabled until it's filled. Trimmed `INDUSTRY_SPECIFIC_QUESTIONS` from 5 industries down to the
-  3 confirmed core verticals only (Financial Services, Construction, Manufacturing) — Healthcare
+  3 confirmed core verticals only (Financial Services, Construction, Manufacturing) , Healthcare
   and Professional Services now correctly skip straight to the universal questions with no
   tailored follow-up, per user's explicit choice.
 - **Shared `INDUSTRY_OPTIONS` constant**: moved the industry name list into `lib/roiCalculator.js`
   (single source of truth, also exports `INDUSTRY_HOURLY_RATES`) so both the Assessment and the
   new Cyber Scorecard industry selector stay in sync.
-- **Cyber Risk Scorecard — new Industry step**: new `pages/CyberRiskScorecard/ScorecardIndustryStep.jsx`
-  inserted as a new `stage: "industry"` between the hero and the (unchanged) 12-question quiz —
+- **Cyber Risk Scorecard , new Industry step**: new `pages/CyberRiskScorecard/ScorecardIndustryStep.jsx`
+  inserted as a new `stage: "industry"` between the hero and the (unchanged) 12-question quiz ,
   same 6 industry options + Other custom text field. Selected industry now drives the ROI hourly
   rate via `scorecardRoiCalculator.js`'s `calculateScorecardROI(pct, teamSize, manualHours, hourlyRate)`
   (4th param added, defaults to `DEFAULT_HOURLY_LABOR_COST` for safety), threaded through
@@ -1072,28 +1072,28 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 - **Removed the calendar/time-slot booking UI entirely** (user-requested simplification):
   deleted the old "Let's Walk Through This Together" day/time picker section, the unused
   `timeSlots` export from `cyberRiskScorecardData.js`, and all related `booked`/`bookSlot`/
-  `selectedSlot`/`bookingError` state. Replaced with a simple Yes/No question — "Would you like
-  someone from Veracity to follow up with you about these results?" — Yes reveals a lightweight
+  `selectedSlot`/`bookingError` state. Replaced with a simple Yes/No question , "Would you like
+  someone from Veracity to follow up with you about these results?" , Yes reveals a lightweight
   contact form (name/email/phone/company) that posts a real lead (`source_page:
   "cyber-risk-scorecard-followup"`) and shows a confirmation state; No shows a polite decline
   message with no form. The existing separate "Email me my full report" flow is untouched.
 - The 12 existing Cyber Risk Scorecard questions (`data/cyberRiskScorecardData.js`) are byte-for-byte
   unchanged, per user's explicit constraint.
-- Tested via `testing_agent_v4` (iteration_27.json) — 100% pass, zero bugs. Verified live
+- Tested via `testing_agent_v4` (iteration_27.json) , 100% pass, zero bugs. Verified live
   differential ROI math (Construction $955/mo vs Financial Services $1023/mo, identical
   team-size/manual-hours inputs, ratio exactly matches the $42/$45 rate difference). Test leads
   (TestCo, TestCo2, test@example.com, followup@example.com) cleaned from the `leads` collection
   after testing.
 
-### Session 12 (Feb 2026) — Content dedup fix, industry ROI, PDF export parity, real email delivery
+### Session 12 (Feb 2026) , Content dedup fix, industry ROI, PDF export parity, real email delivery
 - **Content audit + fixed a self-introduced duplication bug**: discovered that "soc-2-compliance-guide-small-business" and "cmmc-compliance-guide-defense-contractors" (comprehensive guides) already existed in `server.py`'s BLOG_POSTS before Session 9 mistakenly assumed they were broken sitemap links and created shorter duplicate posts (`what-is-soc-2-compliance`, `what-is-cmmc-compliance`). Fixed by merging the "In plain terms:" plain-language opener into the original comprehensive posts, deleting the duplicates, and repointing all links (TrustIndicators, Compliance, sitemap.xml) to the originals. Also confirmed the `BlogPost.jsx` heading+list render fix (Session 11) resolved all 7 affected posts site-wide.
 - **Industry-based ROI**: `lib/roiCalculator.js` now uses an `INDUSTRY_HOURLY_RATES` map (Construction $42, Financial Services $45, Manufacturing $38, Healthcare $40, Professional Services $48) keyed off the assessment's existing `industry` answer, instead of a flat $38/hr - verified with a live differential test producing genuinely different $ outputs per industry.
 - **Scorecard PDF export parity**: extracted shared `lib/pdfReportHelpers.js` (branded header/score-block/ROI-block/list-section/footer) used by both `generateAssessmentPDF.js` and the new `generateScorecardPDF.js`, so the Cyber Risk Scorecard now has the same "Download Executive ROI & Readiness Report" capability as the Assessment.
 - **Real email delivery for both PDF reports**: new `POST /api/reports/email` backend endpoint (EmailStr validation, base64 PDF attachment via MIMEApplication, shares the existing `check_lead_rate_limit` guard with `/leads`) - wired into a new "Email Me This Report" button on the Assessment results, and into the Cyber Risk Scorecard's pre-existing "Email me my full report" flow, which previously only captured a lead without actually sending anything (now genuinely emails a PDF attachment).
-- Tested via `testing_agent_v4` (iteration_26.json) — 100% backend (4/4 pytest) and 100% frontend,
+- Tested via `testing_agent_v4` (iteration_26.json) , 100% backend (4/4 pytest) and 100% frontend,
   zero bugs; confirmed real SMTP delivery and real shared rate-limiting end-to-end.
 
-### Session 11 (Feb 2026) — Dynamic assessment ROI, executive PDF report, content render bug fix
+### Session 11 (Feb 2026) , Dynamic assessment ROI, executive PDF report, content render bug fix
 - **Assessment ROI integration**: `FreeAuditOffer.jsx`'s "Operational Efficiency" step gained a new
   unscored follow-up question ("weekly_manual_hours" - hours/week/person on manual tasks) that
   feeds `lib/roiCalculator.js` (`calculateAssessmentROI`) alongside the existing `team_size`
@@ -1120,7 +1120,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
   pre-existing posts with the same authoring pattern) - fixed by splitting the first line off as
   the heading and recursively rendering the remainder. Verified fixed on the HIPAA post and
   confirmed no regression on an already-correct post (CMMC).
-- Tested via `testing_agent_v4` (iteration_25.json) — 100% frontend, zero bugs; dynamic ROI
+- Tested via `testing_agent_v4` (iteration_25.json) , 100% frontend, zero bugs; dynamic ROI
   verified with two contrasting answer sets producing correctly scaled results; PDF download
   verified as a real, non-empty file.
 
@@ -1128,7 +1128,7 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 - **Real contrast/functionality bug fixed**: `IndustryFormSection.jsx` had a `bg-white` section
   wrapping a dark-themed card design with `text-white` labels/headings (invisible), AND both
   `IndustryFormSection.jsx` and `CityFormSection.jsx` had lead-capture `Input` fields with literal
-  `bg-white ... text-white` (typed text was invisible on every industry/city page form — a real
+  `bg-white ... text-white` (typed text was invisible on every industry/city page form , a real
   conversion-impacting bug, not just cosmetic). Fixed section bg to `bg-[#0f1d32]` and Input bg to
   `bg-white/5` across both files, matching the working pattern used elsewhere on the site.
 - **Compliance section expanded to 6 linked cards**: added a new HIPAA Compliance card (previously
@@ -1139,60 +1139,60 @@ covered in round 1, plus repeated flags on items already resolved/assessed as fa
 - **Combined Cyber Risk Scorecard + ROI Calculator** (user-requested, replacing a separate
   "promote ROI calculator" idea): `pages/CyberRiskScorecard/ScorecardROI.jsx` is a new section
   rendered directly in the scorecard results flow (between Top Risks/Recommendations and the
-  booking calendar) — completing the 12-question quiz now shows BOTH the risk score AND a sample
+  booking calendar) , completing the 12-question quiz now shows BOTH the risk score AND a sample
   ROI estimate (2 sliders: Team Size, Manual Hours) where the automation-efficiency assumption
   scales with the user's own risk score (`0.35 + risk% × 0.25`), directly tying "higher risk =
   more to gain from fixing it." CTA scrolls down to the existing booking section and reinforces
   Veracity as "Minnesota's premier managed IT partner for growing businesses." Added a light
   cross-link from `/ai-roi-preview` to `/cyber-risk-scorecard`.
-- Tested via `testing_agent_v4` (iteration_24.json) — 100% frontend, zero bugs, confirmed via
+- Tested via `testing_agent_v4` (iteration_24.json) , 100% frontend, zero bugs, confirmed via
   actual typing into form fields and full quiz completion.
 
-### Session 6 (Feb 2026) — Code review + fixes, related articles carousel
+### Session 6 (Feb 2026) , Code review + fixes, related articles carousel
 - **Related Articles carousel** (user-requested): replaced static 3-post "Related Articles" grid
   in `BlogPost.jsx` with `sections/RelatedArticlesCarousel.jsx` (shadcn/embla Carousel),
-  prioritizing same-category articles. Tested via `testing_agent_v4` (iteration_18.json) — 100%
+  prioritizing same-category articles. Tested via `testing_agent_v4` (iteration_18.json) , 100%
   pass across 4 categories.
-- **Production bug fix — Google Search Console VideoObject error**: user uploaded a GSC "Videos
+- **Production bug fix , Google Search Console VideoObject error**: user uploaded a GSC "Videos
   Issue" report flagging invalid `uploadDate` on a global `VideoObject` JSON-LD block in
   `frontend/public/index.html` (present on every page). Root cause: the VideoObject didn't
   describe real video content (contentUrl was just a YouTube channel link, no actual video
-  exists on the site) — removed the block entirely rather than patching the date. Tested via
-  `testing_agent_v4` (iteration_19.json) — 100% pass. **Requires redeploy to reach production.**
+  exists on the site) , removed the block entirely rather than patching the date. Tested via
+  `testing_agent_v4` (iteration_19.json) , 100% pass. **Requires redeploy to reach production.**
 - **Full code review + fix batch** (user said "fix everything"):
   - **HIGH**: `GET /api/leads` and `GET /api/leads/count` had zero auth, exposing all captured
     lead PII to anyone. Secured with a simple `X-Admin-Key` header (APIKeyHeader +
     `hmac.compare_digest`), stored in `backend/.env` as `ADMIN_API_KEY`. `POST /api/leads`
     (public form submission) intentionally remains unauthenticated. User confirmed they only
-    need Gmail email notifications for leads, not a dashboard — no login UI was built.
+    need Gmail email notifications for leads, not a dashboard , no login UI was built.
   - **MEDIUM**: added `timeout=10` to the SMTP connection; fixed CORS `allow_credentials` from
     `True` to `False` (app uses no cookies anywhere, so `*` + credentials was an invalid,
     ineffective combo); fixed all 4 lead-capture flows (city/industry forms, Cyber Risk
     Scorecard booking + email report, Human Risk Simulation game email form, Business
     Technology Assessment) that were showing a fake "success" state even when the backend save
-    failed — now show a proper error banner and keep `submitted=false` on failure via a shared
+    failed , now show a proper error banner and keep `submitted=false` on failure via a shared
     `error` state in `hooks/useLeadSubmit.js` and equivalent local state in the 3 other flows.
   - **MEDIUM (SEO/structured data)**: removed self-authored `aggregateRating`/`review` arrays
-    from 2 JSON-LD blocks in `index.html` (Google disallows self-serving reviews — risk of a
+    from 2 JSON-LD blocks in `index.html` (Google disallows self-serving reviews , risk of a
     manual action); fixed `lib/cityStructuredData.js` which incorrectly claimed the same
     Minnetonka HQ street address physically exists in all 45 different cities with each city's
-    own zip code — now uses the real single HQ address consistently, with city-specific
+    own zip code , now uses the real single HQ address consistently, with city-specific
     lat/lng correctly nested under `areaServed.geo` instead of the top-level `geo` field.
   - **LOW**: fixed "36 cities" → "45 cities" copy inconsistency in `index.html`; replaced a
     biased `sort(() => Math.random() - 0.5)` shuffle in `CyberGame/index.jsx` with a proper
     Fisher-Yates shuffle; moved side effects (clearInterval, setState calls) out of the
     `setTimeLeft` functional updater into a separate `useEffect` watching `timeLeft === 0` to
     avoid a React state-update-in-updater anti-pattern.
-  - Tested via `testing_agent_v4` (iteration_20.json) — 100% pass (9/9 backend pytest, all
+  - Tested via `testing_agent_v4` (iteration_20.json) , 100% pass (9/9 backend pytest, all
     frontend success-path flows). New regression test file:
     `/app/backend/tests/test_leads_admin_security.py`. Cleaned up 17 TEST_-prefixed leads
     created during testing from the live `leads` collection afterward (45 real leads intact).
 
-### Session 9 (Feb 2026) — Homepage stat dedup, SOC2/CMMC/AI explainer links, social proof ticker,
+### Session 9 (Feb 2026) , Homepage stat dedup, SOC2/CMMC/AI explainer links, social proof ticker,
 UX fix, ROI calculator analytics
 - **Homepage stat de-duplication**: removed the duplicate "What sets us apart" 4-stat strip
   (Response Time/Client Retention/Years Combined Experience/Account Manager) from the bottom of
-  `CoreServices.jsx` — these stats are already shown once in `TrustIndicators.jsx` near the top.
+  `CoreServices.jsx` , these stats are already shown once in `TrustIndicators.jsx` near the top.
   Also deleted `sections/TrustStats.jsx` (unused dead code duplicating the same 4 stats).
 - **SOC2/CMMC/AI+Automation explainer links**: the 3 "Expertise" badges in `TrustIndicators.jsx`
   (previously plain, non-clickable text) now link to plain-language explainer content with a
@@ -1202,26 +1202,26 @@ UX fix, ROI calculator analytics
   `/resources/how-ai-automation-are-transforming-small-businesses-in-minneapolis` (existing post).
   Also added a "What is CMMC?" link on the CMMC card in `Compliance.jsx`.
   - Fixed 2 pre-existing broken sitemap.xml entries (`soc-2-compliance-guide-small-business` and
-    `cmmc-compliance-guide-defense-contractors` — blog slugs that never actually existed in
+    `cmmc-compliance-guide-defense-contractors` , blog slugs that never actually existed in
     `blog_data.py`) to point to the real, working URLs, plus added the AI automation post URL.
 - **Social Proof Ticker** (previously deferred pending real numbers): rather than hardcode a
   number, added a new public, PII-free `GET /api/stats/assessments-completed` endpoint (counts
   `db.leads` where `source_page == "ai-business-assessment"`, no auth) and a ticker badge in
   `FreeAuditOffer.jsx`'s intro stage that only renders once the live count reaches 5+
-  (`MIN_COUNT_TO_DISPLAY`) — always accurate, never a fake number, and will activate itself
+  (`MIN_COUNT_TO_DISPLAY`) , always accurate, never a fake number, and will activate itself
   automatically once production traffic passes that threshold.
 - **UX fix**: `EbookPopup.jsx`'s scroll-triggered popup now checks `getBoundingClientRect()` on
-  `#cyber-game` before showing — it no longer appears while the Human Risk Simulation game
+  `#cyber-game` before showing , it no longer appears while the Human Risk Simulation game
   section is anywhere in the viewport, resolving the previously-noted overlap with game buttons.
-- **ROI Calculator analytics**: added GA4 events on `/ai-roi-preview` — `roi_calculator_adjust`
+- **ROI Calculator analytics**: added GA4 events on `/ai-roi-preview` , `roi_calculator_adjust`
   (fires via Radix `onValueCommit` when either slider is released) and `roi_calculator_cta_click`
   (fires on both CTA buttons, includes current slider values + estimated savings).
-- Tested via `testing_agent_v4` (iteration_23.json) — 100% backend (7/7 new pytest,
+- Tested via `testing_agent_v4` (iteration_23.json) , 100% backend (7/7 new pytest,
   `backend/tests/test_stats_and_blog.py`) and 100% frontend, zero bugs found.
 - **Note**: "Search Console Check" (validating the earlier VideoObject fix) remains a user action
-  in Google Search Console itself, not a dev task — no code change needed once redeployed.
+  in Google Search Console itself, not a dev task , no code change needed once redeployed.
 
-### Session 22 (Feb 2026) — Client-success image swap + leaked credential rotation
+### Session 22 (Feb 2026) , Client-success image swap + leaked credential rotation
 - **Homepage image replacement**: `sections/OurApproach.jsx` "Client Success" panel (right column
   of the "How We Deliver" section) now shows the user's uploaded branded infographic
   (`data-testid="client-success-image"`, replacing the old `data-testid="soc-image"` stock
@@ -1230,7 +1230,7 @@ UX fix, ROI calculator analytics
   Verified: diff review, new image URL returns HTTP 200 (valid PNG), frontend compiles clean.
   Visual on-page confirmation blocked by a tool-side screenshot/Playwright bug this session
   (coroutine object returned from `scroll_into_view_if_needed`/`bounding_box` regardless of
-  environment) — user should still eyeball `https://veracitytechmn.com` "How We Deliver" section
+  environment) , user should still eyeball `https://veracitytechmn.com` "How We Deliver" section
   once redeployed.
 - **[SECURITY] Rotated leaked credentials**: a prior session had exposed the real `ADMIN_API_KEY`
   and Gmail `SMTP_PASS` app password in chat. Both rotated this session:
@@ -1244,8 +1244,8 @@ UX fix, ROI calculator analytics
   - User updated the same two values in Production's Deploy → Environment Variables (redeployed)
     and was walked through where to find that screen (`support_agent`).
   - Test leads (`credrotationtest@example.com` on Preview, `TEST_ProdSMTPVerification /
-    TEST_DoNotContact` on Production) — Preview one cleaned from Mongo; the Production one could
-    not be cleaned (no DB access to Production) — clearly labeled "TEST_DoNotContact" for the
+    TEST_DoNotContact` on Production) , Preview one cleaned from Mongo; the Production one could
+    not be cleaned (no DB access to Production) , clearly labeled "TEST_DoNotContact" for the
     user to ignore/manually delete if desired.
   - **Outstanding**: user still needs to update the same `ADMIN_API_KEY`/`SMTP_PASS` values in
     GitHub repo secrets (Settings → Secrets and variables → Actions) for the CI workflow
@@ -1813,7 +1813,7 @@ UX fix, ROI calculator analytics
 
 
 
-### Session 64 (Feb 2026) — Email domain fix + FAQ copy update + critical build-artifact regression fix
+### Session 64 (Feb 2026) , Email domain fix + FAQ copy update + critical build-artifact regression fix
 - **Email domain consistency**: replaced stale `info@veracitytech.com` with
   `info@veracitytechmn.com` in `Footer.jsx`, `lib/cityStructuredData.js` (LocalBusiness schema
   for all 45 city pages), `public/llms.txt`, and the hand-maintained Organization/LocalBusiness
@@ -1826,11 +1826,11 @@ UX fix, ROI calculator analytics
   `FAQSection.jsx` and the parallel hand-maintained FAQPage JSON-LD block in `public/index.html`
   (kept in sync to avoid schema/visible-content drift). All 23 `<details>/<summary>` items
   confirmed present with non-empty answer text in raw static HTML.
-- **CRITICAL FIX — duplicate build asset tags**: discovered `public/index.html` (used as BOTH
+- **CRITICAL FIX , duplicate build asset tags**: discovered `public/index.html` (used as BOTH
   the webpack build template input AND the output file `prerender.js` writes the homepage
   snapshot back into) had accumulated 3 duplicate `<script>` + 3 duplicate `<link>` tags across
-  repeated builds — including a broken `/pod-backups/veracity-ai-managed/build/static/...` path
-  — because CRA's HtmlWebpackPlugin appends a fresh tag into the template on every build rather
+  repeated builds , including a broken `/pod-backups/veracity-ai-managed/build/static/...` path
+  , because CRA's HtmlWebpackPlugin appends a fresh tag into the template on every build rather
   than replacing pre-existing ones, so each rebuild compounded the corruption. Fixed by adding
   `normalizeAssetTags()` to `scripts/prerender.js`: reads the canonical current `main.js`/
   `main.css` paths from `build/asset-manifest.json` and strips+reinserts exactly one correct
@@ -1842,7 +1842,7 @@ UX fix, ROI calculator analytics
 - Restarted frontend supervisor so the dev-server preview reflects the corrected static
   template (webpack-dev-server caches the HTML template in memory until restart).
 - Tested via `testing_agent`: found 2 blog/resource pages missed by a transient/incomplete
-  prerender run + the not-yet-restarted stale preview — both re-verified clean after a second
+  prerender run + the not-yet-restarted stale preview , both re-verified clean after a second
   full prerender pass and supervisor restart. Final sweep: 0 stale emails, 0 `/pod-backups/`
   refs, exactly 1 script+1 link tag on every real page (the 52 files flagged by an automated
   script-tag-count sweep were confirmed to be intentional `noindex` redirect stubs for renamed
@@ -1850,18 +1850,18 @@ UX fix, ROI calculator analytics
 - **Still requires a Preview -> Production redeploy** to ship this along with everything from
   Sessions 55-63, all still unshipped as of this session.
 
-### Session 65 (Feb 2026) — GTM install (head script + body noscript) + code review + critical analytics-tag accumulation fix
+### Session 65 (Feb 2026) , GTM install (head script + body noscript) + code review + critical analytics-tag accumulation fix
 - Installed Google Tag Manager container `GTM-M5KJ387G`: inline bootstrap `<script>` as the
   very first tag in `public/index.html`'s `<head>`, and the `<noscript><iframe>` fallback
   immediately after the opening `<body>` tag, exactly as provided by the user. Propagated to
   all 221 static pages via a full `yarn build` (which internally chains
   `prerender.js && generate-sitemap.js`).
 - Ran a full functional code review (`code_review_agent`) on the deployed-bound app. Findings:
-  HIGH (confirmed independently) — GTM's own live container self-injects secondary tags at
+  HIGH (confirmed independently) , GTM's own live container self-injects secondary tags at
   runtime (`gtm.js`, a GTM-managed `gtag/js` pointer, PostHog's `array.js`/inline init snippet);
   because `prerender.js` captures the fully-hydrated DOM and writes it back into
   `public/index.html` (which is also the next build's webpack template), these runtime-injected
-  tags were accumulating every build across all 221 pages (7-13 duplicate copies observed) —
+  tags were accumulating every build across all 221 pages (7-13 duplicate copies observed) ,
   same root-cause class as the Session 64 webpack-bundle-tag bug, just for GTM's dynamic tags.
   MEDIUM (not yet actioned per user, hold for later): homepage's 23-question FAQPage schema
   leaks onto blog/city pages via the shared base template (no visible matching FAQ content
@@ -1874,20 +1874,20 @@ UX fix, ROI calculator analytics
   `gtag/js` variant (identified by `cx=`/`gtm=` query params, carefully NOT matching the
   original pre-existing static GA4 `gtag/js?id=G-3B8WSZ3G58` tag which is intentionally
   preserved as-is), any `*.posthog.com` external script src, and the inline PostHog SDK
-  bootstrap snippet (matched by its distinctive `t.__SV` fingerprint) — applied to every
+  bootstrap snippet (matched by its distinctive `t.__SV` fingerprint) , applied to every
   captured route before writing to `build/`/`public/`, so none of these ever get baked into
   the static template; real visitors still get them freshly and correctly from GTM's live
   container on every real page load. Ran a full clean rebuild + reverified all 221 real pages
   have exactly 1 GTM tag, 0 injected duplicates, 0 PostHog leftovers, 1 correct bundle tag pair,
-  and the original GA4 tag intact — plus a full regression sweep confirming no reintroduction
+  and the original GA4 tag intact , plus a full regression sweep confirming no reintroduction
   of the Session 64 stale-email/`/pod-backups/` issues.
 - MEDIUM/LOW code-review findings deferred at user's request ("yeah we need to fix the GTM...")
-  — not yet actioned, remain open backlog items (see ROADMAP.md).
+  , not yet actioned, remain open backlog items (see ROADMAP.md).
 - **Still requires a Preview -> Production redeploy** to ship this along with everything from
   Sessions 55-64, all still unshipped as of this session.
 
 
-### Session 66 (Feb 2026) — Diagnosed GTM "no debuggable tags" -> found production serving 2 conflicting JS bundles
+### Session 66 (Feb 2026) , Diagnosed GTM "no debuggable tags" -> found production serving 2 conflicting JS bundles
 - User reported Google Tag Assistant's Preview/debug tool showing "There are currently no
   debuggable Google tags at that address" against `https://www.veracitytechmn.com`.
 - Investigation: confirmed via direct curl that the GTM script IS present and correctly
@@ -1926,7 +1926,7 @@ UX fix, ROI calculator analytics
   action, unblocks the GTM debugging issue plus everything from Sessions 55-65.
 
 
-### Session 67 (Feb 2026) — Found a real deployment blocker: .env files were never committed to git
+### Session 67 (Feb 2026) , Found a real deployment blocker: .env files were never committed to git
 - User reported the GTM "no debuggable tags" error persisting even after a redeploy. Re-checked
   production directly: confirmed a NEW third bundle hash (`main.d2f3d2e7.js`) appeared (proof a
   redeploy did occur), but the OLD stale `/pod-backups/veracity-ai-managed/build/static/js/
@@ -1953,7 +1953,7 @@ UX fix, ROI calculator analytics
   re-checked for a clean single bundle + working GTM Tag Assistant connection.
 
 
-### Session 68 (Feb 2026) — GTM removed; kept the pre-existing GA4 tag only
+### Session 68 (Feb 2026) , GTM removed; kept the pre-existing GA4 tag only
 - User re-tested Tag Assistant against production after the Session 67 `.gitignore` fix and
   got the identical "no debuggable tags" error. Rechecked production directly: byte-identical
   to the Session 67 check (same two conflicting bundle hashes, same `/pod-backups/...` stale
