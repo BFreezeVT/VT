@@ -99,7 +99,7 @@ export default function HeroSection() {
           <div className="mt-14 flex flex-wrap items-center gap-4 animate-fade-in-up stagger-5">
             {[
               { label: "Cybersecurity" },
-              { label: "SOC 2 Type I" },
+              { label: "SOC 2" },
               { label: "AI + Automation" },
             ].map((badge) => (
               <span key={badge.label} className="flex items-center gap-1.5 text-[10px] uppercase tracking-[0.12em] text-white/90 border border-white/30 bg-white/10 px-3 py-2 rounded">

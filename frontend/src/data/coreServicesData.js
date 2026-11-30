@@ -187,7 +187,7 @@ const coreServicesData = [
     answerBoxA: "IT compliance services translate regulatory requirements - such as SOC 2, CMMC, HIPAA, or PCI-DSS - into technical controls, documented policies, and continuous monitoring that satisfy auditors and regulators. This includes access control implementation, encryption, audit logging, evidence collection, and ongoing gap assessments, so compliance is maintained year-round instead of scrambled together before an audit.",
     description: "Compliance frameworks keep evolving and most businesses treat them as a once-a-year fire drill. Veracity Technologies engineers your IT environment to be inherently compliant, so evidence collection and audit prep are continuous, not a scramble. We maintain active expertise across SOC 2, CMMC, HIPAA, PCI-DSS, and NIST 800-171, and map overlapping requirements across frameworks so you're not duplicating work to satisfy two regulators asking similar questions in different language.",
     benefits: [
-      { title: "SOC 2 Type I & II", desc: "Full readiness assessment, control implementation, and audit support for SOC 2 attestation." },
+      { title: "SOC 2", desc: "Full readiness assessment, control implementation, and audit support for SOC 2 attestation." },
       { title: "CMMC / NIST 800-171", desc: "Enclave architecture, FIPS-validated encryption, and documentation for defense contractors handling CUI." },
       { title: "HIPAA / PCI-DSS", desc: "Technical safeguards and administrative controls for healthcare and payment data environments." },
       { title: "Audit Preparation & Evidence", desc: "Automated evidence collection so audit season doesn't mean weeks of manual documentation gathering." },
@@ -208,7 +208,7 @@ const coreServicesData = [
       { industrySlug: "high-compliance-it-support", example: "Overlapping CMMC 2.0, HIPAA, and ITAR requirements consolidated into a single compliance posture, not three separate scrambles." },
     ],
     faqs: [
-      { q: "How long does SOC 2 certification take?", a: "A SOC 2 Type I report can typically be achieved in 2-4 months after a readiness assessment; Type II requires an observation period of 3-12 months to demonstrate controls operating effectively over time." },
+      { q: "How long does SOC 2 certification take?", a: "A SOC 2 report can typically be achieved in 2-4 months after a readiness assessment, with an observation period of 3-12 months to demonstrate controls operating effectively over time." },
       { q: "What's the difference between CMMC Level 1 and Level 2?", a: "CMMC Level 1 covers basic safeguarding of Federal Contract Information (FCI) with 17 practices. Level 2 covers Controlled Unclassified Information (CUI) and requires 110 practices aligned to NIST SP 800-171, typically verified by a third-party assessor." },
       { q: "Can compliance with one framework help satisfy another?", a: "Often, yes. Many technical controls - encryption, access logging, incident response - overlap across SOC 2, HIPAA, and CMMC. We map controls across frameworks specifically to reduce duplicate work." },
       { q: "What happens if we fail an audit?", a: "A failed audit typically results in a corrective action plan with a defined remediation timeline. Our continuous monitoring approach is designed to catch and close gaps well before a scheduled audit, minimizing this risk." },
