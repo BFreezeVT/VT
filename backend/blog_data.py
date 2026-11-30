@@ -5516,7 +5516,7 @@ If your firm has not mapped its program against the amended Regulation S-P requi
 - FINRA, "Cybersecurity and Cyber-Enabled Fraud," 2026 FINRA Annual Regulatory Oversight Report. https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/cybersecurity
 - Minnesota Statutes 2024, section 325E.61, "Data Warehouses; Notice Required for Certain Disclosures." https://www.revisor.mn.gov/statutes/2024/cite/325E.61/pdf
 - Verizon, "2025 Data Breach Investigations Report," 2025. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
-- Veracity Technologies, "How Do Minneapolis Financial Firms Prepare for SEC Cybersecurity Disclosure and Compliance Requirements?" (original post). https://www.veracitytech.com/blog/how-do-minneapolis-financial-firms-prepare-for-sec-cybersecurity-disclosure-and-compliance-requirements
+- Veracity Technologies, "How Do Minneapolis Financial Firms Prepare for SEC Cybersecurity Disclosure and Compliance Requirements?" (original post). https://www.veracitytechmn.com/resources/how-do-minneapolis-financial-firms-prepare-for-sec-cybersecurity-disclosure-and-compliance-requirements
 """},
     {"slug": "how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis", "title": "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?", "excerpt": "A 25-person Minneapolis advisory firm typically spends $3,125 to $4,375 a month on managed IT. Here is what that number includes, why financial firms pay more than other small businesses, and how a CFO should sanity-check any quote.", "category": "Financial Services", "published_date": "2026-08-18", "read_time": "6 min read", "content": """For a financial advisory firm with about 25 employees in the Minneapolis-St. Paul area, managed IT services typically cost between $3,125 and $4,375 per month, based on a typical range of $125 to $175 per user per month. Annual IT investment generally falls between $37,500 and $52,500, depending on cybersecurity controls, compliance requirements, cloud infrastructure, and strategic planning support. For a CFO or Controller trying to set next year's budget, that range is the honest starting point, and the rest of this post explains what moves a firm toward the low end or the high end.
 
@@ -5582,7 +5582,7 @@ If you are wondering whether you are overpaying for IT support or missing critic
 
 ## Sources
 
-- Veracity Technologies, "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?" (original post). https://www.veracitytech.com/blog/how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis
+- Veracity Technologies, "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?" (original post). https://www.veracitytechmn.com/resources/how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis
 - IBM, "Cost of a Data Breach Report 2025," July 2025. https://www.infosecurity-magazine.com/news/data-breach-costs-fall/
 - IBM, "Cost of a Data Breach Report 2025," key findings summary. https://databreachcost.com/report/2025
 """},
@@ -5651,7 +5651,7 @@ If your last risk assessment is more than a year old, or your last penetration t
 
 ## Sources
 
-- Veracity Technologies, "How Often Should Financial Services Firms Conduct Security Risk Assessments and Penetration Testing?" (original post). https://www.veracitytech.com/blog/how-often-should-financial-services-firms-conduct-security-risk-assessments-and-penetration-testing
+- Veracity Technologies, "How Often Should Financial Services Firms Conduct Security Risk Assessments and Penetration Testing?" (original post). https://www.veracitytechmn.com/resources/how-often-should-financial-services-firms-conduct-security-risk-assessments-and-penetration-testing
 - Verizon, "2025 Data Breach Investigations Report," 2025. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 - IBM, "Cost of a Data Breach Report 2025," July 2025. https://www.infosecurity-magazine.com/news/data-breach-costs-fall/
 - FINRA, "Cybersecurity and Cyber-Enabled Fraud," 2026 FINRA Annual Regulatory Oversight Report. https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/cybersecurity
@@ -5726,7 +5726,7 @@ If you cannot state your MSP's critical response time from memory right now, tha
 
 ## Sources
 
-- Veracity Technologies, "How Quickly Should an MSP Respond to a Cybersecurity Incident? What Financial Firms Should Expect" (original post). https://www.veracitytech.com/blog/how-quickly-should-an-msp-respond-to-a-cybersecurity-incident-what-financial-firms-should-expect
+- Veracity Technologies, "How Quickly Should an MSP Respond to a Cybersecurity Incident? What Financial Firms Should Expect" (original post). https://www.veracitytechmn.com/resources/how-quickly-should-an-msp-respond-to-a-cybersecurity-incident-what-financial-firms-should-expect
 - IBM, "Cost of a Data Breach Report 2025," July 2025. https://www.infosecurity-magazine.com/news/data-breach-costs-fall/
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 2025. https://www.fbi.gov/contact-us/field-offices/anchorage/news/fbi-releases-annual-internet-crime-report
 """},
@@ -5783,7 +5783,7 @@ If you are not sure which of the seven controls your firm actually has in place,
 
 ## Sources
 
-- Veracity Technologies, "What Cybersecurity Controls Are Required for Financial Services Firms in Minnesota?" (original post). https://www.veracitytech.com/blog/what-cybersecurity-controls-are-required-for-financial-services-firms-in-minnesota
+- Veracity Technologies, "What Cybersecurity Controls Are Required for Financial Services Firms in Minnesota?" (original post). https://www.veracitytechmn.com/resources/what-cybersecurity-controls-are-required-for-financial-services-firms-in-minnesota
 - FINRA, "Cybersecurity Advisory: SEC Amends Regulation S-P," 2024. https://WWW.FINRA.ORG/rules-guidance/guidance/cybersecurity-advisory-sec-amends-regulation-s-p
 - FINRA, "Cybersecurity and Cyber-Enabled Fraud," 2026 FINRA Annual Regulatory Oversight Report. https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/cybersecurity
 - Minnesota Statutes 2024, section 325E.61, "Data Warehouses; Notice Required for Certain Disclosures." https://www.revisor.mn.gov/statutes/2024/cite/325E.61/pdf
@@ -5858,7 +5858,7 @@ If technology decisions at your firm are made one emergency at a time, that is t
 
 ## Sources
 
-- Veracity Technologies, "What Does a vCIO Do for a Financial Services Firm and Is It Worth the Investment?" (original post). https://www.veracitytech.com/blog/what-does-a-vcio-do-for-a-financial-services-firm-and-is-it-worth-the-investment
+- Veracity Technologies, "What Does a vCIO Do for a Financial Services Firm and Is It Worth the Investment?" (original post). https://www.veracitytechmn.com/resources/what-does-a-vcio-do-for-a-financial-services-firm-and-is-it-worth-the-investment
 - FINRA, "Cybersecurity and Cyber-Enabled Fraud," 2026 FINRA Annual Regulatory Oversight Report. https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/cybersecurity
 - IBM, "Cost of a Data Breach Report 2025," July 2025. https://www.infosecurity-magazine.com/news/data-breach-costs-fall/
 """},
@@ -5921,7 +5921,7 @@ If you have never priced what three days of downtime would cost your firm, do it
 
 ## Sources
 
-- Veracity Technologies, "What Is the Average Cost of a Cybersecurity Incident for a Financial Services Firm?" (original post). https://www.veracitytech.com/blog/what-is-the-average-cost-of-a-cybersecurity-incident-for-a-financial-services-firm
+- Veracity Technologies, "What Is the Average Cost of a Cybersecurity Incident for a Financial Services Firm?" (original post). https://www.veracitytechmn.com/resources/what-is-the-average-cost-of-a-cybersecurity-incident-for-a-financial-services-firm
 - IBM, "Cost of a Data Breach Report 2025," July 2025. https://www.infosecurity-magazine.com/news/data-breach-costs-fall/
 - IBM, "Cost of a Data Breach Report 2025," key findings summary. https://databreachcost.com/report/2025
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 2025. https://www.fbi.gov/contact-us/field-offices/anchorage/news/fbi-releases-annual-internet-crime-report
@@ -6001,7 +6001,7 @@ If your current provider cannot answer these questions clearly, that is an answe
 
 ## Sources
 
-- Veracity Technologies, "What Questions Should Financial Advisors Ask Before Hiring an MSP?" (original post). https://www.veracitytech.com/blog/what-questions-should-financial-advisors-ask-before-hiring-an-msp
+- Veracity Technologies, "What Questions Should Financial Advisors Ask Before Hiring an MSP?" (original post). https://www.veracitytechmn.com/resources/what-questions-should-financial-advisors-ask-before-hiring-an-msp
 - FINRA, "Cybersecurity and Cyber-Enabled Fraud," 2026 FINRA Annual Regulatory Oversight Report. https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/cybersecurity
 - Verizon, "2025 Data Breach Investigations Report," 2025. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 """},
@@ -6068,9 +6068,9 @@ If your firm's technology plan for next year fits on a sticky note, it is time f
 
 ## Sources
 
-- Veracity Technologies, "What Does a vCIO Do for a Financial Services Firm and Is It Worth the Investment?" (original post). https://www.veracitytech.com/blog/what-does-a-vcio-do-for-a-financial-services-firm-and-is-it-worth-the-investment
-- Veracity Technologies, "What Cybersecurity Controls Are Required for Financial Services Firms in Minnesota?" (original post). https://www.veracitytech.com/blog/what-cybersecurity-controls-are-required-for-financial-services-firms-in-minnesota
-- Veracity Technologies, "How Often Should Financial Services Firms Conduct Security Risk Assessments and Penetration Testing?" (original post). https://www.veracitytech.com/blog/how-often-should-financial-services-firms-conduct-security-risk-assessments-and-penetration-testing
+- Veracity Technologies, "What Does a vCIO Do for a Financial Services Firm and Is It Worth the Investment?" (original post). https://www.veracitytechmn.com/resources/what-does-a-vcio-do-for-a-financial-services-firm-and-is-it-worth-the-investment
+- Veracity Technologies, "What Cybersecurity Controls Are Required for Financial Services Firms in Minnesota?" (original post). https://www.veracitytechmn.com/resources/what-cybersecurity-controls-are-required-for-financial-services-firms-in-minnesota
+- Veracity Technologies, "How Often Should Financial Services Firms Conduct Security Risk Assessments and Penetration Testing?" (original post). https://www.veracitytechmn.com/resources/how-often-should-financial-services-firms-conduct-security-risk-assessments-and-penetration-testing
 - FINRA, "Cybersecurity Advisory: SEC Amends Regulation S-P," 2024. https://WWW.FINRA.ORG/rules-guidance/guidance/cybersecurity-advisory-sec-amends-regulation-s-p
 - Minnesota Statutes 2024, section 325E.61, "Data Warehouses; Notice Required for Certain Disclosures." https://www.revisor.mn.gov/statutes/2024/cite/325E.61/pdf
 """},
@@ -6135,9 +6135,9 @@ If you are comparing IT support companies and want an honest benchmark, start wi
 
 ## Sources
 
-- Veracity Technologies, "What Questions Should Financial Advisors Ask Before Hiring an MSP?" (original post). https://www.veracitytech.com/blog/what-questions-should-financial-advisors-ask-before-hiring-an-msp
-- Veracity Technologies, "How Quickly Should an MSP Respond to a Cybersecurity Incident? What Financial Firms Should Expect" (original post). https://www.veracitytech.com/blog/how-quickly-should-an-msp-respond-to-a-cybersecurity-incident-what-financial-firms-should-expect
-- Veracity Technologies, "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?" (original post). https://www.veracitytech.com/blog/how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis
+- Veracity Technologies, "What Questions Should Financial Advisors Ask Before Hiring an MSP?" (original post). https://www.veracitytechmn.com/resources/what-questions-should-financial-advisors-ask-before-hiring-an-msp
+- Veracity Technologies, "How Quickly Should an MSP Respond to a Cybersecurity Incident? What Financial Firms Should Expect" (original post). https://www.veracitytechmn.com/resources/how-quickly-should-an-msp-respond-to-a-cybersecurity-incident-what-financial-firms-should-expect
+- Veracity Technologies, "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?" (original post). https://www.veracitytechmn.com/resources/how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis
 - FINRA, "Cybersecurity and Cyber-Enabled Fraud," 2026 FINRA Annual Regulatory Oversight Report. https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/cybersecurity
 """},
     {"slug": "fully-managed-it-vs.co-managed-it-which-is-best-for-a-financial-services-company", "title": "Fully Managed IT vs. Co-Managed IT: Which Is Best for a Financial Services Company?", "excerpt": "Fully managed IT fits most financial firms with 10 to 50 employees, while co-managed IT fits larger firms that already employ internal IT staff. For an Operations VP, the decision comes down to who is on staff today, not which model sounds better in a sales meeting.", "category": "Financial Services", "published_date": "2026-08-18", "read_time": "6 min read", "content": """For most financial services companies with 10 to 50 employees, fully managed IT is the best fit, because there is rarely a full internal IT team to share the work with. For firms with 51 to 250 employees and internal IT staff, co-managed IT is often better, because it adds cybersecurity, escalation coverage, and strategic guidance without replacing the team already in place. For an Operations VP, the decision is simpler than vendors make it sound: it comes down to who is on staff today and what gaps the firm needs a partner to fill.
@@ -6205,9 +6205,9 @@ If you are not sure which model fits your firm, the answer is usually one conver
 
 ## Sources
 
-- Veracity Technologies, "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?" (original post). https://www.veracitytech.com/blog/how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis
-- Veracity Technologies, "What Does a vCIO Do for a Financial Services Firm and Is It Worth the Investment?" (original post). https://www.veracitytech.com/blog/what-does-a-vcio-do-for-a-financial-services-firm-and-is-it-worth-the-investment
-- Veracity Technologies, "What Questions Should Financial Advisors Ask Before Hiring an MSP?" (original post). https://www.veracitytech.com/blog/what-questions-should-financial-advisors-ask-before-hiring-an-msp
+- Veracity Technologies, "How Much Does Managed IT Cost for a Financial Advisory Firm with 25 Employees in Minneapolis?" (original post). https://www.veracitytechmn.com/resources/how-much-does-managed-it-cost-for-a-financial-advisory-firm-with-25-employees-in-minneapolis
+- Veracity Technologies, "What Does a vCIO Do for a Financial Services Firm and Is It Worth the Investment?" (original post). https://www.veracitytechmn.com/resources/what-does-a-vcio-do-for-a-financial-services-firm-and-is-it-worth-the-investment
+- Veracity Technologies, "What Questions Should Financial Advisors Ask Before Hiring an MSP?" (original post). https://www.veracitytechmn.com/resources/what-questions-should-financial-advisors-ask-before-hiring-an-msp
 """},
     {"slug": "cyber-insurance-requirements-in-minnesota-what-financial-firms-need-to-know", "title": "Cyber Insurance Requirements in Minnesota: What Financial Firms Need to Know", "excerpt": "Cyber insurers now grade a financial firm's security before they quote, and the controls they ask about are the same ones examiners expect. For a CFO, the renewal conversation starts months before the renewal date, with multifactor authentication, endpoint protection, backups, and documentation.", "category": "Financial Services", "published_date": "2026-08-18", "read_time": "6 min read", "content": """Cyber insurance providers increasingly evaluate cybersecurity maturity before issuing or renewing policies. For financial services firms, readiness often depends on multifactor authentication, endpoint protection, email security, backup validation, security awareness training, and documented risk management processes. For a CFO or Controller, the practical meaning is blunt: cyber insurance is no longer a form to fill out and a premium to pay. It is an underwriting exam, and the firm's security posture is the application.
 
@@ -6266,7 +6266,7 @@ If your renewal is coming up and you are not sure your controls would pass an un
 
 ## Sources
 
-- Veracity Technologies, "Cyber Insurance Requirements in Minnesota: What Financial Firms Need to Know" (original post). https://www.veracitytech.com/blog/cyber-insurance-requirements-in-minnesota-what-financial-firms-need-to-know
+- Veracity Technologies, "Cyber Insurance Requirements in Minnesota: What Financial Firms Need to Know" (original post). https://www.veracitytechmn.com/resources/cyber-insurance-requirements-in-minnesota-what-financial-firms-need-to-know
 - IBM, "Cost of a Data Breach Report 2025," July 2025. https://www.infosecurity-magazine.com/news/data-breach-costs-fall/
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 2025. https://www.fbi.gov/contact-us/field-offices/anchorage/news/fbi-releases-annual-internet-crime-report
 - Verizon, "2025 Data Breach Investigations Report," 2025. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
@@ -6569,7 +6569,7 @@ See how your current IT spend compares to your jobsite support, cybersecurity, a
 
 ## Sources
 
-- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytech.com/services/minneapolis-managed-it-services
+- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytechmn.com/services/managed-it-services
 - IBM, Cost of a Data Breach Report 2025 (published July 30, 2025): global average breach cost $4.44 million; United States average $10.22 million. https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 - Verizon, 2025 Data Breach Investigations Report (published April 2025): ransomware present in 44 percent of breaches. https://www.verizon.com/business/resources/infographics/2025-dbir-manufacturing-snapshot.pdf
 """},
@@ -6787,7 +6787,7 @@ See how your current provider measures up on construction experience, security, 
 - FBI Internet Crime Complaint Center, 2024 Internet Crime Report (published April 2025): business email compromise cost $2.77 billion across 21,442 complaints. https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - Verizon, 2025 Data Breach Investigations Report (published April 2025): ransomware present in 44 percent of breaches; stolen credentials the most common initial access vector at 22 percent. https://www.verizon.com/business/resources/infographics/2025-dbir-manufacturing-snapshot.pdf
 - IBM, Cost of a Data Breach Report 2025 (published July 30, 2025): global average breach cost $4.44 million; United States average $10.22 million. https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
-- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytech.com/services/minneapolis-managed-it-services
+- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytechmn.com/services/managed-it-services
 """},
     {"slug": "what-should-a-commercial-construction-companys-it-roadmap-include-over-the-next-12-months", "title": "What Should a Commercial Construction Company's IT Roadmap Include Over the Next 12 Months?", "excerpt": "Five priorities, four quarters: cybersecurity, jobsite connectivity, field-office collaboration, backup and recovery, and long-term planning. Here is the quarter-by-quarter plan Twin Cities contractors actually follow.", "category": "Construction", "published_date": "2026-09-30", "read_time": "4 min read", "content": """A 12-month IT roadmap for a commercial construction company should focus on five priorities: cybersecurity, jobsite connectivity, field-office collaboration, backup and recovery, and long-term technology planning. The best roadmaps reduce project friction instead of creating another dashboard nobody asked for. Here is how to break that work into four quarters.
 
@@ -6946,7 +6946,7 @@ Review whether your current MSP can support real jobsite conditions. A free Busi
 - IBM, Cost of a Data Breach Report 2025 (published July 30, 2025): global average breach cost $4.44 million; United States average $10.22 million. https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 - FBI Internet Crime Complaint Center, 2024 Internet Crime Report (published April 2025): business email compromise cost $2.77 billion across 21,442 complaints; $16.6 billion in total reported losses. https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - Verizon, 2025 Data Breach Investigations Report (published April 2025): ransomware present in 44 percent of breaches; stolen credentials the most common initial access vector at 22 percent. https://www.verizon.com/business/resources/infographics/2025-dbir-manufacturing-snapshot.pdf
-- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytech.com/services/minneapolis-managed-it-services
+- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytechmn.com/services/managed-it-services
 """},
     {"slug": "best-it-support-companies-for-commercial-construction-firms-in-minneapolis-what-to-look-for", "title": "Best IT Support Companies for Commercial Construction Firms in Minneapolis: What to Look For", "excerpt": "The best IT support companies for commercial construction firms in Minneapolis share four traits: real construction experience, cybersecurity built into every service, strategic planning, and field-ready response. Here is how to judge each one before you sign.", "category": "Construction", "published_date": "2026-09-30", "read_time": "5 min read", "content": """The best IT support companies for commercial construction firms in Minneapolis share four traits: real construction experience, cybersecurity built into every service, strategic planning that goes beyond fixing tickets, and field-ready response when a jobsite has a problem. A provider that has all four will keep your projects moving. A provider missing one will show the gap at the worst possible time.
 
@@ -7020,7 +7020,7 @@ A free Business Technology Assessment from Veracity Technologies scores your cur
 - FBI Internet Crime Complaint Center, 2024 Internet Crime Report (published April 2025): business email compromise cost $2.77 billion across 21,442 complaints; $16.6 billion in total reported losses. https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - IBM, Cost of a Data Breach Report 2025 (published July 30, 2025): global average breach cost $4.44 million; United States average $10.22 million. https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 - Verizon, 2025 Data Breach Investigations Report (published April 2025): ransomware present in 44 percent of breaches; stolen credentials the most common initial access vector at 22 percent. https://www.verizon.com/business/resources/infographics/2025-dbir-manufacturing-snapshot.pdf
-- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytech.com/services/minneapolis-managed-it-services
+- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytechmn.com/services/managed-it-services
 """},
     {"slug": "fully-managed-it-vs.co-managed-it-which-is-best-for-a-construction-company", "title": "Fully Managed IT vs. Co-Managed IT: Which Is Best for a Construction Company?", "excerpt": "The answer comes down to one question: do you already have internal IT staff? If not, fully managed is usually the fit. If you do, co-managed fills the gaps without duplicating the person you already employ.", "category": "Construction", "published_date": "2026-09-30", "read_time": "6 min read", "content": """Fully managed IT usually fits a construction company with no internal IT staff, and co-managed IT usually fits a company that already employs one IT person or a small internal team. The decision comes down to one question: do you already have someone handling IT internally? If not, fully managed gives you a complete IT department without hiring one. If so, co-managed fills the gaps instead of duplicating what you already have.
 
@@ -7089,8 +7089,8 @@ A short conversation about your current staff, software, and jobsite count is en
 
 ## Sources
 
-- Veracity Technologies, Minneapolis Managed IT Services (accessed November 2026): fully managed and co-managed IT options, both including unlimited onsite and remote support, SOC 2 certified expertise, and vCIO consulting. https://www.veracitytech.com/services/minneapolis-managed-it-services
-- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytech.com/services/minneapolis-managed-it-services
+- Veracity Technologies, Minneapolis Managed IT Services (accessed November 2026): fully managed and co-managed IT options, both including unlimited onsite and remote support, SOC 2 certified expertise, and vCIO consulting. https://www.veracitytechmn.com/services/managed-it-services
+- Veracity Technologies, managed IT pricing guidance for commercial construction companies in Minneapolis (typical range $125 to $175 per user per month): https://www.veracitytechmn.com/services/managed-it-services
 - Verizon, 2025 Data Breach Investigations Report (published April 2025): ransomware present in 44 percent of breaches. https://www.verizon.com/business/resources/infographics/2025-dbir-manufacturing-snapshot.pdf
 - IBM, Cost of a Data Breach Report 2025 (published July 30, 2025): global average breach cost $4.44 million; United States average $10.22 million. https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 """},
@@ -7167,7 +7167,7 @@ Find out which controls your firm already meets and which gaps would cost you at
 
 ## Sources
 
-- Veracity Technologies, Cyber Insurance Requirements Checklist: What Minneapolis Businesses Must Have in Place Before Applying (accessed November 2026): nine controls carriers verify, including MFA, EDR, immutable tested backups, incident response plan, and patch management. https://www.veracitytech.com/blog/cyber-insurance-requirements-checklist-minneapolis
+- Veracity Technologies, Cyber Insurance Requirements Checklist: What Minneapolis Businesses Must Have in Place Before Applying (accessed November 2026): nine controls carriers verify, including MFA, EDR, immutable tested backups, incident response plan, and patch management. https://www.veracitytechmn.com/resources/cyber-insurance-requirements-checklist-minneapolis
 - FBI Internet Crime Complaint Center, 2024 Internet Crime Report (published April 2025): business email compromise cost $2.77 billion across 21,442 complaints; $16.6 billion in total reported losses. https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - IBM, Cost of a Data Breach Report 2025 (published July 30, 2025): global average breach cost $4.44 million; United States average $10.22 million. https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 - Minnesota business insurance requirements and Minnesota Consumer Data Privacy Act (effective July 31, 2025): https://prod-v2-webapp.gilddevel.com/business-insurance/states/minnesota
@@ -7234,7 +7234,7 @@ If downtime keeps stealing production hours, start with the list of production-c
 
 ## Sources
 
-- Veracity Technologies, "How Can Manufacturers Reduce Downtime Caused by IT Problems?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/how-can-manufacturers-reduce-downtime-caused-by-it-problems
+- Veracity Technologies, "How Can Manufacturers Reduce Downtime Caused by IT Problems?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/how-can-manufacturers-reduce-downtime-caused-by-it-problems
 - Security Magazine, "47% of Manufacturing Breaches in 2024 Involved Ransomware" (2025), reporting on the Verizon 2025 Data Breach Investigations Report, https://www.securitymagazine.com/articles/print/101763-47-of-manufacturing-breaches-in-2024-involved-ransomware
 - IBM, "Cost of a Data Breach Report 2025" (2025), global average breach cost of USD 4.44 million, https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 """},
@@ -7299,7 +7299,7 @@ If your team is already experimenting with AI on the floor, give them a safe way
 
 ## Sources
 
-- Veracity Technologies, "How Can Secure AI Help Manufacturers with SOPs, Maintenance Logs, and Quality Documentation?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/how-can-secure-ai-help-manufacturers-with-sops-maintenance-logs-and-quality-documentation
+- Veracity Technologies, "How Can Secure AI Help Manufacturers with SOPs, Maintenance Logs, and Quality Documentation?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/how-can-secure-ai-help-manufacturers-with-sops-maintenance-logs-and-quality-documentation
 - IBM, "Cost of a Data Breach Report 2025" (2025), on shadow AI and governance driving breach costs, https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 """},
@@ -7369,7 +7369,7 @@ To see how your current IT spend compares to your uptime, cybersecurity, and pro
 
 ## Sources
 
-- Veracity Technologies, "How Much Does Managed IT Cost for a Manufacturing Company in Minneapolis?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/how-much-does-managed-it-cost-for-a-manufacturing-company-in-minneapolis
+- Veracity Technologies, "How Much Does Managed IT Cost for a Manufacturing Company in Minneapolis?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/how-much-does-managed-it-cost-for-a-manufacturing-company-in-minneapolis
 - IBM, "Cost of a Data Breach Report 2025" (2025), global average breach cost of USD 4.44 million and US average of USD 10.22 million, https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 """},
     {"slug": "how-often-should-manufacturers-review-cybersecurity-risk-backups-and-disaster-recovery", "title": "How Often Should Manufacturers Review Cybersecurity Risk, Backups, and Disaster Recovery?", "excerpt": "A formal risk assessment once a year, backup and recovery checks every quarter, and a fresh review after any major change or before insurance renewal. The schedule matters less than the follow-through.", "category": "Manufacturing", "published_date": "2026-10-14", "read_time": "5 min read", "content": """Manufacturers should complete a formal cybersecurity risk assessment at least once a year, check backups and recovery quarterly, and review again after any major system change or before cyber insurance renewal. The schedule matters less than the follow-through: every review should end with fixes, owners, and a date to retest.
@@ -7438,7 +7438,7 @@ Find out what recovery risks you may be missing before an outage tests them. A f
 
 ## Sources
 
-- Veracity Technologies, "How Often Should Manufacturers Review Cybersecurity Risk, Backups, and Disaster Recovery?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/how-often-should-manufacturers-review-cybersecurity-risk-backups-and-disaster-recovery
+- Veracity Technologies, "How Often Should Manufacturers Review Cybersecurity Risk, Backups, and Disaster Recovery?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/how-often-should-manufacturers-review-cybersecurity-risk-backups-and-disaster-recovery
 - Security Magazine, "47% of Manufacturing Breaches in 2024 Involved Ransomware" (2025), reporting on the Verizon 2025 Data Breach Investigations Report, https://www.securitymagazine.com/articles/print/101763-47-of-manufacturing-breaches-in-2024-involved-ransomware
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 """},
@@ -7508,7 +7508,7 @@ Find out where your ERP and shop-floor access gaps are before an attacker does. 
 
 ## Sources
 
-- Veracity Technologies, "How Should Manufacturers Secure ERP, Shop-Floor Systems, and Remote Access?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/how-should-manufacturers-secure-erp-shop-floor-systems-and-remote-access
+- Veracity Technologies, "How Should Manufacturers Secure ERP, Shop-Floor Systems, and Remote Access?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/how-should-manufacturers-secure-erp-shop-floor-systems-and-remote-access
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 - NIST, "Guide to Operational Technology (OT) Security," NIST Special Publication 800-82 Revision 3 (September 2023), https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf
 """},
@@ -7588,7 +7588,7 @@ Find out how prepared your team is to prevent, contain, and recover from ransomw
 
 ## Sources
 
-- Veracity Technologies, "How Should Manufacturing Companies Prepare for Ransomware and Business Email Compromise?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/how-should-manufacturing-companies-prepare-for-ransomware-and-business-email-compromise
+- Veracity Technologies, "How Should Manufacturing Companies Prepare for Ransomware and Business Email Compromise?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/how-should-manufacturing-companies-prepare-for-ransomware-and-business-email-compromise
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report" (2025), BEC losses of $2.77 billion across 21,442 complaints and total reported losses of $16.6 billion, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - Security Magazine, "47% of Manufacturing Breaches in 2024 Involved Ransomware" (2025), reporting on the Verizon 2025 Data Breach Investigations Report, https://www.securitymagazine.com/articles/print/101763-47-of-manufacturing-breaches-in-2024-involved-ransomware
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
@@ -7669,7 +7669,7 @@ See how your current provider measures up on manufacturing experience, security,
 
 ## Sources
 
-- Veracity Technologies, "What Questions Should Manufacturers Ask Before Hiring an MSP?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/what-questions-should-manufacturers-ask-before-hiring-an-msp
+- Veracity Technologies, "What Questions Should Manufacturers Ask Before Hiring an MSP?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/what-questions-should-manufacturers-ask-before-hiring-an-msp
 - Minnesota Department of Employment and Economic Development, "Manufacturing Industry Profile" (2024 data), 320,328 jobs at 8,528 establishments, http://minnesota.gov/deed/assets/manufacturing-profile_tcm1045-595830.pdf
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 """},
@@ -7752,7 +7752,7 @@ Identify the highest-priority technology improvements for the next 12 months wit
 
 ## Sources
 
-- Veracity Technologies, "What Should a Manufacturing Company's IT Roadmap Include Over the Next 12 Months?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/what-should-a-manufacturing-companys-it-roadmap-include-over-the-next-12-months
+- Veracity Technologies, "What Should a Manufacturing Company's IT Roadmap Include Over the Next 12 Months?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/what-should-a-manufacturing-companys-it-roadmap-include-over-the-next-12-months
 - Minnesota Department of Employment and Economic Development, "Manufacturing Industry Profile" (2024 data), 320,328 jobs at 8,528 establishments, http://minnesota.gov/deed/assets/manufacturing-profile_tcm1045-595830.pdf
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 """},
@@ -7829,7 +7829,7 @@ Find out if your IT is built for manufacturing. A free Business Technology Asses
 
 ## Sources
 
-- Veracity Technologies, "Why Do Manufacturing Companies Need a Manufacturing-Focused MSP?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/why-do-manufacturing-companies-need-a-manufacturing-focused-msp
+- Veracity Technologies, "Why Do Manufacturing Companies Need a Manufacturing-Focused MSP?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/why-do-manufacturing-companies-need-a-manufacturing-focused-msp
 - Security Magazine, "47% of Manufacturing Breaches in 2024 Involved Ransomware" (2025), reporting on the Verizon 2025 Data Breach Investigations Report, https://www.securitymagazine.com/articles/print/101763-47-of-manufacturing-breaches-in-2024-involved-ransomware
 - IBM, "Cost of a Data Breach Report 2025" (2025), global average breach cost of USD 4.44 million, https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 """},
@@ -7908,7 +7908,7 @@ See how Veracity compares. A free Business Technology Assessment will benchmark 
 
 ## Sources
 
-- Veracity Technologies, "Best IT Support Companies for Manufacturing Firms in Minneapolis: What to Look For" (original post, published October 14, 2026), https://www.veracitytech.com/blog/best-it-support-companies-for-manufacturing-firms-in-minneapolis-what-to-look-for
+- Veracity Technologies, "Best IT Support Companies for Manufacturing Firms in Minneapolis: What to Look For" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/best-it-support-companies-for-manufacturing-firms-in-minneapolis-what-to-look-for
 - Minnesota Department of Employment and Economic Development, "Manufacturing Industry Profile" (2024 data), 320,328 jobs at 8,528 establishments, http://minnesota.gov/deed/assets/manufacturing-profile_tcm1045-595830.pdf
 - IBM, "Cost of a Data Breach Report 2025" (2025), global average breach cost of USD 4.44 million and US average of USD 10.22 million, https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 """},
@@ -7983,7 +7983,7 @@ Talk through your team, systems, and growth plans to find the support model that
 
 ## Sources
 
-- Veracity Technologies, "Fully Managed IT vs. Co-Managed IT: Which Is Best for a Manufacturing Company?" (original post, published October 14, 2026), https://www.veracitytech.com/blog/fully-managed-it-vs.co-managed-it-which-is-best-for-a-manufacturing-company
+- Veracity Technologies, "Fully Managed IT vs. Co-Managed IT: Which Is Best for a Manufacturing Company?" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/fully-managed-it-vs.co-managed-it-which-is-best-for-a-manufacturing-company
 - Verizon, "2025 DBIR: Credential Stuffing Attack Research and Statistics" (2025), credential abuse as the initial access vector in 22 percent of breaches reviewed, https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 """},
     {"slug": "cyber-insurance-requirements-for-minnesota-manufacturing-companies-what-leaders-need-to-know", "title": "Cyber Insurance Requirements for Minnesota Manufacturing Companies: What Leaders Need to Know", "excerpt": "Carriers now expect Minnesota manufacturers to show specific security controls before they will write or renew a policy: MFA, endpoint protection, email security, tested backups, training, and a documented incident response plan.", "category": "Manufacturing", "published_date": "2026-10-14", "read_time": "6 min read", "content": """Cyber insurance carriers now expect Minnesota manufacturers to show specific security controls before they will write or renew a policy. The controls reviewed most often are MFA, endpoint protection, email security, tested backups, security awareness training, and a documented incident response plan. Requirements vary by carrier, so your policy application is the final word, but these controls are a reliable place to start.
@@ -8056,7 +8056,7 @@ Review your controls against common carrier requirements and close gaps before y
 
 ## Sources
 
-- Veracity Technologies, "Cyber Insurance Requirements for Minnesota Manufacturing Companies: What Leaders Need to Know" (original post, published October 14, 2026), https://www.veracitytech.com/blog/cyber-insurance-requirements-for-minnesota-manufacturing-companies-what-leaders-need-to-know
+- Veracity Technologies, "Cyber Insurance Requirements for Minnesota Manufacturing Companies: What Leaders Need to Know" (original post, published October 14, 2026), https://www.veracitytechmn.com/resources/cyber-insurance-requirements-for-minnesota-manufacturing-companies-what-leaders-need-to-know
 - IBM, "Cost of a Data Breach Report 2025" (2025), global average breach cost of USD 4.44 million and US average of USD 10.22 million, https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report" (2025), BEC losses of $2.77 billion across 21,442 complaints, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 """},
@@ -8840,7 +8840,7 @@ Yes. Treat software, cloud, and hardware as one technology budget so a rise in o
 
 ## Sources
 
-- Veracity Technologies, "5 Early Warning Signs Your IT Budget Needs Attention," November 9, 2026, https://www.veracitytech.com/blog/5-signs-of-changing-conditions-in-your-it-spending
+- Veracity Technologies, "5 Early Warning Signs Your IT Budget Needs Attention," November 9, 2026, https://www.veracitytechmn.com/resources/5-signs-of-changing-conditions-in-your-it-spending
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
 """},
     {"slug": "5-signs-your-business-is-reacting-instead-of-preparing", "title": "5 Signs Your Business Needs Better Recovery Planning", "excerpt": "Most businesses do not choose to be reactive, they just never get around to preparing. These five signs show your recovery plan is thinner than you think, and how to fix it before a disruption proves it.", "category": "Business Continuity", "published_date": "2026-09-21", "read_time": "5 min read", "content": """If every outage, cyber incident, or hardware failure turns into a scramble, your business is reacting instead of preparing. The direct answer is simple: prepared businesses are not luckier, they have a tested recovery plan, a team that knows its role, and backups they have actually restored. If you are an Owner or CEO, the pain is the phone call that pulls you out of serving customers and into crisis management, and the fix starts with the five signs below.
@@ -8904,7 +8904,7 @@ No. Insurance can help with costs after an incident, but it does not restore you
 
 ## Sources
 
-- Veracity Technologies, "5 Signs Your Business Needs Better Recovery Planning," September 21, 2026, https://www.veracitytech.com/blog/5-signs-your-business-is-reacting-instead-of-preparing
+- Veracity Technologies, "5 Signs Your Business Needs Better Recovery Planning," September 21, 2026, https://www.veracitytechmn.com/resources/5-signs-your-business-is-reacting-instead-of-preparing
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 23, 2025, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 """},
@@ -8962,7 +8962,7 @@ Budget the likely scenario and keep a separate line for conditional growth, so a
 
 ## Sources
 
-- Veracity Technologies, "5 Things Your IT Provider Should Help You Budget For," November 23, 2026, https://www.veracitytech.com/blog/5-things-your-it-service-provider-should-help-you-forecast
+- Veracity Technologies, "5 Things Your IT Provider Should Help You Budget For," November 23, 2026, https://www.veracitytechmn.com/resources/5-things-your-it-service-provider-should-help-you-forecast
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
 """},
     {"slug": "6-free-cybersecurity-improvements-you-can-make-today", "title": "6 Quick Cybersecurity Fixes to Reduce Risk Fast", "excerpt": "You do not need a big project or a big budget to lower your cyber risk this week. These six free fixes close the gaps attackers look for first, and any Twin Cities small business can start them now.", "category": "Cybersecurity", "published_date": "2026-10-26", "read_time": "6 min read", "content": """Cybersecurity is too often framed as a technology issue, yet the real danger usually comes from everyday security basics that have been overlooked, postponed, or applied inconsistently. The direct answer: six free improvements, multi-factor authentication, closing unused accounts, limiting admin rights, turning on automatic updates, using a password manager, and testing your backups, will lower your risk more this week than any single product purchase. If you are an Owner or CEO wondering where to start, start here, because these are the gaps attackers check first.
@@ -9019,7 +9019,7 @@ No. They are the foundation, not the whole building. They make the rest of your 
 
 ## Sources
 
-- Veracity Technologies, "6 Quick Cybersecurity Fixes to Reduce Risk Fast," October 26, 2026, https://www.veracitytech.com/blog/6-free-cybersecurity-improvements-you-can-make-today
+- Veracity Technologies, "6 Quick Cybersecurity Fixes to Reduce Risk Fast," October 26, 2026, https://www.veracitytechmn.com/resources/6-free-cybersecurity-improvements-you-can-make-today
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 23, 2025, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - Verizon, "2025 Data Breach Investigations Report," April 2025, summary at https://www.beyondidentity.com/resource/verizon-dbir-2025-access-is-still-the-point-of-failure
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
@@ -9083,7 +9083,7 @@ A scam where an attacker impersonates an executive, vendor, or client to trick a
 
 ## Sources
 
-- Veracity Technologies, "AI Phishing Threats and How to Protect Your Business," October 12, 2026, https://www.veracitytech.com/blog/dont-get-hooked-understanding-and-preventing-phishing-scams
+- Veracity Technologies, "AI Phishing Threats and How to Protect Your Business," October 12, 2026, https://www.veracitytechmn.com/resources/dont-get-hooked-understanding-and-preventing-phishing-scams
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 23, 2025, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - Verizon, "2025 Data Breach Investigations Report," April 2025, summary at https://www.beyondidentity.com/resource/verizon-dbir-2025-access-is-still-the-point-of-failure
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
@@ -9146,7 +9146,7 @@ A scan finds technical weaknesses on your systems. An assessment goes further, c
 
 ## Sources
 
-- Veracity Technologies, "How Long Does a Cybersecurity Risk Assessment Take, and What Happens Afterward?" November 3, 2026, https://www.veracitytech.com/blog/how-long-does-a-cybersecurity-risk-assessment-take
+- Veracity Technologies, "How Long Does a Cybersecurity Risk Assessment Take, and What Happens Afterward?" November 3, 2026, https://www.veracitytechmn.com/resources/how-long-does-a-cybersecurity-risk-assessment-take
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 23, 2025, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 """},
@@ -9201,7 +9201,7 @@ Every account that holds business data, money, or administrative power, yes. Sta
 
 ## Sources
 
-- Veracity Technologies, "Is Multi-Factor Authentication Enough to Protect a Small Business on Its Own?" November 5, 2026, https://www.veracitytech.com/blog/is-multi-factor-authentication-enough-for-small-business
+- Veracity Technologies, "Is Multi-Factor Authentication Enough to Protect a Small Business on Its Own?" November 5, 2026, https://www.veracitytechmn.com/resources/is-multi-factor-authentication-enough-for-small-business
 - Verizon, "2025 Data Breach Investigations Report," April 2025, summary at https://www.beyondidentity.com/resource/verizon-dbir-2025-access-is-still-the-point-of-failure
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 23, 2025, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
@@ -9271,7 +9271,7 @@ Accounts should be disabled the same day, licenses reclaimed, the device returne
 
 ## Sources
 
-- Veracity Technologies, "IT Costs to Plan for With Every New Hire," November 2, 2026, https://www.veracitytech.com/blog/it-costs-to-plan-for-with-every-new-hire
+- Veracity Technologies, "IT Costs to Plan for With Every New Hire," November 2, 2026, https://www.veracitytechmn.com/resources/it-costs-to-plan-for-with-every-new-hire
 - Verizon, "2025 Data Breach Investigations Report," April 2025, summary at https://www.beyondidentity.com/resource/verizon-dbir-2025-access-is-still-the-point-of-failure
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
 """},
@@ -9342,7 +9342,7 @@ MDR typically costs more, because it includes analyst time and active response r
 
 ## Sources
 
-- Veracity Technologies, "MDR vs. MSSP: Which Cybersecurity Service Does a Minneapolis SMB Actually Need?" October 22, 2026, https://www.veracitytech.com/blog/mdr-vs-mssp-minneapolis-smb
+- Veracity Technologies, "MDR vs. MSSP: Which Cybersecurity Service Does a Minneapolis SMB Actually Need?" October 22, 2026, https://www.veracitytechmn.com/resources/mdr-vs-mssp-minneapolis-smb
 - FBI Internet Crime Complaint Center, "2024 Internet Crime Report," April 23, 2025, https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
 - Verizon, "2025 Data Breach Investigations Report," April 2025, summary at https://www.beyondidentity.com/resource/verizon-dbir-2025-access-is-still-the-point-of-failure
 - IBM, "Cost of a Data Breach Report 2025," July 30, 2025, https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91
@@ -9416,7 +9416,7 @@ If you would like a second set of eyes on your midyear review, Veracity Technolo
 ## Sources
 
 - Verizon, 2025 Data Breach Investigations Report, published April 2025. Stolen credentials were the initial access vector in 22 percent of breaches. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
-- Veracity Technologies, Midyear IT Review: 4 Areas to Check Now, published July 13, 2026. https://www.veracitytech.com/blog/midyear-reality-check-whats-changed-in-your-systems-since-january
+- Veracity Technologies, Midyear IT Review: 4 Areas to Check Now, published July 13, 2026. https://www.veracitytechmn.com/resources/midyear-reality-check-whats-changed-in-your-systems-since-january
 """},
     {"slug": "more-tools-wont-fix-your-weak-security", "title": "How an Overloaded Security Stack Increases Risk", "excerpt": "Every new security tool promised to close a gap, but a crowded stack can slow response, bury real alerts, and leave dangerous gaps. Strategy, not volume, is what makes security work.", "category": "Cybersecurity", "published_date": "2026-10-19", "read_time": "6 min read", "content": """Adding another security tool feels like progress, but a crowded stack can make your business less secure, not more. For an Operations VP, the pain is familiar: your team juggles dashboards, chases alerts, and pays for overlapping products, yet nobody can say with confidence where the real gaps are.
 
@@ -9485,7 +9485,7 @@ More tools will not fix weak security. A clear strategy, tuned alerts, verified 
 ## Sources
 
 - IBM, Cost of a Data Breach Report 2025, published July 30, 2025. Global average breach cost 4.44 million dollars; United States average 10.22 million dollars. https://uk.newsroom.ibm.com/2025-cost-of-data-breach-UK
-- Veracity Technologies, How an Overloaded Security Stack Increases Risk, published October 19, 2026. https://www.veracitytech.com/blog/more-tools-wont-fix-your-weak-security
+- Veracity Technologies, How an Overloaded Security Stack Increases Risk, published October 19, 2026. https://www.veracitytechmn.com/resources/more-tools-wont-fix-your-weak-security
 """},
     {"slug": "shadow-ai-vs.shadow-it-why-the-new-threat-to-your-business-data-is-sitting-in-your-browser", "title": "Shadow AI vs. Shadow IT: Why the New Threat to Your Business Data Is Sitting in Your Browser", "excerpt": "Shadow IT left footprints your team could find. Shadow AI leaves none: an employee can paste client data into a browser chatbot and your logs will show nothing but normal web traffic. Here is the comparison that matters, and what to do about it.", "category": "AI & Automation", "published_date": "2026-07-21", "read_time": "6 min read", "content": """Your employee just pasted your firm's quarterly financial projections into a public chatbot to write a board summary, and you have no idea it happened. For an Owner or CEO, that is the uncomfortable truth about shadow AI: it does not ask for permission, it does not install anything, and your standard IT monitoring was never built to catch it. The useful comparison is shadow AI versus shadow IT, the older problem your team already learned to manage.
 
@@ -9559,7 +9559,7 @@ AI adoption in the workplace is not reversing. The decision is not AI versus no 
 - IBM, Cost of a Data Breach Report 2025, published July 30, 2025. Twenty percent of organizations studied reported a breach caused by shadow AI, averaging 670,000 dollars in additional breach costs. https://uk.newsroom.ibm.com/2025-cost-of-data-breach-UK
 - OpenAI, March 2023 ChatGPT data exposure incident, disclosed March 24, 2023, as reported by The Hacker News. A bug in the redis-py library exposed chat history titles and payment information of 1.2 percent of ChatGPT Plus subscribers active during a nine-hour window. https://thehackernews.com/2023/03/openai-reveals-redis-bug-behind-chatgpt.html
 - Verizon, 2025 Data Breach Investigations Report, published April 2025. Stolen credentials were the initial access vector in 22 percent of breaches. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
-- Veracity Technologies, Shadow AI vs. Shadow IT, published July 21, 2026. https://www.veracitytech.com/blog/shadow-ai-vs.shadow-it-why-the-new-threat-to-your-business-data-is-sitting-in-your-browser"""},
+- Veracity Technologies, Shadow AI vs. Shadow IT, published July 21, 2026. https://www.veracitytechmn.com/resources/shadow-ai-vs.shadow-it-why-the-new-threat-to-your-business-data-is-sitting-in-your-browser"""},
     {"slug": "the-hidden-costs-quietly-draining-your-it-budget", "title": "Cut Hidden IT Costs: Q4 Tech Budget Review Tips", "excerpt": "Unused licenses, duplicate tools, and forgotten accounts from former employees quietly drain your IT budget all year. A Q4 review finds the money before next year's plan locks it in.", "category": "Managed IT", "published_date": "2026-11-16", "read_time": "6 min read", "content": """Just like finding forgotten cash in a coat pocket when the seasons change, a close look at your IT budget can turn up money you did not know you were losing. For a CFO or Controller, the pain is the opposite of a crisis: nothing is broken, yet the technology bill keeps growing while nobody can explain exactly what it buys.
 
 Q4 is the perfect window to dig into next year's technology spending plan and uncover dollars that could be put to better use. Smart IT budgeting is about striking the right balance. Chasing the lowest-cost option can leave you just as mismatched as overspending on tools nobody touches. The real goal is spending exactly what is needed to get the results your business depends on. Here are five areas worth a second look.
@@ -9629,7 +9629,7 @@ If you need help reviewing your budget to identify where adjustments are needed,
 ## Sources
 
 - Verizon, 2025 Data Breach Investigations Report, published April 2025. Stolen credentials were the initial access vector in 22 percent of breaches. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
-- Veracity Technologies, Cut Hidden IT Costs: Q4 Tech Budget Review Tips, published November 16, 2026. https://www.veracitytech.com/blog/the-hidden-costs-quietly-draining-your-it-budget
+- Veracity Technologies, Cut Hidden IT Costs: Q4 Tech Budget Review Tips, published November 16, 2026. https://www.veracitytechmn.com/resources/the-hidden-costs-quietly-draining-your-it-budget
 """},
     {"slug": "the-longest-day-of-the-year-and-youre-still-out-of-time", "title": "The Longest Day of the Year and You’re Still Out of Time", "excerpt": "Minnesota gives you the longest day of the year in late June, and bad technology still eats it. The problem is not hours. It is the small IT interruptions that shatter focus all day long.", "category": "Managed IT", "published_date": "2026-06-08", "read_time": "5 min read", "content": """Late June in Minnesota is glorious. We get the longest day of the year, offering endless daylight to finally catch up on work before hitting a patio in St. Paul. For an Owner or CEO, the promise is real, and so is the disappointment: the day fills up just as fast as a January afternoon, and you end it feeling just as far behind.
 
@@ -9697,7 +9697,7 @@ Late June gives Minnesota the most daylight of the year. You should spend it on 
 
 ## Sources
 
-- Veracity Technologies, The Longest Day of the Year and You're Still Out of Time, published June 8, 2026. https://www.veracitytech.com/blog/the-longest-day-of-the-year-and-youre-still-out-of-time
+- Veracity Technologies, The Longest Day of the Year and You're Still Out of Time, published June 8, 2026. https://www.veracitytechmn.com/resources/the-longest-day-of-the-year-and-youre-still-out-of-time
 """},
     {"slug": "the-most-dangerous-risks-in-your-business-dont-swim-on-the-surface", "title": "Summer Cyber Threats to Watch in Business", "excerpt": "Like a shark, the threats that cost Twin Cities businesses the most never announce themselves. Fake vendor invoices, phishing aimed at distracted summer staff, and compromised vendors do their damage below the surface.", "category": "Cybersecurity", "published_date": "2026-07-20", "read_time": "6 min read", "content": """At first glance, the water seems peaceful. That is exactly why Shark Week grabs attention every year: the threat is never obvious on the surface. The real danger is what is already moving below.
 
@@ -9773,7 +9773,7 @@ The most dangerous risks in your business do not swim on the surface. They move 
 
 - FBI Internet Crime Complaint Center, 2024 Internet Crime Report, published April 2025. Business email compromise caused 2.77 billion dollars in losses across 21,442 incidents; phishing drew 193,407 complaints, the most of any crime type. https://www.proofpoint.com/us/blog/email-and-cloud-threats/email-attacks-drive-record-cybercrime-losses-2024
 - Verizon, 2025 Data Breach Investigations Report, published April 2025. Stolen credentials were the initial access vector in 22 percent of breaches. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
-- Veracity Technologies, Summer Cyber Threats to Watch in Business, published July 20, 2026. https://www.veracitytech.com/blog/the-most-dangerous-risks-in-your-business-dont-swim-on-the-surface
+- Veracity Technologies, Summer Cyber Threats to Watch in Business, published July 20, 2026. https://www.veracitytechmn.com/resources/the-most-dangerous-risks-in-your-business-dont-swim-on-the-surface
 """},
     {"slug": "think-your-cloud-data-is-safe-think-again", "title": "Cloud Data Backup Risks and Recovery Strategies", "excerpt": "Microsoft 365 and Google Workspace keep your team connected, but they do not back up your data for you. Here are the five ways cloud data is lost, and what a real recovery plan looks like.", "category": "Cybersecurity", "published_date": "2026-08-10", "read_time": "6 min read", "content": """Too many companies keep their documents in Microsoft 365 or Google Workspace and believe that means their data is fully protected. It does not. For an Operations VP, the pain hits on the day a critical file disappears and someone says, "But it is in the cloud, so we can get it back," and nobody can say how, or how long it will take.
 
@@ -9839,7 +9839,7 @@ Your cloud provider keeps the platform running. Protecting your data is your job
 
 - Microsoft Support, Restore deleted items from the site collection recycle bin. In SharePoint in Microsoft 365, items are retained for 93 days from the time they are deleted. https://support.microsoft.com/en-gb/sharepoint/admin/restore-deleted-items-from-the-site-collection-recycle-bin
 - IBM, Cost of a Data Breach Report 2025, published July 30, 2025. The mean time to identify and contain a breach fell to 241 days. https://uk.newsroom.ibm.com/2025-cost-of-data-breach-UK
-- Veracity Technologies, Cloud Data Backup Risks and Recovery Strategies, published August 10, 2026. https://www.veracitytech.com/blog/think-your-cloud-data-is-safe-think-again
+- Veracity Technologies, Cloud Data Backup Risks and Recovery Strategies, published August 10, 2026. https://www.veracitytechmn.com/resources/think-your-cloud-data-is-safe-think-again
 """},
     {"slug": "what-ai-cant-do-when-your-systems-go-down", "title": "AI Monitoring vs Recovery: What Businesses Need", "excerpt": "Your AI monitoring tool spotted the outage in seconds, and then it did nothing to fix it. Detection is not recovery. The difference is a tested playbook, and most businesses have never run theirs.", "category": "Business Continuity", "published_date": "2026-08-24", "read_time": "5 min read", "content": """It is 4 a.m., and an alert has just jolted you awake. A critical system is down. For an Owner or CEO, that moment is the test of everything you bought and everything you postponed.
 
@@ -9908,7 +9908,7 @@ Spend a few minutes getting clarity. Book a free Business Technology Assessment 
 ## Sources
 
 - IBM, Cost of a Data Breach Report 2025, published July 30, 2025. Global average breach cost 4.44 million dollars; United States average 10.22 million dollars; mean time to identify and contain a breach 241 days. https://uk.newsroom.ibm.com/2025-cost-of-data-breach-UK
-- Veracity Technologies, AI Monitoring vs Recovery: What Businesses Need, published August 24, 2026. https://www.veracitytech.com/blog/what-ai-cant-do-when-your-systems-go-down
+- Veracity Technologies, AI Monitoring vs Recovery: What Businesses Need, published August 24, 2026. https://www.veracitytechmn.com/resources/what-ai-cant-do-when-your-systems-go-down
 """},
     {"slug": "what-is-ai-as-a-service-aiaas-a-plain-english-guide-for-minneapolis-business-owners", "title": "What Is AI as a Service (AIaaS)? A Plain-English Guide for Minneapolis Business Owners", "excerpt": "AI as a Service gives your Twin Cities business enterprise-grade AI without hiring a data science team: managed, subscription-based tools that work inside a security boundary you control.", "category": "AI & Automation", "published_date": "2026-07-14", "read_time": "6 min read", "content": """Your employees are probably already using ChatGPT at work right now, and if your business has not set any rules around it, there is a real chance client data has already been pasted into a public AI tool your company does not control. For an Owner or CEO, that is the gap AI as a Service exists to close: your team gets the productivity tools they want, inside a security boundary you control.
 
@@ -9996,7 +9996,7 @@ AI as a Service is how a Twin Cities business gets enterprise-grade AI without e
 ## Sources
 
 - IBM, Cost of a Data Breach Report 2025, published July 30, 2025. Twenty percent of organizations studied reported a shadow AI breach, averaging 670,000 dollars in additional costs. https://uk.newsroom.ibm.com/2025-cost-of-data-breach-UK
-- Veracity Technologies, What Is AI as a Service (AIaaS)? A Plain-English Guide for Minneapolis Business Owners, published July 14, 2026. https://www.veracitytech.com/blog/what-is-ai-as-a-service-aiaas-a-plain-english-guide-for-minneapolis-business-owners
+- Veracity Technologies, What Is AI as a Service (AIaaS)? A Plain-English Guide for Minneapolis Business Owners, published July 14, 2026. https://www.veracitytechmn.com/resources/what-is-ai-as-a-service-aiaas-a-plain-english-guide-for-minneapolis-business-owners
 """},
     {"slug": "what-is-dark-web-monitoring-minneapolis-business", "title": "What Is Dark Web Monitoring - and Should Your Minneapolis Business Be Using It?", "excerpt": "Your employee's work email and password may already be listed for sale on a dark web marketplace, and nobody will tell you unless someone is watching. Here is what monitoring catches, what it cannot do, and why the response after the alert matters most.", "category": "Cybersecurity", "published_date": "2026-10-29", "read_time": "6 min read", "content": """Your employee's work email and password may already be listed for sale on a dark web marketplace right now, and your business will not get a notification unless someone is actively watching for it. For an Owner or CEO, the question is straightforward: what is dark web monitoring, and is it genuinely useful for a small business, or just another vendor scare tactic?
 
@@ -10068,7 +10068,7 @@ Your credentials are probably already out there somewhere, in a breach you never
 ## Sources
 
 - Verizon, 2025 Data Breach Investigations Report, published April 2025. Stolen credentials were the initial access vector in 22 percent of breaches; 88 percent of basic web application attacks involved stolen credentials. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
-- Veracity Technologies, What Is Dark Web Monitoring, and Should Your Minneapolis Business Be Using It?, published October 29, 2026. https://www.veracitytech.com/blog/what-is-dark-web-monitoring-minneapolis-business
+- Veracity Technologies, What Is Dark Web Monitoring, and Should Your Minneapolis Business Be Using It?, published October 29, 2026. https://www.veracitytechmn.com/resources/what-is-dark-web-monitoring-minneapolis-business
 """},
     {"slug": "what-is-soc-2-compliance", "title": "What Is SOC 2 Compliance and Why You Need It", "excerpt": "SOC 2 is the independent audit standard that separates IT providers who can prove their security from those who can only describe it. Here is what the five trust criteria cover, the difference between Type I and Type II, and what to ask your MSP.", "category": "Compliance", "published_date": "2025-08-07", "read_time": "6 min read", "content": """In today's cybersecurity landscape, "trust but verify" is essential. For a Compliance Lead, the pain is concrete: your clients, your cyber insurer, and your auditors all ask for proof that your IT provider protects data properly, and a sales deck is not proof. That is why SOC 2 compliance, short for System and Organization Controls 2, is quickly becoming a non-negotiable standard when choosing a Managed Services Provider. Choosing an IT partner without this kind of independent verification puts your systems, and your clients, at unnecessary risk.
 
@@ -10157,7 +10157,7 @@ SOC 2 is how you separate an IT provider that can prove its security from one th
 
 - American Institute of Certified Public Accountants (AICPA), Trust Services Criteria. SOC 2 evaluates a service organization against five criteria: security, availability, processing integrity, confidentiality, and privacy. Type I assesses design at a point in time; Type II tests effectiveness over a period, typically 6 to 12 months. https://www.sanity.io/glossary/soc-2-compliance
 - CloudQuery, What Is SOC 2? Technical Guide. Type I attests controls are designed appropriately at a point in time; Type II attests controls operated effectively over a period, typically 6 to 12 months. https://www.cloudquery.io/blog/what-is-soc2-compliance
-- Veracity Technologies, What Is SOC 2 Compliance and Why You Need It, published August 7, 2025. https://www.veracitytech.com/blog/what-is-soc-2-compliance
+- Veracity Technologies, What Is SOC 2 Compliance and Why You Need It, published August 7, 2025. https://www.veracitytechmn.com/resources/what-is-soc-2-compliance
 """},
     {"slug": "your-biggest-cybersecurity-risk-might-be-inside-the-house", "title": "Insider Threats: Types, Risks and Warning Signs", "excerpt": "The most expensive breaches are often the ones that start with a trusted login, not a broken firewall. Here is how insider risk works, why it costs more than outside attacks, and the controls that keep trusted access from becoming your biggest exposure.", "category": "Cybersecurity", "published_date": "2026-10-05", "read_time": "6 min read", "content": """The biggest cybersecurity risk to your business might already have a key to the building. For an Owner or CEO, that is the hardest threat to accept: the danger is not always a stranger breaking in. Sometimes it is a trusted employee, a departing team member, or a well-meaning staffer who makes one careless mistake.
 
