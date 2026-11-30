@@ -196,6 +196,7 @@ https://www.veracitytechmn.com/client-success
 Testimonials organized by Financial Services, Manufacturing, Construction, and general MSP success stories.
 
 ## Blog / Resources
+- Polaris Paid $1,060,986 for Ignoring Website Opt-Outs. Minnesota's Privacy Law Has Teeth Now: https://www.veracitytechmn.com/resources/minnesota-consumer-data-privacy-act-fines-polaris
 - One Checkbox Voided a $1 Million Cyber Policy. Your 2027 Renewal Asks the Same Question?: https://www.veracitytechmn.com/resources/cyber-insurance-renewal-2027-what-underwriters-require-minnesota
 - 1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week: https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do
 - Your Bank Was Not Hacked. Its Vendor Was. What the Chase, Visa and Mastercard Leak Means for Minnesota Firms: https://www.veracitytechmn.com/resources/jpmorgan-visa-mastercard-vendor-breach-what-minnesota-firms-should-do
@@ -205,7 +206,6 @@ Testimonials organized by Financial Services, Manufacturing, Construction, and g
 - 6 Questions Smart Companies Ask Their IT Provider Every Quarter: https://www.veracitytechmn.com/resources/6-questions-smart-companies-ask-their-it-provider-every-quarter
 - Managed IT vs. IT Compliance: Do You Need Both?: https://www.veracitytechmn.com/resources/managed-it-vs-it-compliance-services-whats-the-difference-and-do-you-need-both
 - What Happens to Your Data When Employees Use ChatGPT at Work?: https://www.veracitytechmn.com/resources/what-happens-to-your-data-when-employees-use-chatgpt-at-work-the-risk-minneapolis-firms-cant-ignore
-- What a Real IT Compliance Audit Looks Like: https://www.veracitytechmn.com/resources/what-a-real-it-compliance-audit-looks-like-and-how-minneapolis-businesses-can-prepare
 
 ## Business Technology Assessment (Central Authority Page)
 https://www.veracitytechmn.com/business-technology-assessment
