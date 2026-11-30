@@ -1,4 +1,4 @@
-# Dependabot — weekly dependency and security updates for veracitytechmn.com
+# Dependabot, weekly dependency and security updates for veracitytechmn.com
 # (BFreezeVT/VT). Opens PRs only. Nothing auto-merges, nothing auto-deploys.
 version: 2
 updates:

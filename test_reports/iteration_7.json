@@ -6,7 +6,7 @@
     "Service areas index page renders with all 21 city cards",
     "City card links navigate to correct /service-areas/:citySlug URLs",
     "Minneapolis page renders with unique headline 'Minneapolis IT Support That Moves at Your Speed'",
-    "Edina page renders with unique headline 'Edina's Businesses Expect Excellence — So Does Our IT'",
+    "Edina page renders with unique headline 'Edina's Businesses Expect Excellence , So Does Our IT'",
     "Shakopee page renders with unique headline 'Shakopee IT Services for a City That's Booming'",
     "Each city page displays unique local industries (5 per city tested)",
     "Each city page displays unique neighborhoods/areas tags (5 per city tested)",
