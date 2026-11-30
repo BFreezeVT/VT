@@ -5,7 +5,7 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-# AI & LLM Crawlers — Explicitly Allowed
+# AI & LLM Crawlers, Explicitly Allowed
 User-agent: GPTBot
 Allow: /
 
@@ -57,7 +57,7 @@ Allow: /
 User-agent: DeepSeekBot
 Allow: /
 
-# LLMs.txt — AI-optimized content summary
+# LLMs.txt, AI-optimized content summary
 # https://www.veracitytechmn.com/llms.txt
 
 # Sitemap

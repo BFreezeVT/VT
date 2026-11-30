@@ -104,7 +104,7 @@ None.
 - Mocked: Calendar booking in Cyber Risk Scorecard (UX mockup only, but captures lead).
 
 **3rd Party Integrations**:
-- SMTP Integration (Gmail App Password) — Requires User Credentials (Provided in )
+- SMTP Integration (Gmail App Password), Requires User Credentials (Provided in )
 - Google Analytics 4 () 
 
 **Testing status**:

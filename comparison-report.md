@@ -1,21 +1,21 @@
 # Veracity Technologies Website Comparison
-## Current Site (veracitytech.com) vs. New Site — Full SEO/AEO/GEO Analysis
+## Current Site (veracitytech.com) vs. New Site , Full SEO/AEO/GEO Analysis
 
-*Prepared for partner review — April 2026*
+*Prepared for partner review , April 2026*
 
 ---
 
 ## EXECUTIVE SUMMARY
 
-The current veracitytech.com has a solid content foundation — good copy, real client testimonials, award badges (CRN MSP 500, Channel Partners MSP 501), and 6 FAQ entries using legacy Microdata schema. However, it lacks the structured data infrastructure, AI optimization, and content depth that modern search engines and AI platforms require to surface content in search results, AI-generated answers, and voice search responses.
+The current veracitytech.com has a solid content foundation , good copy, real client testimonials, award badges (CRN MSP 500, Channel Partners MSP 501), and 6 FAQ entries using legacy Microdata schema. However, it lacks the structured data infrastructure, AI optimization, and content depth that modern search engines and AI platforms require to surface content in search results, AI-generated answers, and voice search responses.
 
-The new site retains everything that works about the current site and layers on 183+ JSON-LD schemas, 132 FAQ question-and-answer pairs, 45 city-specific landing pages, 4 deep industry pages, 10 SEO-optimized blog articles, a full AI crawler optimization suite, and interactive lead generation tools — all designed to make Veracity Technologies the most findable managed IT provider in the Twin Cities metro.
+The new site retains everything that works about the current site and layers on 183+ JSON-LD schemas, 132 FAQ question-and-answer pairs, 45 city-specific landing pages, 4 deep industry pages, 10 SEO-optimized blog articles, a full AI crawler optimization suite, and interactive lead generation tools , all designed to make Veracity Technologies the most findable managed IT provider in the Twin Cities metro.
 
 ---
 
 ## 1. STRUCTURED DATA (SCHEMA MARKUP)
 
-Schema markup tells search engines and AI systems exactly what your content means — not just what it says. Google explicitly recommends JSON-LD format over legacy Microdata.
+Schema markup tells search engines and AI systems exactly what your content means , not just what it says. Google explicitly recommends JSON-LD format over legacy Microdata.
 
 | Schema Type | Current Site | New Site |
 |-------------|-------------|---------|
@@ -26,7 +26,7 @@ Schema markup tells search engines and AI systems exactly what your content mean
 | **BreadcrumbList** | None | **51** (every subpage: Home > Section > Page) |
 | **Service** | None | **12** (8 on homepage ItemList + 4 on industry pages) |
 | **ProfessionalService** | None | **1** (full address, OfferCatalog, 10 areaServed cities) |
-| **HowTo** | None | **1** (4-step audit process — directly extractable by AI) |
+| **HowTo** | None | **1** (4-step audit process , directly extractable by AI) |
 | **Review** | None | **10** (real client reviews with 5-star ratings and dates) |
 | **AggregateRating** | None | **1** (4.9 rating, 60 reviews) |
 | **DefinedTermSet** | None | **15 cybersecurity term definitions** |
@@ -45,14 +45,14 @@ Schema markup tells search engines and AI systems exactly what your content mean
 | Content | Current Site | New Site |
 |---------|-------------|---------|
 | **City/service area pages** | 13 | **45** |
-| **New cities added** | — | Edina, Lakeville, Shakopee, Richfield, Roseville, Coon Rapids, Apple Valley, Chanhassen, Excelsior, Victoria, Waconia, Chaska, Stillwater, Blaine, Anoka, Andover, St. Cloud, Wayzata, Mound, Minnetrista, Elk River, Rogers, Albertville, Orono, Medina, Hopkins, Savage, Golden Valley, Prior Lake, Champlin, White Bear Lake, Vadnais Heights |
-| **City page uniqueness** | Template with city name swapped | **Every page 100% unique** — custom headline, description, local industries, neighborhoods, IT challenges, local facts, curated testimonials |
+| **New cities added** | , | Edina, Lakeville, Shakopee, Richfield, Roseville, Coon Rapids, Apple Valley, Chanhassen, Excelsior, Victoria, Waconia, Chaska, Stillwater, Blaine, Anoka, Andover, St. Cloud, Wayzata, Mound, Minnetrista, Elk River, Rogers, Albertville, Orono, Medina, Hopkins, Savage, Golden Valley, Prior Lake, Champlin, White Bear Lake, Vadnais Heights |
+| **City page uniqueness** | Template with city name swapped | **Every page 100% unique** , custom headline, description, local industries, neighborhoods, IT challenges, local facts, curated testimonials |
 | **City-specific FAQ schemas** | None | **3 unique Q&As per city** ("Does Veracity serve [City]?", "What industries in [City]?", "What's the biggest IT challenge in [City]?") |
 | **Industry pages** | 3 (Financial, Manufacturing, Construction) | **4** (added High-Compliance: CMMC, HIPAA, ITAR, FedRAMP) |
 | **Industry page depth** | Basic overview | **Deep content**: 4 unique challenge cards, compliance framework lists, software support lists, industry-specific FAQs, curated testimonials |
 | **Blog/Resources** | None | **10 long-form articles** covering AI threats, SOC 2, ransomware, CMMC, MFA, HIPAA, OT/IT security, shadow AI, wire fraud, zero trust |
-| **Blog features** | — | Category tags, read time, related articles (3 per post), visible publish dates, CTA to audit form, Article schema per post |
-| **Interactive content** | None | **Phishing Detection Game** — 3 difficulty levels, 15 email scenarios, countdown timer, streak scoring, achievement badges, personal bests, share results |
+| **Blog features** | , | Category tags, read time, related articles (3 per post), visible publish dates, CTA to audit form, Article schema per post |
+| **Interactive content** | None | **Phishing Detection Game** , 3 difficulty levels, 15 email scenarios, countdown timer, streak scoring, achievement badges, personal bests, share results |
 | **Client testimonials** | Static testimonials page | **20-testimonial carousel** on homepage (3 visible, infinite loop, prev/next) + curated selections on every city and industry page |
 | **Data citations** | None | **Every statistic has a "View source" popup** with report title, excerpt, and link to original source |
 | **Sitemap URLs** | ~25-30 (estimated) | **70** |
@@ -72,7 +72,7 @@ Schema markup tells search engines and AI systems exactly what your content mean
 | **Open Graph tags** | Not detected in source | **Full** (og:title, og:description, og:image, og:type, og:locale, og:site_name) |
 | **Twitter Cards** | Not detected | **summary_large_image** with title, description, and image |
 | **Geographic meta tags** | None | **geo.region (US-MN), geo.position (lat/lng), geo.placename (Minneapolis-St. Paul)** |
-| **Speakable markup** | None | **Yes** — hero headline and subhead marked for voice search extraction |
+| **Speakable markup** | None | **Yes** , hero headline and subhead marked for voice search extraction |
 | **Semantic HTML** | Basic | **aria-labels on all 14 homepage sections, role=main/navigation/contentinfo** |
 | **Favicon** | Standard | **Branded SVG (navy/teal V mark)** |
 | **Web app manifest** | Unknown | **manifest.json** with brand colors and metadata |
@@ -104,10 +104,10 @@ GEO optimizes content to be referenced by large language models (LLMs) like Chat
 
 | GEO Feature | Current Site | New Site |
 |-------------|-------------|---------|
-| **llms.txt** | None | **11,253 bytes / 174 lines** — complete entity data, all services, 10 FAQs, all stats with sources, 45 service areas, credentials, blog listings |
+| **llms.txt** | None | **11,253 bytes / 174 lines** , complete entity data, all services, 10 FAQs, all stats with sources, 45 service areas, credentials, blog listings |
 | **robots.txt AI crawlers** | Standard (likely blocking some) | **18 AI crawlers explicitly allowed**: GPTBot, ClaudeBot, PerplexityBot, DeepSeekBot, OAI-SearchBot, YouBot, Google-Extended, Bingbot, cohere-ai, meta-externalagent, Amazonbot, Bytespider, Applebot-Extended, anthropic-ai, CCBot, ChatGPT-User, Googlebot |
 | **Entity authority (knowsAbout)** | None in schema | **41 entities** declared in Organization schema (every service, compliance framework, industry, and tool) |
-| **Fact density** | Low — general marketing copy | **Every stat sourced**: IBM 2025, Kiteworks 2025, eSentire 2026, Industrial Cyber 2025, Accenture 2025, DeepStrike 2025, NordStellar 2025 |
+| **Fact density** | Low , general marketing copy | **Every stat sourced**: IBM 2025, Kiteworks 2025, eSentire 2026, Industrial Cyber 2025, Accenture 2025, DeepStrike 2025, NordStellar 2025 |
 | **Entity linking (sameAs)** | None | **3 social profiles** linked in Organization schema (LinkedIn, YouTube, Facebook) |
 | **LocalBusiness per city** | None | **45 city-specific schemas** with unique lat/lng coordinates, zip codes, and areaServed |
 | **Citation-ready content** | Minimal | **10 blog articles** with verifiable statistics, named sources, structured headings, and clear factual statements |
@@ -120,13 +120,13 @@ GEO optimizes content to be referenced by large language models (LLMs) like Chat
 
 | Feature | Current Site | New Site |
 |---------|-------------|---------|
-| **Forms** | 2 (discovery call + IT guide download via Keap/Infusionsoft) | **49 forms** (homepage + 45 cities + 4 industries) — each tracking source page, city, and industry |
+| **Forms** | 2 (discovery call + IT guide download via Keap/Infusionsoft) | **49 forms** (homepage + 45 cities + 4 industries) , each tracking source page, city, and industry |
 | **Form backend** | Keap/Infusionsoft (3rd party) | **MongoDB database** storing company, name, phone, email, source page, source city, source industry, timestamp |
 | **Source tracking** | Unknown | **Every submission tagged** with source_page (homepage/city/industry), source_city, source_industry |
-| **Email notifications** | Through Keap | **SMTP-ready** — built and configured, add credentials to activate |
+| **Email notifications** | Through Keap | **SMTP-ready** , built and configured, add credentials to activate |
 | **Google Analytics** | Unknown | **GA4 (G-1TWJ1K6RJW)** with page views across 70+ pages |
 | **Custom GA4 events** | Unknown | **4 custom events**: generate_lead (form submit), game_start, game_complete (with score), game_share |
-| **Interactive lead gen** | None | **Phishing Detection Game** — scores funnel to "Get Your Free Audit" CTA with GA4 tracking |
+| **Interactive lead gen** | None | **Phishing Detection Game** , scores funnel to "Get Your Free Audit" CTA with GA4 tracking |
 
 ---
 
@@ -150,7 +150,7 @@ GEO optimizes content to be referenced by large language models (LLMs) like Chat
 
 ### New Site Homepage Copy:
 > "Your Business Runs on Technology. We Make Sure It's [Cybersecurity / AI Integration / Compliance / IT Infrastructure]."
-> — with rotating word animation, trust badges (SOC 2, CMMC, 24/7 AI Monitoring, CRN MSP 500), and sourced statistics
+> , with rotating word animation, trust badges (SOC 2, CMMC, 24/7 AI Monitoring, CRN MSP 500), and sourced statistics
 
 ### Current Site Statistics: None with sources
 
@@ -209,6 +209,6 @@ GEO optimizes content to be referenced by large language models (LLMs) like Chat
 
 ---
 
-*Generated from live site analysis — April 2026*
+*Generated from live site analysis , April 2026*
 *New site preview: https://veracity-ai-managed.preview.emergentagent.com*
 *Current site: https://www.veracitytech.com*

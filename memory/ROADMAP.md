@@ -1,4 +1,4 @@
-# Roadmap / Backlog — Veracity Technologies Website
+# Roadmap / Backlog , Veracity Technologies Website
 
 See `/app/memory/PRD.md` for architecture, `/app/memory/CHANGELOG.md` for full session history.
 
@@ -117,7 +117,7 @@ See `/app/memory/PRD.md` for architecture, `/app/memory/CHANGELOG.md` for full s
   testing_agent as a possible future polish item if the user wants to de-duplicate it.
 
 
-## Code review findings (Session 65) — MEDIUM/LOW deferred, user approved HIGH only
+## Code review findings (Session 65) , MEDIUM/LOW deferred, user approved HIGH only
 - ~~HIGH: GTM/gtag/PostHog analytics tags accumulating on every build across all 221 pages~~ -
   FIXED Session 65, see CHANGELOG.
 - **MEDIUM (deferred)**: homepage's 23-question FAQPage JSON-LD schema leaks onto every
