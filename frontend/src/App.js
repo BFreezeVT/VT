@@ -4,6 +4,7 @@ import Navigation from "./sections/Navigation";
 import HeroSection from "./sections/HeroSection";
 import TrustIndicators from "./sections/TrustIndicators";
 import { useEffect, useRef, useCallback, lazy, Suspense } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { useLocation } from "react-router-dom";
 
 // Route-level code splitting - each non-homepage page (and its dependencies like recharts/jspdf)
@@ -220,6 +221,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
+      <SpeedInsights />
     </BrowserRouter>
   );
 }
