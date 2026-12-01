@@ -4,6 +4,7 @@ import Navigation from "./sections/Navigation";
 import HeroSection from "./sections/HeroSection";
 import TrustIndicators from "./sections/TrustIndicators";
 import { useEffect, useRef, useCallback, lazy, Suspense } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { useLocation } from "react-router-dom";
 
 // Route-level code splitting - each non-homepage page (and its dependencies like recharts/jspdf)
@@ -178,49 +179,52 @@ function RouteFallback() {
 
 function App() {
   return (
-    <BrowserRouter>
-      <ScrollToTop />
-      <Suspense fallback={<RouteFallback />}>
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/service-areas" element={<ServiceAreasIndex />} />
-          <Route path="/service-areas/:citySlug" element={<ServiceAreaPage />} />
-          <Route path="/industries/:industrySlug" element={<IndustryPage />} />
-          <Route path="/business-technology-assessment" element={<BusinessTechAssessment />} />
-          <Route path="/resources" element={<BlogIndex />} />
-          <Route path="/resources/:slug" element={<BlogPost />} />
-          <Route path="/cyber-risk-scorecard" element={<CyberRiskScorecard />} />
-          <Route path="/ai-roi-preview" element={<AIROIPreview />} />
-          <Route path="/services/:serviceSlug" element={<ServicePage />} />
-          <Route path="/human-risk-simulation" element={<HumanRiskSimulation />} />
-          <Route path="/client-success" element={<ClientSuccess />} />
-          <Route path="/about" element={<AboutUs />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/careers" element={<Careers />} />
-          <Route path="/testimonials" element={<Testimonials />} />
-          <Route path="/2-free-hours" element={<TwoFreeHours />} />
-          <Route path="/aspirin" element={<Aspirin />} />
-          <Route path="/free-network-assessment" element={<FreeNetworkAssessment />} />
-          <Route path="/initial-consultation" element={<InitialConsultation />} />
-          <Route path="/it-buyers-guide" element={<ITBuyersGuide />} />
-          <Route path="/cyber-security-tip-of-the-week" element={<CyberSecurityTipOfTheWeek />} />
-          <Route path="/mastering-ai" element={<MasteringAI />} />
-          <Route path="/maximizing-ai" element={<MaximizingAI />} />
-          <Route path="/cybersecurity-that-works" element={<CybersecurityThatWorks />} />
-          <Route path="/airia-request" element={<AiriaRequest />} />
-          <Route path="/contact" element={<ContactUs />} />
-          <Route path="/discovery-call" element={<DiscoveryCall />} />
-          <Route path="/soc-2-compliance" element={<SOC2Compliance />} />
-          <Route path="/press-releases" element={<PressReleases />} />
-          <Route path="/support-center" element={<SupportCenter />} />
-          <Route path="/referral-program" element={<ReferralProgram />} />
-          <Route path="/services" element={<ServicesHub />} />
-          <Route path="/industries" element={<IndustriesHub />} />
-          <Route path="/:aiSlug" element={<AIPage />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </Suspense>
-    </BrowserRouter>
+    <>
+      <BrowserRouter>
+        <ScrollToTop />
+        <Suspense fallback={<RouteFallback />}>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/service-areas" element={<ServiceAreasIndex />} />
+            <Route path="/service-areas/:citySlug" element={<ServiceAreaPage />} />
+            <Route path="/industries/:industrySlug" element={<IndustryPage />} />
+            <Route path="/business-technology-assessment" element={<BusinessTechAssessment />} />
+            <Route path="/resources" element={<BlogIndex />} />
+            <Route path="/resources/:slug" element={<BlogPost />} />
+            <Route path="/cyber-risk-scorecard" element={<CyberRiskScorecard />} />
+            <Route path="/ai-roi-preview" element={<AIROIPreview />} />
+            <Route path="/services/:serviceSlug" element={<ServicePage />} />
+            <Route path="/human-risk-simulation" element={<HumanRiskSimulation />} />
+            <Route path="/client-success" element={<ClientSuccess />} />
+            <Route path="/about" element={<AboutUs />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/careers" element={<Careers />} />
+            <Route path="/testimonials" element={<Testimonials />} />
+            <Route path="/2-free-hours" element={<TwoFreeHours />} />
+            <Route path="/aspirin" element={<Aspirin />} />
+            <Route path="/free-network-assessment" element={<FreeNetworkAssessment />} />
+            <Route path="/initial-consultation" element={<InitialConsultation />} />
+            <Route path="/it-buyers-guide" element={<ITBuyersGuide />} />
+            <Route path="/cyber-security-tip-of-the-week" element={<CyberSecurityTipOfTheWeek />} />
+            <Route path="/mastering-ai" element={<MasteringAI />} />
+            <Route path="/maximizing-ai" element={<MaximizingAI />} />
+            <Route path="/cybersecurity-that-works" element={<CybersecurityThatWorks />} />
+            <Route path="/airia-request" element={<AiriaRequest />} />
+            <Route path="/contact" element={<ContactUs />} />
+            <Route path="/discovery-call" element={<DiscoveryCall />} />
+            <Route path="/soc-2-compliance" element={<SOC2Compliance />} />
+            <Route path="/press-releases" element={<PressReleases />} />
+            <Route path="/support-center" element={<SupportCenter />} />
+            <Route path="/referral-program" element={<ReferralProgram />} />
+            <Route path="/services" element={<ServicesHub />} />
+            <Route path="/industries" element={<IndustriesHub />} />
+            <Route path="/:aiSlug" element={<AIPage />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
+      </BrowserRouter>
+      <Analytics />
+    </>
   );
 }
 
