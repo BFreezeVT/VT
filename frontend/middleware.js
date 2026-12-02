@@ -202,6 +202,7 @@ const BLOG_SLUGS = new Set([
   "7-signs-your-it-provider-isnt-proactive",
   "a-rising-threat-every-business-owner-needs-to-take-seriously",
   "ai-cybersecurity-threats-2025",
+  "ai-hackers-break-in-under-three-hours",
   "ai-tools-are-everywhere-heres-how-to-use-them-without-making-a-mess",
   "ai-tools-are-everywhere.heres-how-to-use-them-without-making-a-mess",
   "april-fools-jokes-are-over-but-these-scams-arent-fun-pranks",

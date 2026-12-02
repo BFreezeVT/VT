@@ -196,6 +196,7 @@ https://www.veracitytechmn.com/client-success
 Testimonials organized by Financial Services, Manufacturing, Construction, and general MSP success stories.
 
 ## Blog / Resources
+- AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive: https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours
 - 1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week: https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do
 - Polaris Paid $1,060,986 for Ignoring Website Opt-Outs. Minnesota's Privacy Law Has Teeth Now: https://www.veracitytechmn.com/resources/minnesota-consumer-data-privacy-act-fines-polaris
 - 5 Things Your IT Provider Should Help You Budget For: https://www.veracitytechmn.com/resources/5-things-your-it-service-provider-should-help-you-forecast
@@ -205,7 +206,6 @@ Testimonials organized by Financial Services, Manufacturing, Construction, and g
 - CMMC Phase 2 Suspended: What MN Defense Contractors Still Owe: https://www.veracitytechmn.com/resources/cmmc-phase-2-suspended-what-minnesota-defense-contractors-still-owe
 - Cut Hidden IT Costs: Q4 Tech Budget Review Tips: https://www.veracitytechmn.com/resources/the-hidden-costs-quietly-draining-your-it-budget
 - 5 Early Warning Signs Your IT Budget Needs Attention: https://www.veracitytechmn.com/resources/5-signs-of-changing-conditions-in-your-it-spending
-- Is Multi-Factor Authentication Enough to Protect a Small Business on Its Own?: https://www.veracitytechmn.com/resources/is-multi-factor-authentication-enough-for-small-business
 
 ## Business Technology Assessment (Central Authority Page)
 https://www.veracitytechmn.com/business-technology-assessment
