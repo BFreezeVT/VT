@@ -8,7 +8,7 @@ import cityData from "../data/cityData";
 export default function ServiceAreasIndex() {
   useEffect(() => {
     const title = "IT Support Service Areas | Veracity Technologies";
-    const desc = "Veracity Technologies provides managed IT services and cybersecurity across 45 cities in the Minneapolis-St. Paul metro and Central Minnesota.";
+    const desc = "Veracity Technologies provides managed IT services and cybersecurity across 65 service areas in the Minneapolis-St. Paul metro and Central Minnesota.";
     const url = "https://www.veracitytechmn.com/service-areas";
     document.title = title;
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -70,7 +70,7 @@ export default function ServiceAreasIndex() {
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           name: "IT Support Service Areas - Minneapolis-St. Paul Metro",
-          description: "Veracity Technologies provides managed IT services and cybersecurity across 45 cities in the Minneapolis-St. Paul metro and Central Minnesota.",
+          description: "Veracity Technologies provides managed IT services and cybersecurity across 65 service areas in the Minneapolis-St. Paul metro and Central Minnesota.",
           url: "https://www.veracitytechmn.com/service-areas",
           publisher: { "@type": "Organization", name: "Veracity Technologies" },
         }) }} />
@@ -96,7 +96,7 @@ export default function ServiceAreasIndex() {
               IT Support Across the Twin Cities Metro
             </h1>
             <p className="text-base md:text-lg text-[#94a8be] leading-relaxed max-w-3xl mb-4">
-              We provide managed IT services and cybersecurity to {cityData.length} communities across the Minneapolis-St. Paul metro area. 
+              We provide managed IT services and cybersecurity to {cityData.length} service areas across the Minneapolis-St. Paul metro area. 
               Each city page below features localized content specific to the industries, challenges, and opportunities in that community.
             </p>
             <p className="text-sm text-[#94a8be]/60">Headquartered at 5929 Baker Rd, Suite 420, Minnetonka, MN 55345</p>
