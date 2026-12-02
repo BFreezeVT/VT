@@ -206,7 +206,7 @@ export default function BlogPost() {
 
             {/* Visible last updated */}
             <p className="mt-10 text-[#94a8be]/40 text-xs flex items-center gap-1">
-              <CalendarDays className="w-3 h-3" /> Published {post.published_date} &middot; Last reviewed December 2025
+              <CalendarDays className="w-3 h-3" /> Published {post.published_date} &middot; Last reviewed {post.published_date}
             </p>
           </div>
         </article>
