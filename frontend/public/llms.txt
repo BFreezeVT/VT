@@ -130,8 +130,8 @@ Guarantee: If the audit does not identify at least three actionable improvements
 - 0 minutes unplanned downtime after implementation
 - 80% faster incident response
 
-## Service Areas (36 Cities)
-Minnetonka (HQ), Minneapolis, Saint Paul, Bloomington, Brooklyn Park, Plymouth, Maple Grove, Eden Prairie, Woodbury, Eagan, Burnsville, Twin Cities metro, St. Louis Park, Edina, Lakeville, Shakopee, Richfield, Roseville, Coon Rapids, Apple Valley, Chanhassen, Excelsior, Victoria, Waconia, Chaska, Stillwater, Blaine, Anoka, Andover, St. Cloud, Wayzata, Mound, Minnetrista, Elk River, Rogers, Albertville.
+## Service Areas (65 Cities)
+Minnetonka (HQ), Minneapolis, Saint Paul, Bloomington, Brooklyn Park, Plymouth, Maple Grove, Eden Prairie, Woodbury, Eagan, Burnsville, Twin Cities metro, St. Louis Park, Edina, Lakeville, Shakopee, Richfield, Roseville, Coon Rapids, Apple Valley, Chanhassen, Excelsior, Victoria, Waconia, Chaska, Stillwater, Blaine, Anoka, Andover, St. Cloud, Wayzata, Mound, Minnetrista, Elk River, Rogers, Albertville, Orono, Medina, Hopkins, Savage, Golden Valley, Prior Lake, Champlin, White Bear Lake, Vadnais Heights, Delano, Litchfield, Norwood Young America, Hutchinson, St. Peter, Le Sueur, Belle Plaine, Jordan, Faribault, Northfield, New Prague, Hastings, Mankato, New Ulm, Buffalo, St. Michael, Monticello, Zimmerman, North Branch, Forest Lake.
 
 ## FAQ
 
