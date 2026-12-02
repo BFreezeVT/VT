@@ -64,36 +64,26 @@ export function buildCityStructuredData(city) {
     ],
   };
 
+  // Per-city FAQ written for this city. Falls back to the templated
+  // questions only if a city entry has no custom faq.
+  const cityFaq = Array.isArray(city.faq) && city.faq.length > 0
+    ? city.faq
+    : [
+        { q: `Does Veracity Technologies provide IT support in ${city.name}, Minnesota?`, a: `Yes. Veracity Technologies provides managed IT services, cybersecurity, AI security, and compliance management to businesses in ${city.name}, MN. We cover ${city.neighborhoods.join(", ")} and surrounding areas. Call (952) 941-7333 for a free audit.` },
+        { q: `What industries does Veracity serve in ${city.name}?`, a: `In ${city.name}, we serve ${city.localIndustries.join(", ")}. Each engagement is tailored to the specific compliance requirements and operational needs of your industry.` },
+        { q: `What is the biggest IT challenge for businesses in ${city.name}?`, a: city.localChallenge },
+        { q: `Does Veracity Technologies offer a Business Technology Assessment in ${city.name}?`, a: `Yes. Veracity Technologies offers a free Business Technology Assessment to ${city.name} businesses, scoring technology infrastructure, cybersecurity readiness, compliance readiness, AI readiness, and automation maturity. Call (952) 941-7333 or visit veracitytechmn.com/business-technology-assessment to get started.` },
+        { q: `What AI readiness services does Veracity provide in ${city.name}?`, a: `Veracity Technologies provides AI readiness assessments, AI governance frameworks, and Microsoft Copilot readiness reviews to ${city.name} organizations, helping them adopt AI safely without creating compliance or data exposure risk.` },
+      ];
+
   const faqPage = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: `Does Veracity Technologies provide IT support in ${city.name}, Minnesota?`,
-        acceptedAnswer: { "@type": "Answer", text: `Yes. Veracity Technologies provides managed IT services, cybersecurity, AI security, and compliance management to businesses in ${city.name}, MN. We cover ${city.neighborhoods.join(", ")} and surrounding areas. Call (952) 941-7333 for a free audit.` },
-      },
-      {
-        "@type": "Question",
-        name: `What industries does Veracity serve in ${city.name}?`,
-        acceptedAnswer: { "@type": "Answer", text: `In ${city.name}, we serve ${city.localIndustries.join(", ")}. Each engagement is tailored to the specific compliance requirements and operational needs of your industry.` },
-      },
-      {
-        "@type": "Question",
-        name: `What is the biggest IT challenge for businesses in ${city.name}?`,
-        acceptedAnswer: { "@type": "Answer", text: city.localChallenge },
-      },
-      {
-        "@type": "Question",
-        name: `Does Veracity Technologies offer a Business Technology Assessment in ${city.name}?`,
-        acceptedAnswer: { "@type": "Answer", text: `Yes. Veracity Technologies offers a free Business Technology Assessment to ${city.name} businesses, scoring technology infrastructure, cybersecurity readiness, compliance readiness, AI readiness, and automation maturity. Call (952) 941-7333 or visit veracitytechmn.com/business-technology-assessment to get started.` },
-      },
-      {
-        "@type": "Question",
-        name: `What AI readiness services does Veracity provide in ${city.name}?`,
-        acceptedAnswer: { "@type": "Answer", text: `Veracity Technologies provides AI readiness assessments, AI governance frameworks, and Microsoft Copilot readiness reviews to ${city.name} organizations, helping them adopt AI safely without creating compliance or data exposure risk.` },
-      },
-    ],
+    mainEntity: cityFaq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
   };
 
   return [localBusiness, service, breadcrumbList, faqPage];
