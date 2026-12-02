@@ -14,6 +14,7 @@ import CityHero from "./CityHero";
 import CityAbout from "./CityAbout";
 import CityServices from "./CityServices";
 import CityTestimonials from "./CityTestimonials";
+import CityFAQ from "./CityFAQ";
 import CityFormSection from "./CityFormSection";
 
 const CITY_OG_IMAGE = "https://images.unsplash.com/photo-1585168121124-bc4c43c0251b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxNaW5uZWFwb2xpcyUyMFN0JTIwUGF1bCUyME1pbm5lc290YSUyMHNreWxpbmV8ZW58MHx8fHwxNzg2OTkxNTU5fDA&ixlib=rb-4.1.0&q=85";
@@ -138,6 +139,7 @@ export default function ServiceAreaPage() {
           city={city} cityTestimonials={cityTestimonials} relatedIndustry={relatedIndustry}
           relatedAIPages={relatedAIPages} btaAnchors={btaAnchors}
         />
+        <CityFAQ city={city} />
         <CityFormSection city={city} submitted={submitted} error={error} submitLead={submitLead} />
 
         {/* Other cities */}
