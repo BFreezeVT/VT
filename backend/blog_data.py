@@ -10240,4 +10240,48 @@ Your biggest cybersecurity risk might be inside the house, and that is not a rea
 - Verizon, 2025 Data Breach Investigations Report, published April 2025. Stolen credentials were the initial access vector in 22 percent of breaches. https://www.verizon.com/business/resources/articles/credential-stuffing-attacks-2025-dbir-research/
 - FBI Internet Crime Complaint Center, 2024 Internet Crime Report, published April 2025. Business email compromise caused 2.77 billion dollars in losses across 21,442 incidents. https://www.proofpoint.com/us/blog/email-and-cloud-threats/email-attacks-drive-record-cybercrime-losses-2024
 """}
+,
+    {"slug": "ai-hackers-break-in-under-three-hours", "title": "AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive", "excerpt": "On November 30, 2026, CISA warned that attackers are using AI agents to run intrusions at machine speed, and the FBI says some break-ins reached privileged access in under three hours. The doors they use are the same ones you already know about. Here are the five checks to run this week.", "category": "Cybersecurity", "published_date": "2026-12-02", "read_time": "6 min read", "content": """        On November 30, 2026, the Cybersecurity and Infrastructure Security Agency (CISA) warned that attackers are now using AI agents to run intrusions at machine speed, and the FBI says some went from first contact to privileged access in under three hours. If you run operations at a Twin Cities plant or jobsite, that number should land: when IT goes down, work stops, and the window to catch an intruder is now measured in hours, not days. The good news is in the same warning: the attackers are faster, but the doors they walk through have not changed, and five basics below still decide whether they get in.
+
+        ## What CISA actually warned about
+
+        On November 30, CISA published an alert on agentic offensive frameworks, software that puts a large language model in charge of the hacking tools criminals already use, so one operator can run reconnaissance, exploitation, privilege escalation, and data theft with little human steering. CISA named five frameworks seen in real incidents: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. As of November 2026, the agency has observed and responded to numerous incidents involving these tools across federal agencies, state and local governments, and critical infrastructure.
+
+        These frameworks do not change the tactics attackers use or the vulnerabilities they target. They let attackers work faster and at larger scale, which means more organizations targeted and more attack paths tried against each one. Your firm does not need to be singled out. Automation does that.
+
+        The FBI made the same point. Its November 13 FLASH advisory says ARTEX has been used by criminals and state-aligned groups since at least August 2026, across manufacturing, financial services, healthcare, defense, energy, and legal. Some intrusions went from initial targeting to privileged access in under three hours.
+
+        ## What the AI attacks actually look like
+
+        Three real cases from the last month show the pattern. None started with a zero-day.
+
+        First, CloudSEK reported on November 29 on an exposed server belonging to a Rhysida ransomware affiliate. The operator used an open-source AI coding agent called OpenCode to keep attack sessions going, with handover files between sessions. Every foothold came from a known weakness: leaked VPN credentials on gateways without MFA, default administrator passwords, or an unpatched analytics platform, Metabase, through a flaw (CVE-2026-72898) listed by CISA as known-exploited since August. The operator targeted backups before encrypting, then demanded payment or the data goes public.
+
+        Second, Osaki Electric, a Japanese maker of smart meters, halted production and shipments at three sites in November after attackers entered through a VPN account with no multi-factor authentication. Access began around 1:30 a.m. on November 15, and encryption was confirmed about 57 hours later. Its equipment was never encrypted, but it stopped production systems to keep the infection from spreading, restarting in stages from November 27. Qilin claimed the attack; the company has not confirmed who did it. The lesson for a Minnesota manufacturer is blunt: the way in was a guessed password on a VPN account without MFA, and the cost was ten days of halted production.
+
+        Third, AI leaks data out of firms with no attacker at all. At Johns Hopkins Bayview Medical Center, an employee uploaded a spreadsheet covering 3,182 patients to a public AI tool the hospital had not approved, just to crunch some numbers. The hospital found it the same day, asked the tool's operator to delete the data, and mailed letters to 3,182 patients with a year of free credit monitoring. No hacker was involved. One well-meaning employee with an unapproved tool did what a breach would have done. Your version of that spreadsheet is a bid sheet or a customer list.
+
+        ## Five checks to run this week
+
+        Speed is the change, so speed is what your defenses must match. These five are the ones CISA names.
+
+        1. Put phishing-resistant MFA on every remote door, and delete accounts that do not have it: VPN, email, admin portals, supplier portals, and cloud consoles. Osaki and the Rhysida affiliate both walked through VPN accounts without MFA. If you have one such account left, that is the open door.
+        2. Patch the highest-risk flaws first, and know what faces the internet. CISA says to limit internet-facing assets and prioritize the highest-risk vulnerabilities. The Metabase flaw was on the known-exploited list since August and still open in November. A monthly patch cycle is now a gap measured in weeks.
+        3. Protect backups like production. Keep them offline or immutable, and test a restore, not just a backup job. Rhysida targets backups before encrypting: if the backup is gone, the ransom is the only option.
+        4. Segment the network so one stolen account cannot reach everything. A compromised VPN login should not reach the plant floor, the file server, and finance. Least privilege on every account, admin rights only where the job needs them.
+        5. Rehearse the first hour, and write down your AI rules. If an intruder can reach privileged access in under three hours, an alert that sits in an inbox until morning is a failed control. Someone specific needs to get the alert and know what to do, with the number to call. Publish a one-page AI acceptable use policy naming the approved tools and barring company data from unapproved ones. The Bayview employee was not malicious. A clear rule and a sanctioned alternative would have stopped it.
+
+        ## Questions Minnesota owners are asking
+
+        Do AI attacks change what my business needs to do? No. CISA is explicit: the tactics and the vulnerabilities are the same. What changed is speed and scale, so the basics matter more, not less, and need to happen faster.
+
+        Is a firm our size actually a target? Automation means attackers no longer pick targets by hand. ARTEX has hit firms across manufacturing, financial services, healthcare, and legal since August. A 40-person firm with a VPN and no MFA is as reachable as a 4,000-person firm.
+
+        We already have MFA. Are we done? MFA is the single most important control in this post, and it is not enough on its own. Patching, segmentation, protected backups, and a rehearsed response keep one stolen password from becoming a stopped plant.
+
+        ## The bottom line
+
+        The attackers just got faster. They did not get smarter about your network, and they did not find new doors. The firms that survive close the doors everyone already knows about: MFA on every remote account, patches on the highest-risk flaws, backups an attacker cannot reach, a segmented network, and a first-hour plan that gets used. If you are not sure where your firm stands, Veracity will check it in a free Business Technology Assessment covering remote access, patching, backups, and AI governance. Call (952) 941-7333. More on how AI is being used against businesses: https://www.veracitytechmn.com/resources/inside-look-how-hackers-use-ai-to-attack-your-business. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support.
+
+        Sources: CISA alert, Defending Against Malicious Use of Agentic Offensive Frameworks, November 30, 2026; FBI FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework, November 13, 2026; CloudSEK, Caught in 4K: The Rhysida Files, November 29, 2026; Osaki Electric Industries disclosures, November 18 and 20, 2026; Johns Hopkins Bayview Medical Center release, October 23, 2026, via Becker's Hospital Review. Status checked December 2026."""}
 ]
