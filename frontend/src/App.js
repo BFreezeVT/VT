@@ -1,6 +1,7 @@
 import "@/App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navigation from "./sections/Navigation";
+import PasswordGate from "./components/PasswordGate";
 import HeroSection from "./sections/HeroSection";
 import TrustIndicators from "./sections/TrustIndicators";
 import { useEffect, useRef, useCallback, lazy, Suspense } from "react";
@@ -179,9 +180,10 @@ function RouteFallback() {
 function App() {
   return (
     <BrowserRouter>
-      <ScrollToTop />
-      <Suspense fallback={<RouteFallback />}>
-        <Routes>
+      <PasswordGate>
+        <ScrollToTop />
+        <Suspense fallback={<RouteFallback />}>
+          <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/service-areas" element={<ServiceAreasIndex />} />
           <Route path="/service-areas/:citySlug" element={<ServiceAreaPage />} />
@@ -220,6 +222,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
+      </PasswordGate>
     </BrowserRouter>
   );
 }
