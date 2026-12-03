@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Info } from "lucide-react";
 import { Slider } from "../../components/ui/slider";
 import { Button } from "../../components/ui/button";
+import { markAssessmentComplete } from "../../lib/assessmentCompletion";
 
 // Transparent, industry-average assumptions used to produce a directional sample estimate.
 // These are NOT personalized figures - the real assessment produces a tailored number.
@@ -40,7 +41,7 @@ export default function ROICalculator({ teamSize, setTeamSize, manualHours, setM
               data-testid="team-size-slider"
               value={[teamSize]}
               onValueChange={(v) => setTeamSize(v[0])}
-              onValueCommit={(v) => { if (window.gtag) window.gtag("event", "roi_calculator_adjust", { event_category: "ai_roi_calculator", field: "team_size", value: v[0] }); }}
+              onValueCommit={(v) => { markAssessmentComplete(); if (window.gtag) window.gtag("event", "roi_calculator_adjust", { event_category: "ai_roi_calculator", field: "team_size", value: v[0] }); }}
               min={1}
               max={150}
               step={1}
@@ -63,7 +64,7 @@ export default function ROICalculator({ teamSize, setTeamSize, manualHours, setM
               data-testid="manual-hours-slider"
               value={[manualHours]}
               onValueChange={(v) => setManualHours(v[0])}
-              onValueCommit={(v) => { if (window.gtag) window.gtag("event", "roi_calculator_adjust", { event_category: "ai_roi_calculator", field: "manual_hours", value: v[0] }); }}
+              onValueCommit={(v) => { markAssessmentComplete(); if (window.gtag) window.gtag("event", "roi_calculator_adjust", { event_category: "ai_roi_calculator", field: "manual_hours", value: v[0] }); }}
               min={1}
               max={25}
               step={1}

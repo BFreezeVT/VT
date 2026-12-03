@@ -168,7 +168,7 @@ export default function CaseStudy() {
       id="case-study"
       data-testid="case-study-section"
       aria-label="Client testimonials and results from construction, financial services, and manufacturing firms"
-      className="py-12 lg:py-18 bg-transparent dark-cards relative overflow-hidden"
+      className="py-12 lg:py-18 bg-[#16283f] dark-cards relative overflow-hidden"
     >
       <img src="/images/logo-circle-300.webp" alt="" aria-hidden="true" loading="lazy" width={300} height={300} className="absolute -left-24 top-1/2 -translate-y-1/2 w-[600px] h-[600px] object-contain opacity-[0.035] brightness-200 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-6">

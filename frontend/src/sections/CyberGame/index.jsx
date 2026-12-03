@@ -2,6 +2,7 @@ import { useState, useCallback, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { scenarios, DIFFICULTIES, getStoredData, storeData, getCorrectAction } from "../../data/cyberGameData";
+import { markAssessmentComplete } from "../../lib/assessmentCompletion";
 import GameIntro from "./GameIntro";
 import GamePlaying from "./GamePlaying";
 import GameResults from "./GameResults";
@@ -124,6 +125,7 @@ export default function CyberGame() {
       setStored(data);
       setNewBadges(earned);
       setGameState("result");
+      markAssessmentComplete();
       if (window.gtag) window.gtag("event", "hri_complete", { event_category: "human_risk_simulation", score: finalScore, difficulty, best_streak: bestStreak });
     } else {
       setCurrentIndex((i) => i + 1);
@@ -149,7 +151,7 @@ export default function CyberGame() {
   const humanRiskScore = shuffledScenarios.length > 0 ? Math.round((score / shuffledScenarios.length) * 100) : 0;
 
   return (
-    <section id="cyber-game" data-testid="cyber-game-section" className="py-12 lg:py-18 bg-transparent relative overflow-hidden">
+    <section id="cyber-game" data-testid="cyber-game-section" className="py-12 lg:py-18 bg-[#16283f] relative overflow-hidden">
       <img src="/images/logo-circle-300.webp" alt="" aria-hidden="true" loading="lazy" width={300} height={300} className="absolute -left-20 top-1/2 -translate-y-1/2 w-[500px] h-[500px] object-contain opacity-[0.03] brightness-200 pointer-events-none" />
       <div className="max-w-3xl mx-auto px-6">
         <div className="text-center mb-8">

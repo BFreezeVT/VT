@@ -30,7 +30,7 @@ export default function HowItWorks() {
       id="how-it-works"
       data-testid="how-it-works-section"
       aria-label="Three-step process to get started with Veracity Technologies managed IT services"
-      className="py-14 lg:py-20 bg-transparent relative overflow-hidden"
+      className="py-14 lg:py-20 bg-[#16283f] relative overflow-hidden"
     >
       <div className="max-w-5xl mx-auto px-6 relative z-10">
         <div className="text-center mb-12">

@@ -38,7 +38,7 @@ export default function Credentials() {
       id="credentials"
       data-testid="credentials-section"
       aria-label="Veracity Technologies honors, awards, and published works"
-      className="py-12 lg:py-18 bg-transparent dark-cards"
+      className="py-12 lg:py-18 bg-[#16283f] dark-cards"
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="relative flex items-center justify-center mb-8">

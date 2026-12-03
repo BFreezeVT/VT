@@ -20,9 +20,9 @@ const credentials = [
 function IndicatorItem({ item, index, testidPrefix }) {
   const content = (
     <>
-      <item.icon className={`w-4 h-4 text-[#0077B3] mx-auto mb-2 ${item.link ? "group-hover:text-white transition-colors" : ""}`} />
-      <p className={`stat-number text-base sm:text-lg text-white ${item.link ? "group-hover:text-[#5cc0e8] transition-colors" : ""}`}>{item.value}</p>
-      <p className="text-[#94a8be] text-[10px] uppercase tracking-wider mt-1 leading-tight">
+      <item.icon className={`w-4 h-4 text-[#0077B3] mx-auto mb-2 ${item.link ? "group-hover:text-[#005f8f] transition-colors" : ""}`} />
+      <p className={`stat-number text-base sm:text-lg text-[#0a1220] ${item.link ? "group-hover:text-[#0077B3] transition-colors" : ""}`}>{item.value}</p>
+      <p className="text-[#7a8ea6] text-[10px] uppercase tracking-wider mt-1 leading-tight">
         {item.label}{item.link && <span className="text-[#0077B3]"> · Learn more</span>}
       </p>
     </>
@@ -42,13 +42,13 @@ export default function TrustIndicators() {
       id="trust-indicators"
       data-testid="trust-indicators-section"
       aria-label="Why Twin Cities businesses trust Veracity Technologies"
-      className="py-8 lg:py-10 bg-[#1c2f4a] border-b border-white/10 relative overflow-hidden"
+      className="py-8 lg:py-10 bg-white border-b border-[#dbe7f2] relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-6 pb-6 border-b border-white/[0.06]">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-6 pb-6 border-b border-[#e8f0f8]">
           {stats.map((item, i) => <IndicatorItem key={item.label} item={item} index={i} testidPrefix="trust-indicator" />)}
         </div>
-        <p className="text-center text-[#94a8be]/40 text-[10px] uppercase tracking-[0.15em] mb-5">Certified &amp; Compliant</p>
+        <p className="text-center text-[#7a8ea6] text-[10px] uppercase tracking-[0.15em] mb-5">Certified &amp; Compliant</p>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
           {credentials.map((item, i) => <IndicatorItem key={item.value} item={item} index={i} testidPrefix="trust-credential" />)}
         </div>

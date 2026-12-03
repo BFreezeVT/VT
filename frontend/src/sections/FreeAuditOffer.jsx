@@ -3,6 +3,8 @@ import { Input } from "../components/ui/input";
 import { Button } from "../components/ui/button";
 import { CheckCircle, ChevronRight, ChevronLeft, Brain, Zap, Shield, Eye, BarChart3, Clock, ArrowRight, AlertTriangle, Users, Download, Mail } from "lucide-react";
 import { useLeadSubmit } from "../hooks/useLeadSubmit";
+import { markAssessmentComplete } from "../lib/assessmentCompletion";
+import ScheduleAssessmentCTA from "../components/ScheduleAssessmentCTA";
 import { calculateAssessmentROI, INDUSTRY_OPTIONS, INDUSTRY_INSIGHTS } from "../lib/roiCalculator";
 import { generateAssessmentPDF, getAssessmentPDFBase64 } from "../lib/generateAssessmentPDF";
 import { emailReport } from "../lib/emailReport";
@@ -229,6 +231,13 @@ export default function FreeAuditOffer() {
       .then((res) => setCompletedCount(res.data?.count || 0))
       .catch((err) => console.error("Failed to load assessment completion count:", err));
   }, []);
+
+  // Reaching the results view means the visitor completed the assessment
+  // (questions plus contact details), even if the lead save itself failed.
+  // That is the point where the Schedule CTA is allowed to appear.
+  useEffect(() => {
+    if (stage === "results") markAssessmentComplete();
+  }, [stage]);
 
   const steps = getSteps(answers);
 
@@ -703,11 +712,14 @@ export default function FreeAuditOffer() {
               <p className="text-[#4a5e78] text-sm mb-6 max-w-md mx-auto">
                 We’ll walk through every score, prioritize the highest-impact improvements, and build a clear roadmap to reduce manual work, strengthen AI readiness, and lower operational risk.
               </p>
-              <a href="tel:9529417333">
-                <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-md font-semibold px-8 h-12">
-                  Schedule Your Review Call
-                </Button>
-              </a>
+              <div className="flex flex-col items-center gap-3 mb-2">
+                <ScheduleAssessmentCTA />
+                <a href="tel:9529417333">
+                  <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-md font-semibold px-8 h-12">
+                    Schedule Your Review Call
+                  </Button>
+                </a>
+              </div>
               <p className="text-[#4a5e78] text-xs mt-3">Or call (952) 941-7333</p>
             </div>
           </div>

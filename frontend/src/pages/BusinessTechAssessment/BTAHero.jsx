@@ -18,7 +18,7 @@ export default function BTAHero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button data-testid="bta-primary-cta" onClick={() => document.getElementById("audit")?.scrollIntoView({ behavior: "smooth" })} className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12">
-            Schedule a Business Technology Assessment
+            Start Your Free Assessment
           </Button>
           <a href="tel:9529417333" data-testid="bta-secondary-cta" className="flex items-center justify-center gap-2 border border-white/25 hover:border-white/50 rounded-sm px-6 h-12 text-white text-sm font-semibold transition-all">
             <Phone className="w-4 h-4" /> Book a Strategy Session

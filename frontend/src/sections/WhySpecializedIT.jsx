@@ -32,7 +32,7 @@ export default function WhySpecializedIT() {
       id="why-it"
       data-testid="why-specialized-section"
       aria-label="Why businesses choose Veracity for operational intelligence"
-      className="py-12 lg:py-18 bg-transparent dark-cards relative overflow-hidden"
+      className="py-12 lg:py-18 bg-[#16283f] dark-cards relative overflow-hidden"
     >
       <img src="/images/logo-circle-300.webp" alt="" aria-hidden="true" loading="lazy" width={300} height={300} className="absolute -right-16 -top-16 w-[500px] h-[500px] object-contain opacity-[0.035] brightness-200 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-6">
