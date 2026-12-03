@@ -42,7 +42,7 @@ export default function Industries() {
       id="industries"
       data-testid="industries-section"
       aria-label="Industries served: construction, financial services, manufacturing, and high-compliance"
-      className="py-12 lg:py-18 bg-transparent dark-cards relative overflow-hidden"
+      className="py-12 lg:py-18 bg-[#16283f] dark-cards relative overflow-hidden"
     >
       <img src="/images/logo-circle-300.webp" alt="" aria-hidden="true" loading="lazy" width={300} height={300} className="absolute -left-20 -bottom-20 w-[550px] h-[550px] object-contain opacity-[0.035] brightness-200 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-6">

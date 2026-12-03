@@ -1,5 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
+import { markAssessmentComplete } from "../lib/assessmentCompletion";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
@@ -18,6 +19,9 @@ export function useLeadSubmit() {
       setLeadId(res.data?.id || null);
       setReportToken(res.data?.report_token || null);
       setSubmitted(true);
+      // A completed form fill counts as completing an assessment: the visitor
+      // has now gone through the guided flow, so the Schedule CTA may appear.
+      markAssessmentComplete();
       // GA4 conversion event - only fires on a confirmed successful save
       if (window.gtag) {
         window.gtag("event", "generate_lead", {

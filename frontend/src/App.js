@@ -57,6 +57,7 @@ const AIService = lazy(() => import("./sections/AIService"));
 const Industries = lazy(() => import("./sections/Industries"));
 const IntroStats = lazy(() => import("./sections/IntroStats"));
 const BusinessReality = lazy(() => import("./sections/BusinessReality"));
+const FreeTools = lazy(() => import("./sections/FreeTools"));
 const WhySpecializedIT = lazy(() => import("./sections/WhySpecializedIT"));
 const Compliance = lazy(() => import("./sections/Compliance"));
 const HowItWorks = lazy(() => import("./sections/HowItWorks"));
@@ -69,19 +70,22 @@ const FAQSection = lazy(() => import("./sections/FAQSection"));
 const Footer = lazy(() => import("./sections/Footer"));
 const EbookPopup = lazy(() => import("./sections/EbookPopup"));
 
-// Color stops for the progressive gradient
+// Color stops for the progressive gradient. Kept light on purpose: the page
+// starts near-white and only deepens to a medium navy at the bottom, never
+// near-black, so the homepage reads light. Sections that need a dark
+// background for white text carry their own explicit dark background.
 const gradientStops = [
-  [224, 235, 244],  // 0% - #e0ebf4 lightest
-  [192, 212, 232],  // 10%
-  [150, 182, 212],  // 20%
-  [100, 148, 190],  // 30%
-  [60, 110, 160],   // 40%
-  [35, 78, 125],    // 50%
-  [22, 56, 95],     // 60%
-  [14, 40, 72],     // 70%
-  [8, 28, 52],      // 80%
-  [4, 16, 34],      // 90%
-  [2, 8, 18],       // 100% - #020812 darkest
+  [242, 247, 252],  // 0% - #f2f7fc lightest
+  [232, 240, 248],  // 10%
+  [220, 232, 243],  // 20%
+  [205, 221, 237],  // 30%
+  [186, 206, 228],  // 40%
+  [164, 190, 218],  // 50%
+  [138, 170, 205],  // 60%
+  [110, 146, 190],  // 70%
+  [82, 122, 172],   // 80%
+  [56, 94, 148],    // 90%
+  [28, 47, 74],     // 100% - #1c2f4a medium navy, never near-black
 ];
 
 function lerpColor(stops, t) {
@@ -142,6 +146,8 @@ function HomePage() {
       <Navigation />
       <main role="main">
         <HeroSection />
+        <LazySection><BusinessReality /></LazySection>
+        <LazySection><FreeTools /></LazySection>
         <TrustIndicators />
         <LazySection><FreeAuditOffer /></LazySection>
         <LazySection><CoreServices /></LazySection>
@@ -149,7 +155,6 @@ function HomePage() {
         <LazySection><AIService /></LazySection>
         <LazySection><Industries /></LazySection>
         <LazySection><IntroStats /></LazySection>
-        <LazySection><BusinessReality /></LazySection>
         <LazySection><WhySpecializedIT /></LazySection>
         <LazySection><Compliance /></LazySection>
         <LazySection><HowItWorks /></LazySection>

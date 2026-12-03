@@ -43,17 +43,17 @@ function StatCard({ stat, prefix = "", suffix = "", label, description, source, 
   return (
     <div
       ref={ref}
-      className="group p-6 rounded-lg border border-white/[0.06] bg-white/[0.02] hover:border-[#0077B3]/40 hover:bg-[#0077B3]/[0.03] transition-all duration-300 hover:-translate-y-1"
+      className="group p-6 rounded-lg border border-[#dbe7f2] bg-white hover:border-[#0077B3]/50 hover:shadow-lg hover:shadow-[#0077B3]/10 transition-all duration-300 hover:-translate-y-1 shadow-sm"
       style={{ animationDelay: `${delay}ms` }}
     >
-      <p className="stat-number text-3xl sm:text-4xl text-white mb-2">
+      <p className="stat-number text-3xl sm:text-4xl text-[#0a1220] mb-2">
         {prefix}{typeof stat === "number" ? count : stat}{suffix}
       </p>
-      <p className="text-white font-semibold text-sm mb-2">{label}</p>
-      <p className="text-white/80 text-xs leading-relaxed mb-4">{description}</p>
-      <div className="border-t border-white/[0.06] pt-3">
-        <p className="text-white/80 text-[10px] font-semibold uppercase tracking-wider mb-0.5">{sourceOrg}</p>
-        <p className="text-white/65 text-[10px] mb-1.5">{source} {sourceYear && `(${sourceYear})`}</p>
+      <p className="text-[#0a1220] font-semibold text-sm mb-2">{label}</p>
+      <p className="text-[#4a5e78] text-xs leading-relaxed mb-4">{description}</p>
+      <div className="border-t border-[#e8f0f8] pt-3">
+        <p className="text-[#4a5e78] text-[10px] font-semibold uppercase tracking-wider mb-0.5">{sourceOrg}</p>
+        <p className="text-[#7a8ea6] text-[10px] mb-1.5">{source} {sourceYear && `(${sourceYear})`}</p>
         <a
           href={sourceUrl}
           target="_blank"
@@ -108,9 +108,9 @@ export default function BusinessReality() {
       id="business-reality"
       data-testid="business-reality-section"
       aria-label="The business reality of AI, automation, and cyber risk with sourced statistics"
-      className="py-16 lg:py-24 bg-transparent relative overflow-hidden"
+      className="py-16 lg:py-24 bg-[#eef4fa] relative overflow-hidden"
     >
-      <img src="/images/logo-circle-300.webp" alt="" aria-hidden="true" loading="lazy" width={300} height={300} className="absolute -left-20 top-1/3 w-[500px] h-[500px] object-contain opacity-[0.025] brightness-200 pointer-events-none" />
+      <img src="/images/logo-circle-300.webp" alt="" aria-hidden="true" loading="lazy" width={300} height={300} className="absolute -left-20 top-1/3 w-[500px] h-[500px] object-contain opacity-[0.04] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Header */}
@@ -118,12 +118,12 @@ export default function BusinessReality() {
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0077B3] mb-4">Research-Backed Insights</p>
           <h2
             data-testid="business-reality-heading"
-            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-6"
+            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0a1220] mb-6"
             style={{ fontFamily: "Outfit" }}
           >
             The Business Reality of AI, Automation &amp; Cyber Risk
           </h2>
-          <p className="text-white/90 text-base max-w-3xl mx-auto leading-relaxed">
+          <p className="text-[#4a5e78] text-base max-w-3xl mx-auto leading-relaxed">
             The organizations that thrive over the next decade will be the ones that reduce risk, improve visibility, and automate intelligently. The data is clear.
           </p>
         </div>
@@ -137,7 +137,7 @@ export default function BusinessReality() {
                 <div className="w-10 h-10 flex items-center justify-center rounded-lg" style={{ backgroundColor: `${col.color}15`, border: `1px solid ${col.color}30` }}>
                   <col.icon className="w-5 h-5" style={{ color: col.color }} />
                 </div>
-                <h3 className="text-white font-bold text-xl" style={{ fontFamily: "Outfit" }}>{col.title}</h3>
+                <h3 className="text-[#0a1220] font-bold text-xl" style={{ fontFamily: "Outfit" }}>{col.title}</h3>
               </div>
 
               {/* Stat cards */}
@@ -162,10 +162,10 @@ export default function BusinessReality() {
 
         {/* CTA */}
         <div className="text-center max-w-2xl mx-auto">
-          <h3 className="text-white font-bold text-2xl sm:text-3xl mb-3" style={{ fontFamily: "Outfit" }}>
+          <h3 className="text-[#0a1220] font-bold text-2xl sm:text-3xl mb-3" style={{ fontFamily: "Outfit" }}>
             See How Your Organization Compares
           </h3>
-          <p className="text-white/70 text-sm mb-8">
+          <p className="text-[#4a5e78] text-sm mb-8">
             Assess your organization’s technology maturity, cybersecurity posture, operational efficiency, and AI readiness.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -179,7 +179,7 @@ export default function BusinessReality() {
             <a href="tel:9529417333">
               <Button
                 data-testid="reality-cta-call"
-                className="bg-transparent border border-white/15 hover:border-[#0077B3] text-white rounded-md font-semibold px-8 h-12"
+                className="bg-transparent border border-[#c9d9ea] hover:border-[#0077B3] text-[#0a1220] rounded-md font-semibold px-8 h-12"
               >
                 <Phone className="w-4 h-4 mr-2" /> Schedule a Strategy Discussion
               </Button>
