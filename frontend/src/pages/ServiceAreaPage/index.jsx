@@ -19,10 +19,15 @@ import CityFormSection from "./CityFormSection";
 
 const CITY_OG_IMAGE = "https://images.unsplash.com/photo-1585168121124-bc4c43c0251b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxNaW5uZWFwb2xpcyUyMFN0JTIwUGF1bCUyME1pbm5lc290YSUyMHNreWxpbmV8ZW58MHx8fHwxNzg2OTkxNTU5fDA&ixlib=rb-4.1.0&q=85";
 
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
+
 export default function ServiceAreaPage() {
   const { citySlug } = useParams();
   const city = cityData.find((c) => c.slug === citySlug);
   const { submitted, error, submitLead } = useLeadSubmit();
+  // The "Schedule Your Free {City} IT Audit" nav button only renders after
+  // the visitor has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   const otherCities = useMemo(
     () => (city ? cityData.filter((c) => c.slug !== city.slug) : []),
     [city]
@@ -120,13 +125,15 @@ export default function ServiceAreaPage() {
             <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white text-sm">
               <Phone className="w-4 h-4" /> (952) 941-7333
             </a>
-            <Button
-              data-testid="city-nav-cta"
-              onClick={() => document.getElementById("city-form")?.scrollIntoView({ behavior: "smooth" })}
-              className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-semibold text-sm px-5"
-            >
-              {city.ctaText}
-            </Button>
+            {completed && (
+              <Button
+                data-testid="city-nav-cta"
+                onClick={() => document.getElementById("city-form")?.scrollIntoView({ behavior: "smooth" })}
+                className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-semibold text-sm px-5"
+              >
+                {city.ctaText}
+              </Button>
+            )}
           </div>
         </div>
       </nav>

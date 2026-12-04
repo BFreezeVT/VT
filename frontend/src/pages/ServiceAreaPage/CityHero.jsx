@@ -1,8 +1,12 @@
 import { Phone, MapPin } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 export default function CityHero({ city }) {
+  // The "Schedule Your Free {City} IT Audit" button only renders after the
+  // visitor has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   return (
     <section
       data-testid="city-hero"
@@ -26,13 +30,15 @@ export default function CityHero({ city }) {
           {city.subhead}
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
-          <Button
-            data-testid="city-hero-cta"
-            onClick={() => document.getElementById("city-form")?.scrollIntoView({ behavior: "smooth" })}
-            className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12"
-          >
-            {city.ctaText}
-          </Button>
+          {completed && (
+            <Button
+              data-testid="city-hero-cta"
+              onClick={() => document.getElementById("city-form")?.scrollIntoView({ behavior: "smooth" })}
+              className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12"
+            >
+              {city.ctaText}
+            </Button>
+          )}
           <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white transition-colors text-sm h-12 px-4">
             <Phone className="w-4 h-4" /> Or call (952) 941-7333
           </a>

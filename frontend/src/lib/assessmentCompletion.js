@@ -1,3 +1,5 @@
+import { useState, useEffect } from "react";
+
 // Tracks whether the visitor has completed an assessment or submitted a form.
 // The "Schedule a Business Technology Assessment" CTA is only shown once this
 // flag is set, so visitors are guided through an assessment first instead of
@@ -32,4 +34,19 @@ export function onAssessmentCompletionChange(callback) {
     window.removeEventListener(EVENT_NAME, handler);
     window.removeEventListener("storage", handler);
   };
+}
+
+// React hook version of the same check, for components that hide a
+// schedule or book-a-call button until the visitor has completed an
+// assessment or submitted a form. Same flag, same pattern as
+// ScheduleAssessmentCTA.
+export function useAssessmentCompleted() {
+  const [completed, setCompleted] = useState(() => hasCompletedAssessment());
+
+  useEffect(() => {
+    setCompleted(hasCompletedAssessment());
+    return onAssessmentCompletionChange(() => setCompleted(hasCompletedAssessment()));
+  }, []);
+
+  return completed;
 }

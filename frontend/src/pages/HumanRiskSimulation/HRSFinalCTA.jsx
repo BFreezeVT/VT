@@ -1,8 +1,12 @@
 import { Link } from "react-router-dom";
 import { CheckCircle2 } from "lucide-react";
 import { Button } from "../../components/ui/button";
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 export default function HRSFinalCTA() {
+  // The "Schedule a Strategy Discussion" call button only renders after the
+  // visitor has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   return (
     <section data-testid="hrs-final-cta" className="py-20 bg-[#1c2f4a]">
       <div className="max-w-3xl mx-auto px-6 text-center">
@@ -19,11 +23,13 @@ export default function HRSFinalCTA() {
               Start Your Business Technology Assessment
             </Button>
           </Link>
-          <a href="tel:9529417333" data-testid="hrs-final-cta-call">
-            <Button className="bg-transparent border border-white/20 hover:border-[#0077B3] text-white rounded-sm font-semibold px-8 h-12">
-              Schedule a Strategy Discussion
-            </Button>
-          </a>
+          {completed && (
+            <a href="tel:9529417333" data-testid="hrs-final-cta-call">
+              <Button className="bg-transparent border border-white/20 hover:border-[#0077B3] text-white rounded-sm font-semibold px-8 h-12">
+                Schedule a Strategy Discussion
+              </Button>
+            </a>
+          )}
         </div>
       </div>
     </section>

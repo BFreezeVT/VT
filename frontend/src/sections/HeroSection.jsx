@@ -1,5 +1,6 @@
 import { ArrowDown, ShieldCheck } from "lucide-react";
 import { useEffect, useState } from "react";
+import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 // Self-hosted WebP (61KB) - was a 777KB unoptimized JPEG hosted externally, a major Core Web Vitals drag
 const HERO_BG = "/images/hero-bg.webp";
@@ -9,6 +10,9 @@ const rotatingWords = ["AI-Driven", "Automated", "Intelligent", "Optimized"];
 export default function HeroSection() {
   const [wordIndex, setWordIndex] = useState(0);
   const [fade, setFade] = useState(true);
+  // The "Schedule a Strategy Discussion" call button only renders after the
+  // visitor has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -86,13 +90,15 @@ export default function HeroSection() {
             >
               Take the Business Technology Assessment
             </a>
-            <a
-              data-testid="hero-secondary-cta"
-              href="tel:9529417333"
-              className="flex items-center gap-2 border border-[#0a1220]/25 hover:border-[#0077B3] rounded-sm px-6 h-12 text-[#0a1220] hover:text-[#0077B3] bg-white/70 text-sm font-semibold transition-all"
-            >
-              Schedule a Strategy Discussion
-            </a>
+            {completed && (
+              <a
+                data-testid="hero-secondary-cta"
+                href="tel:9529417333"
+                className="flex items-center gap-2 border border-[#0a1220]/25 hover:border-[#0077B3] rounded-sm px-6 h-12 text-[#0a1220] hover:text-[#0077B3] bg-white/70 text-sm font-semibold transition-all"
+              >
+                Schedule a Strategy Discussion
+              </a>
+            )}
           </div>
 
           {/* Trust badges */}
