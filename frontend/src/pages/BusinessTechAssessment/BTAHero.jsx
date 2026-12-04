@@ -1,8 +1,12 @@
 import { Phone } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 export default function BTAHero() {
+  // The "Book a Strategy Session" call button only renders after the visitor
+  // has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   return (
     <section data-testid="bta-hero" aria-label="Business Technology Assessment" className="py-24 lg:py-28">
       <div className="max-w-5xl mx-auto px-6 text-center">
@@ -20,9 +24,11 @@ export default function BTAHero() {
           <Button data-testid="bta-primary-cta" onClick={() => document.getElementById("audit")?.scrollIntoView({ behavior: "smooth" })} className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12">
             Start Your Free Assessment
           </Button>
-          <a href="tel:9529417333" data-testid="bta-secondary-cta" className="flex items-center justify-center gap-2 border border-white/25 hover:border-white/50 rounded-sm px-6 h-12 text-white text-sm font-semibold transition-all">
-            <Phone className="w-4 h-4" /> Book a Strategy Session
-          </a>
+          {completed && (
+            <a href="tel:9529417333" data-testid="bta-secondary-cta" className="flex items-center justify-center gap-2 border border-white/25 hover:border-white/50 rounded-sm px-6 h-12 text-white text-sm font-semibold transition-all">
+              <Phone className="w-4 h-4" /> Book a Strategy Session
+            </a>
+          )}
         </div>
       </div>
     </section>

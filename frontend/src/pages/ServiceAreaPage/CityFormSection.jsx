@@ -1,8 +1,14 @@
 import { Shield } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import { Input } from "../../components/ui/input";
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 export default function CityFormSection({ city, submitted, error, submitLead }) {
+  // The "Schedule Your Free {City} IT Audit" form only renders after the
+  // visitor has completed an assessment or submitted a form, since the form
+  // itself is a request to schedule the audit.
+  const completed = useAssessmentCompleted();
+  if (!completed) return null;
   return (
     <section id="city-form" data-testid="city-form-section" aria-label={`Schedule IT audit in ${city.name}`} className="py-20 bg-[#1c2f4a]">
       <div className="max-w-3xl mx-auto px-6">

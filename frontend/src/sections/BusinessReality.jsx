@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Shield, Eye, Zap, ExternalLink, ArrowRight, Phone } from "lucide-react";
 import { Button } from "../components/ui/button";
+import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 function useCountUp(target, duration = 2000, startOnView = true) {
   const [count, setCount] = useState(0);
@@ -102,6 +103,9 @@ const columns = [
 
 export default function BusinessReality() {
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  // The "Schedule a Strategy Discussion" call button only renders after the
+  // visitor has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
 
   return (
     <section
@@ -176,14 +180,16 @@ export default function BusinessReality() {
             >
               Start Your Business Technology Assessment <ArrowRight className="w-4 h-4 ml-1" />
             </Button>
-            <a href="tel:9529417333">
-              <Button
-                data-testid="reality-cta-call"
-                className="bg-transparent border border-[#c9d9ea] hover:border-[#0077B3] text-[#0a1220] rounded-md font-semibold px-8 h-12"
-              >
-                <Phone className="w-4 h-4 mr-2" /> Schedule a Strategy Discussion
-              </Button>
-            </a>
+            {completed && (
+              <a href="tel:9529417333">
+                <Button
+                  data-testid="reality-cta-call"
+                  className="bg-transparent border border-[#c9d9ea] hover:border-[#0077B3] text-[#0a1220] rounded-md font-semibold px-8 h-12"
+                >
+                  <Phone className="w-4 h-4 mr-2" /> Schedule a Strategy Discussion
+                </Button>
+              </a>
+            )}
           </div>
         </div>
       </div>

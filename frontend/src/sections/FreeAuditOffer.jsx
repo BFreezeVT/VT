@@ -3,7 +3,7 @@ import { Input } from "../components/ui/input";
 import { Button } from "../components/ui/button";
 import { CheckCircle, ChevronRight, ChevronLeft, Brain, Zap, Shield, Eye, BarChart3, Clock, ArrowRight, AlertTriangle, Users, Download, Mail } from "lucide-react";
 import { useLeadSubmit } from "../hooks/useLeadSubmit";
-import { markAssessmentComplete } from "../lib/assessmentCompletion";
+import { markAssessmentComplete, useAssessmentCompleted } from "../lib/assessmentCompletion";
 import ScheduleAssessmentCTA from "../components/ScheduleAssessmentCTA";
 import { calculateAssessmentROI, INDUSTRY_OPTIONS, INDUSTRY_INSIGHTS } from "../lib/roiCalculator";
 import { generateAssessmentPDF, getAssessmentPDFBase64 } from "../lib/generateAssessmentPDF";
@@ -219,6 +219,9 @@ function ScoreRing({ score, size = 120, label }) {
 
 export default function FreeAuditOffer() {
   const { submitted, submitting, error, leadId, reportToken, submitLead } = useLeadSubmit();
+  // The "Schedule Your Review Call" button only renders after the visitor
+  // has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   const [stage, setStage] = useState("intro"); // intro, assess, contact, calculating, results
   const [currentStep, setCurrentStep] = useState(0);
   const [answers, setAnswers] = useState({});
@@ -714,11 +717,13 @@ export default function FreeAuditOffer() {
               </p>
               <div className="flex flex-col items-center gap-3 mb-2">
                 <ScheduleAssessmentCTA />
-                <a href="tel:9529417333">
-                  <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-md font-semibold px-8 h-12">
-                    Schedule Your Review Call
-                  </Button>
-                </a>
+                {completed && (
+                  <a href="tel:9529417333">
+                    <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-md font-semibold px-8 h-12">
+                      Schedule Your Review Call
+                    </Button>
+                  </a>
+                )}
               </div>
               <p className="text-[#4a5e78] text-xs mt-3">Or call (952) 941-7333</p>
             </div>
