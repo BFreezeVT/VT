@@ -34,16 +34,16 @@ export default function HeroSection() {
       itemScope
       itemType="https://schema.org/WPHeader"
     >
-      {/* Background */}
+      {/* Background: night skyline kept only as a faint watermark under a light wash */}
       <div
-        className="absolute inset-0 bg-cover bg-center scale-110"
+        className="absolute inset-0 bg-cover bg-center scale-110 opacity-40"
         style={{ backgroundImage: `url(${HERO_BG})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#0a1220]/80 via-[#1c2f4a]/55 to-[#1c2f4a]/30" />
+      <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-[#eef4fa]/85 to-white/90" />
 
       {/* Animated grid overlay */}
       <div
-        className="absolute inset-0 opacity-[0.04]"
+        className="absolute inset-0 opacity-[0.07]"
         style={{
           backgroundImage: "radial-gradient(circle at 1px 1px, #0077B3 1px, transparent 0)",
           backgroundSize: "48px 48px",
@@ -55,15 +55,15 @@ export default function HeroSection() {
         <div className="max-w-4xl">
           <div className="flex items-center gap-3 mb-8 animate-fade-in-up stagger-1">
             <div className="w-2 h-2 rounded-full bg-[#0077B3] animate-pulse" />
-            <p className="text-base sm:text-lg font-bold uppercase tracking-[0.15em] text-[#00a0e4]">
+            <p className="text-base sm:text-lg font-bold uppercase tracking-[0.15em] text-[#0077B3]">
               The Modern MSP for Organizations Ready to Move Beyond Reactive IT
             </p>
           </div>
 
           <h1
             data-testid="hero-headline"
-            className="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] text-white mb-8 animate-fade-in-up stagger-2 drop-shadow-lg"
-            style={{ fontFamily: "Outfit, sans-serif", textShadow: "0 2px 20px rgba(0,0,0,0.5)" }}
+            className="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] text-[#0a1220] mb-8 animate-fade-in-up stagger-2"
+            style={{ fontFamily: "Outfit, sans-serif" }}
           >
             Managed IT &amp; Cybersecurity
             <br />
@@ -72,7 +72,7 @@ export default function HeroSection() {
 
           <p
             data-testid="hero-subhead"
-            className="text-base md:text-lg text-white/85 leading-relaxed mb-10 max-w-2xl animate-fade-in-up stagger-3"
+            className="text-base md:text-lg text-[#33475e] leading-relaxed mb-10 max-w-2xl animate-fade-in-up stagger-3"
           >
             Helping organizations reduce risk, strengthen cybersecurity, and leverage AI responsibly.
           </p>
@@ -89,7 +89,7 @@ export default function HeroSection() {
             <a
               data-testid="hero-secondary-cta"
               href="tel:9529417333"
-              className="flex items-center gap-2 border border-white/25 hover:border-white/50 rounded-sm px-6 h-12 text-white text-sm font-semibold transition-all"
+              className="flex items-center gap-2 border border-[#0a1220]/25 hover:border-[#0077B3] rounded-sm px-6 h-12 text-[#0a1220] hover:text-[#0077B3] bg-white/70 text-sm font-semibold transition-all"
             >
               Schedule a Strategy Discussion
             </a>
@@ -102,7 +102,7 @@ export default function HeroSection() {
               { label: "SOC 2" },
               { label: "AI + Automation" },
             ].map((badge) => (
-              <span key={badge.label} className="flex items-center gap-1.5 text-[10px] uppercase tracking-[0.12em] text-white/90 border border-white/30 bg-white/10 px-3 py-2 rounded">
+              <span key={badge.label} className="flex items-center gap-1.5 text-[10px] uppercase tracking-[0.12em] text-[#33475e] border border-[#dbe7f2] bg-white shadow-sm px-3 py-2 rounded">
                 <ShieldCheck className="w-3 h-3 text-[#0077B3]" />
                 {badge.label}
               </span>
@@ -115,7 +115,7 @@ export default function HeroSection() {
           <button
             data-testid="scroll-indicator"
             onClick={() => scrollTo("intro-stats")}
-            className="text-white/80 hover:text-white transition-colors"
+            className="text-[#33475e] hover:text-[#0077B3] transition-colors"
             aria-label="Scroll down"
           >
             <ArrowDown className="w-5 h-5" />
