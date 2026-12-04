@@ -310,6 +310,7 @@ const BLOG_SLUGS = new Set([
   "is-your-technology-running-your-business-or-ruining-your-mornings",
   "it-costs-to-plan-for-with-every-new-hire",
   "jpmorgan-visa-mastercard-vendor-breach-what-minnesota-firms-should-do",
+  "lifestance-breach-vendor-access-minnesota",
   "managed-ai-vs-diy-ai-why-letting-employees-figure-it-out-is-costing-you-more-than-you-think",
   "managed-ai-vs.diy-ai-why-letting-employees-figure-it-out-is-costing-you-more-than-you-think",
   "managed-it-pricing-guide-minnesota-businesses",

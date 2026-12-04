@@ -10283,5 +10283,49 @@ Your biggest cybersecurity risk might be inside the house, and that is not a rea
 
         The attackers just got faster. They did not get smarter about your network, and they did not find new doors. The firms that survive close the doors everyone already knows about: MFA on every remote account, patches on the highest-risk flaws, backups an attacker cannot reach, a segmented network, and a first-hour plan that gets used. If you are not sure where your firm stands, Veracity will check it in a free Business Technology Assessment covering remote access, patching, backups, and AI governance. Call (952) 941-7333. More on how AI is being used against businesses: https://www.veracitytechmn.com/resources/inside-look-how-hackers-use-ai-to-attack-your-business. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support.
 
-        Sources: CISA alert, Defending Against Malicious Use of Agentic Offensive Frameworks, November 30, 2026; FBI FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework, November 13, 2026; CloudSEK, Caught in 4K: The Rhysida Files, November 29, 2026; Osaki Electric Industries disclosures, November 18 and 20, 2026; Johns Hopkins Bayview Medical Center release, October 23, 2026, via Becker's Hospital Review. Status checked December 2026."""}
+        Sources: CISA alert, Defending Against Malicious Use of Agentic Offensive Frameworks, November 30, 2026; FBI FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework, November 13, 2026; CloudSEK, Caught in 4K: The Rhysida Files, November 29, 2026; Osaki Electric Industries disclosures, November 18 and 20, 2026; Johns Hopkins Bayview Medical Center release, October 23, 2026, via Becker's Hospital Review. Status checked December 2026."""},
+    {"slug": "lifestance-breach-vendor-access-minnesota", "title": "The Breach Did Not Start at LifeStance. It Started With a Marketing Vendor", "excerpt": "On December 2, 2026, LifeStance Health confirmed a breach that came through a third-party marketing vendor, and a hacking group claims it took records on 2.1 million patients. The lesson for Minnesota firms is blunt: your vendors are your perimeter too. Here is the five-step vendor check to run this week.", "category": "Cybersecurity", "published_date": "2026-12-04", "read_time": "6 min read", "content": """On December 2, 2026, LifeStance Health confirmed that a third party gained unauthorized access to its data through a third-party site, and the hacking group behind it claims it took records on 2.1 million patients. The attackers did not break into LifeStance directly. They came in through a marketing vendor. If your firm hands patient, client, or employee data to an outside vendor, that vendor is part of your security perimeter, and this week is the week to check it.
+
+        ## What happened at LifeStance
+
+        LifeStance Health runs telehealth and in-person mental health care in 35 states, with 11 in-person locations around Minneapolis, in Bloomington, Brooklyn Park, Eden Prairie, Plymouth, Maplewood, Maple Grove, St. Louis Park, Anoka, and Centerville, plus two in Saint Paul. On December 2, the company published a notice on its website saying it had recently learned a third party gained unauthorized access to certain LifeStance data, and a spokesperson confirmed the breach to TechCrunch the same day.
+
+        The access came through a third-party marketing vendor, according to the company and reporting by Reuters. LifeStance says it has no indication that patients' electronic health records were accessed, and that Social Security numbers, insurance information, financial data, and electronic health records were not affected.
+
+        The group calling itself Redwire tells a bigger story. Overnight into Wednesday, December 2, it emailed LifeStance patients directly, telling them their data had been taken and linking to a download site. The group claims it took 2,099,704 patient records with names, contact details, insurance carriers, and appointment dates, plus 357,383 survey responses, 279,526 patient reviews, 8,729 support tickets, and 245,291 business location records. Those counts are the group's claims, not LifeStance's. What is independently confirmed: TechCrunch reviewed a portion of the leaked data and verified it against public records, and Have I Been Pwned found 1.7 million unique email addresses in the material.
+
+        Redwire listed three other organizations the same day, the University of Rochester Medical Center, UChicago Medicine, and Liberty Mutual, with similar claims. None of the three has confirmed a breach. LifeStance is the only one where the company has confirmed an incident and stolen data has actually leaked.
+
+        ## Why a marketing vendor had the keys
+
+        A marketing vendor sounds harmless. It is not, once it holds your data. To run campaigns, send surveys, and track reviews, a vendor like this one holds names, email addresses, phone numbers, appointment dates, and referral sources. That is exactly what the leaked files contain, according to TechCrunch's review.
+
+        This is the pattern Minnesota firms should recognize. Your own network can be locked down while a vendor with your data runs on a shared password, an unpatched portal, or an account nobody at your firm ever reviews. The breach notice never says which vendor failed or how. It does not need to. The lesson is the same either way: the vendor was trusted with the data, and the data left through the vendor.
+
+        For healthcare firms, there is a compliance layer on top of the security one. A vendor that touches patient information is a business associate under HIPAA, which means it needs a signed business associate agreement, and your firm is expected to know what safeguards it uses. A breach through a vendor still lands on your firm in the notification letters, the regulator questions, and the patient phone calls.
+
+        ## The five-step vendor check to run this week
+
+        You do not need a new security project. You need an afternoon and a list.
+
+        1. List every vendor that holds your data. Start with marketing, billing, scheduling, payroll, your CRM, and any cloud tool that syncs contacts. If you cannot name them all in ten minutes, that is the first finding.
+        2. Check the agreement. Every vendor that touches patient, client, or employee data needs a signed contract that covers security and breach notification. For healthcare, that is a business associate agreement. No agreement, no data, until one is signed.
+        3. Ask three questions, in writing. What data do you hold for us, who at your firm can access it, and how do you protect it? A vendor that cannot answer in a paragraph has not thought about it.
+        4. Cut the access you do not need. Vendor accounts with standing access to your systems should be the exception. Turn off accounts that have not been used in 90 days, require MFA on every vendor login, and give vendors the smallest access that lets them do the job.
+        5. Watch for the extortion email. In this breach, the attackers emailed patients directly with a download link. Tell your front desk and your staff what that email looks like, and give them one place to forward it. Patients who hear it from you first stay calmer than patients who hear it from a hacker.
+
+        ## Questions Minnesota firms are asking
+
+        **Did the LifeStance breach expose medical records?**
+        LifeStance says it has no indication that electronic health records were accessed, and that Social Security numbers, insurance information, and financial data were not affected. The leaked material reviewed by TechCrunch contained names, email addresses, phone numbers, and referral sources. The investigation is ongoing, so treat the company's statement as current, not final.
+
+        **We are not a healthcare company. Does this apply to us?**
+        Yes. The entry point was a marketing vendor, and every industry has one. A manufacturer hands a vendor its customer list for a campaign. A contractor hands a vendor its bid list. A financial firm hands a vendor its client contacts. The data differs. The exposure does not.
+
+        **What should we do if a vendor tells us it was breached?**
+        Ask for the scope in writing: what data of yours was involved, when the access happened, and what the vendor has done about it. Then tell your own people before your customers hear it from someone else. If the data includes patient or client information, talk to your attorney and your IT provider the same day about notification duties.
+
+        If you run a clinic, a practice, or any regulated firm in the Twin Cities, the LifeStance breach is not a story about someone else's problem. It is a preview of the vendor email you do not want to receive. The check above takes an afternoon. The breach it prevents takes months. Veracity will run the vendor review for you in a free Business Technology Assessment, covering vendor access, MFA, backups, and compliance gaps. Call (952) 941-7333. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. High-compliance IT support: https://www.veracitytechmn.com/industries/high-compliance-it-support. Related: Your Bank Was Not Hacked. Its Vendor Was: https://www.veracitytechmn.com/resources/jpmorgan-visa-mastercard-vendor-breach-what-minnesota-firms-should-do.
+
+        Sources: TechCrunch, Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients, December 2, 2026; HIPAA Journal, LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records, December 2026; Reuters, via Open Class Actions, LifeStance Health Data Breach: What Patients Know, December 3, 2026; Have I Been Pwned breach listing, December 2026; LifeStance Health clinic directory, lifestance.com. Status checked December 2026."""}
 ]
