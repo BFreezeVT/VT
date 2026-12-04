@@ -2,9 +2,13 @@ import { useState } from "react";
 import { Phone, Menu, X, ClipboardCheck } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Link } from "react-router-dom";
+import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 export default function Navigation() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  // The mobile "Book a Discovery Call" link only renders after the visitor
+  // has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
 
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
@@ -110,7 +114,9 @@ export default function Navigation() {
             <Link to="/ai-roi-preview" data-testid="mobile-nav-roi-calculator" className="block text-[#0077B3] hover:text-[#005f8f] text-sm font-semibold">AI ROI Calculator</Link>
           </div>
           <Link to="/contact" data-testid="mobile-nav-contact" className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Contact Us</Link>
-          <Link to="/discovery-call" data-testid="mobile-nav-discovery-call" className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Book a Discovery Call</Link>
+          {completed && (
+            <Link to="/discovery-call" data-testid="mobile-nav-discovery-call" className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Book a Discovery Call</Link>
+          )}
           <button data-testid="mobile-nav-faq" onClick={() => scrollTo("faq")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">FAQ</button>
           <Link to="/about" data-testid="mobile-nav-about" className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">About Us</Link>
           <Link to="/careers" data-testid="mobile-nav-careers" className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Careers</Link>

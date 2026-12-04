@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { ShieldCheck, Lock, Server, FileCheck, Eye, Clock, GraduationCap, Users, Award, Phone, ArrowRight, ChevronLeft, CheckCircle } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 const PRINCIPLES = [
   {
@@ -74,6 +75,9 @@ const BENEFITS = [
 ];
 
 export default function SOC2Compliance() {
+  // The "Book a Free Discovery Call" button only renders after the visitor
+  // has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   useEffect(() => {
     const title = "SOC 2 Compliance | Veracity Technologies";
     const desc = "Veracity Technologies is SOC 2 compliant. Learn what SOC 2 is, the five trust service principles, and how we protect your business data in Minnetonka, MN.";
@@ -262,9 +266,11 @@ export default function SOC2Compliance() {
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
                 <Link to="/contact">Contact Us <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
-              <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
-                <Link to="/discovery-call">Book a Free Discovery Call</Link>
-              </Button>
+              {completed && (
+                <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
+                  <Link to="/discovery-call">Book a Free Discovery Call</Link>
+                </Button>
+              )}
             </div>
             <p className="text-[#94a8be]/60 text-sm mt-6">Phone: (952) 941-7333 | 5929 Baker Rd, Suite 420, Minnetonka, MN 55345</p>
           </div>
