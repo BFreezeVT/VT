@@ -19,7 +19,7 @@ export default function Navigation() {
       data-testid="navigation"
       role="navigation"
       aria-label="Main navigation"
-      className="fixed top-0 left-0 right-0 z-50 bg-white/98 backdrop-blur-md border-b border-[#dbe7f2] shadow-[0_1px_8px_rgba(10,18,32,0.06)]"
+      className="fixed top-0 left-0 right-0 z-50 bg-white backdrop-blur-md border-b border-[#dbe7f2] shadow-[0_1px_8px_rgba(10,18,32,0.06)]"
     >
       {/* Row 1: logo with clear space, phone and CTA on the right */}
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
