@@ -44,6 +44,7 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [Responsible AI Consulting](https://www.veracitytechmn.com/responsible-ai-consulting): Responsible AI practices and consulting.
 
 ## Resources
+- [The Breach Did Not Start at LifeStance. It Started With a Marketing Vendor](https://www.veracitytechmn.com/resources/lifestance-breach-vendor-access-minnesota): LifeStance breach through a third-party marketing vendor and the vendor check Minnesota firms should run this week.
 - [AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive](https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours): AI-driven attacks and the basics that decide survival.
 - [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
 - [Polaris Privacy Penalties Over Opt-Out Failures](https://www.veracitytechmn.com/resources/minnesota-consumer-data-privacy-act-fines-polaris): Minnesota and California privacy penalties for ignoring website opt-outs.
@@ -53,6 +54,5 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [178 Websites Served Malware to Their Own Visitors on Monday. Is Yours One of Them?](https://www.veracitytechmn.com/resources/optimizely-hack-178-websites-what-minnesota-businesses-should-check-now): Optimizely supply-chain incident and what to check.
 - [CMMC Phase 2 Suspended: What MN Defense Contractors Still Owe](https://www.veracitytechmn.com/resources/cmmc-phase-2-suspended-what-minnesota-defense-contractors-still-owe): CMMC Phase 2 suspension and contractor obligations.
 - [Cut Hidden IT Costs: Q4 Tech Budget Review Tips](https://www.veracitytechmn.com/resources/the-hidden-costs-quietly-draining-your-it-budget): Hidden IT costs and Q4 budget review.
-- [5 Early Warning Signs Your IT Budget Needs Attention](https://www.veracitytechmn.com/resources/5-signs-of-changing-conditions-in-your-it-spending): Early warning signs for IT spending.
 
-Last updated: December 2, 2026
+Last updated: December 4, 2026
