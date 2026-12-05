@@ -10327,5 +10327,53 @@ Your biggest cybersecurity risk might be inside the house, and that is not a rea
 
         If you run a clinic, a practice, or any regulated firm in the Twin Cities, the LifeStance breach is not a story about someone else's problem. It is a preview of the vendor email you do not want to receive. The check above takes an afternoon. The breach it prevents takes months. Veracity will run the vendor review for you in a free Business Technology Assessment, covering vendor access, MFA, backups, and compliance gaps. Call (952) 941-7333. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. High-compliance IT support: https://www.veracitytechmn.com/industries/high-compliance-it-support. Related: Your Bank Was Not Hacked. Its Vendor Was: https://www.veracitytechmn.com/resources/jpmorgan-visa-mastercard-vendor-breach-what-minnesota-firms-should-do.
 
-        Sources: TechCrunch, Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients, December 2, 2026; HIPAA Journal, LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records, December 2026; Reuters, via Open Class Actions, LifeStance Health Data Breach: What Patients Know, December 3, 2026; Have I Been Pwned breach listing, December 2026; LifeStance Health clinic directory, lifestance.com. Status checked December 2026."""}
+        Sources: TechCrunch, Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients, December 2, 2026; HIPAA Journal, LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records, December 2026; Reuters, via Open Class Actions, LifeStance Health Data Breach: What Patients Know, December 3, 2026; Have I Been Pwned breach listing, December 2026; LifeStance Health clinic directory, lifestance.com. Status checked December 2026."""},
+    {"slug": "cisa-patch-deadline-december-7-three-exploited-flaws", "title": "CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure", "excerpt": "On December 4, 2026, CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog and gave federal agencies until Monday, December 7, to fix them. Two hit Ping Identity PingIDM and one hits Microsoft Azure API Management. Here is how to check whether your firm is exposed, and why the same three-day clock is coming for federal contractors.", "category": "Cybersecurity", "published_date": "2026-12-05", "read_time": "6 min read", "content": """On December 4, 2026, the Cybersecurity and Infrastructure Security Agency (CISA) added three vulnerabilities to its Known Exploited Vulnerabilities catalog, the federal list of flaws attackers are actively using. Federal agencies have until Monday, December 7, 2026, to fix them. The flaws hit Ping Identity PingIDM, an identity management server, and Microsoft Azure API Management Classic. If your firm runs either product, check it today. If you do not run either one, the check takes ten minutes, and the deadline still matters, because the same three-day clock is coming for federal contractors.
+
+## The three flaws CISA added on December 4
+
+CISA adds a flaw to this catalog only when it has evidence of active exploitation, and all three entries carry that finding.
+
+**CVE-2026-80325, Ping Identity PingIDM.** An incorrect permission assignment in the policy module lets an authenticated user with low-level privileges abuse policy object validation to run arbitrary scripts on the identity management server and take control of it. Ping Identity rates it 9.3 out of 10, critical. It affects PingIDM versions 7.3 through 8.1. Fixed releases are 8.1.2, 8.0.3, and 7.5.4, and upgrades to those releases also need a configuration update from vendor advisory PingIDM-SECADV202607.
+
+**CVE-2026-80326, Ping Identity PingIDM.** An improper preservation of permissions lets a lower-privileged user bypass field-level access controls by copying managed objects, and gain elevated privileges or control of the application. Ping Identity also rates it 9.3 out of 10. It affects PingIDM versions 7.0 through 8.1. Check the same advisory for the fix on your branch.
+
+**CVE-2026-139934, Microsoft Azure API Management.** An incorrect authorization flaw, rated 9.8 out of 10, lets an unauthenticated remote attacker send crafted requests to API Management Classic instances and perform unauthorized administrative operations, including secrets management. Microsoft confirms the flaw is being exploited in the wild.
+
+CISA has not named victims, attackers, or published indicators of compromise for any of the three. The exploitation finding is CISA's, based on evidence it holds.
+
+## Why identity and API flaws are the dangerous kind
+
+An identity server decides who can log in and what they can reach. An attacker who can run scripts on it does not need to steal one password. They can change the rules for every account the server manages. An API gateway that leaks its secrets hands an attacker the keys to the systems behind it. These flaws do not expose one file. They expose the controls around everything else. That is why CISA put them on the three-day clock.
+
+## Why December 7 matters even if you never sell to the government
+
+The deadline comes from Binding Operational Directive 26-04, "Prioritizing Security Updates Based on Risk," which CISA issued on June 10, 2026. The directive scores each flaw on four factors: whether the asset is publicly exposed, whether the flaw is known to be exploited, whether an attacker can exploit it automatically, and whether exploitation gives total control of the asset. A flaw that meets all four must be fixed within three days, and the agency must check whether attackers already got in. December 7 is the 180-day mark when agencies must meet those timelines.
+
+The directive binds federal civilian agencies, not your firm. But CISA told agencies to check whether the companies running their systems can keep up, and law firm Wiley expects contracting officers to write the new timelines into statements of work. For Twin Cities defense subcontractors and manufacturers in the federal supply chain, the practical effect is a three-day patch expectation arriving in your next contract. The same discipline supports the evidence a CMMC or NIST SP 800-171 assessment asks for.
+
+## What to do this week
+
+You need a check, a patch, and a note in the file.
+
+1. Check whether you run either product. Ask your IT provider: do we run PingIDM, formerly ForgeRock Identity Management, anywhere, including through a vendor? Do we use Microsoft Azure API Management Classic? If the answer is no to both, write down the check and you are done.
+2. If you run PingIDM, patch it and check for compromise first. Move to 8.1.2, 8.0.3, or 7.5.4 as your branch requires, apply the configuration update the advisory requires for upgrades, and look at logs, policy objects, and managed object configurations for signs the server was already reached. CISA requires federal agencies to perform this forensic triage on these entries. Do the same check, because patching closes the hole but does not tell you whether someone already walked through it.
+3. If you use Azure API Management Classic, follow Microsoft's advisory, then rotate secrets the gateway can reach. An attacker who could perform admin operations may have read secrets, so rotate them even after the fix.
+4. Check exposure. Was the PingIDM server reachable from the internet? Was the API gateway exposed? Internet-facing instances go first.
+5. Run the 72-hour drill. The real lesson is a question: can your firm find an affected system, identify its owner, approve an emergency change, and confirm the fix inside three days? Run that drill on a real flaw now and write down where it stalls. The next exploited flaw will not wait for a monthly patch window.
+
+## Questions Minnesota firms are asking
+
+**Does the December 7 deadline apply to our firm?**
+Not directly. Binding Operational Directive 26-04 binds federal civilian agencies. But if you support federal systems or subcontract to a prime, expect the timelines in your contracts. Attackers are using these flaws now.
+
+**We do not run PingIDM or Azure. Are we in the clear?**
+For these three flaws, yes. The wider lesson stands. CISA adds exploited flaws to the catalog most weeks, and the catalog is the closest thing to a prioritized patch list that exists. Ask your IT provider whether KEV entries are tracked in your patching, and how fast an exploited flaw gets fixed.
+
+**What is forensic triage?**
+Checking logs, configurations, and accounts for signs an attacker already used a flaw, before you patch over the evidence. Patching closes the hole. Triage tells you whether someone already walked through it.
+
+Three flaws, three days, one Monday deadline. The federal deadline is not yours, but the exposure is. If you want Veracity to check your environment against the CISA list and run the drill with you, book a free Business Technology Assessment. Call (952) 941-7333. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. High-compliance IT support: https://www.veracitytechmn.com/industries/high-compliance-it-support. Related: CMMC Phase 2 Suspended: What MN Defense Contractors Still Owe: https://www.veracitytechmn.com/resources/cmmc-phase-2-suspended-what-minnesota-defense-contractors-still-owe. Related: AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive: https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours.
+
+Sources: CISA, CISA Adds Three Known Exploited Vulnerabilities to Catalog, December 4, 2026; CISA, Binding Operational Directive 26-04: Prioritizing Security Updates Based on Risk, June 10, 2026; Ping Identity security advisory PingIDM-SECADV202607, December 2026; Microsoft Security Response Center advisory for CVE-2026-139934, December 2026; The Hacker News, CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation, December 5, 2026; Security Affairs, U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog, December 5, 2026; GovConFeed, CISA's Three-Day Patch Clock Hits Agencies Dec. 7, and Contractors Are Next, December 2026. Status checked December 2026."""}
 ]
