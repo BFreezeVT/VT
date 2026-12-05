@@ -19,7 +19,7 @@ import { useState } from "react";
 
 // The gate password. Keep this out of any public copy. Change it here and
 // redeploy if it ever needs rotating.
-const GATE_PASSWORD = "PtwLpW93&rVft%YE";
+const GATE_PASSWORD = "B00mSh@kalaka!!";
 const ACCESS_KEY = "vt-gate-access";
 
 function hasAccess() {
