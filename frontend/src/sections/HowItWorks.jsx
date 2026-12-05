@@ -1,5 +1,6 @@
 import { Calendar, Search, Rocket } from "lucide-react";
 import { Button } from "../components/ui/button";
+import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 const steps = [
   {
@@ -23,6 +24,9 @@ const steps = [
 ];
 
 export default function HowItWorks() {
+  // The "Book Your Free Discovery Call" button only renders after the
+  // visitor has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
   return (
@@ -64,13 +68,15 @@ export default function HowItWorks() {
         </div>
 
         <div className="text-center">
-          <Button
-            data-testid="how-it-works-cta"
-            onClick={() => scrollTo("audit")}
-            className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12"
-          >
-            Book Your Free Discovery Call
-          </Button>
+          {completed && (
+            <Button
+              data-testid="how-it-works-cta"
+              onClick={() => scrollTo("audit")}
+              className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12"
+            >
+              Book Your Free Discovery Call
+            </Button>
+          )}
           <p className="text-[#94a8be]/60 text-xs mt-3">Or call (952) 941-7333</p>
         </div>
       </div>

@@ -1,8 +1,12 @@
 import { Phone, Mail, MapPin, Linkedin, Youtube, Facebook } from "lucide-react";
 import { Separator } from "../components/ui/separator";
 import { Link } from "react-router-dom";
+import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 export default function Footer() {
+  // The "Book a Discovery Call" link only renders after the visitor has
+  // completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
@@ -132,7 +136,9 @@ export default function Footer() {
               <Link data-testid="footer-link-testimonials" to="/testimonials" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Testimonials</Link>
               <Link data-testid="footer-link-careers" to="/careers" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Careers</Link>
               <Link data-testid="footer-link-contact" to="/contact" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Contact Us</Link>
-              <Link data-testid="footer-link-discovery-call" to="/discovery-call" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Book a Discovery Call</Link>
+              {completed && (
+                <Link data-testid="footer-link-discovery-call" to="/discovery-call" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Book a Discovery Call</Link>
+              )}
             </div>
           </div>
 

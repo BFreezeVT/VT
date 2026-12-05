@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { Headphones, Phone, HelpCircle, Play, Award, ArrowRight, ChevronLeft, ArrowUpRight } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 const SUPPORT_OPTIONS = [
   {
@@ -41,6 +42,9 @@ const SUPPORT_OPTIONS = [
 ];
 
 export default function SupportCenter() {
+  // The "Book a Free Discovery Call" button only renders after the visitor
+  // has completed an assessment or submitted a form.
+  const completed = useAssessmentCompleted();
   useEffect(() => {
     const title = "Support Center | Veracity Technologies";
     const desc = "Get support from Veracity Technologies: client support portal, phone support at (952) 767-6111, help center, and VT TV.";
@@ -180,9 +184,11 @@ export default function SupportCenter() {
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
                 <Link to="/contact">Get In Touch <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
-              <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
-                <Link to="/discovery-call">Book a Free Discovery Call</Link>
-              </Button>
+              {completed && (
+                <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
+                  <Link to="/discovery-call">Book a Free Discovery Call</Link>
+                </Button>
+              )}
             </div>
             <p className="text-[#94a8be]/60 text-sm mt-6">Phone: (952) 941-7333 | 5929 Baker Rd, Suite 420, Minnetonka, MN 55345</p>
           </div>
