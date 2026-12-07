@@ -10375,5 +10375,62 @@ Checking logs, configurations, and accounts for signs an attacker already used a
 
 Three flaws, three days, one Monday deadline. The federal deadline is not yours, but the exposure is. If you want Veracity to check your environment against the CISA list and run the drill with you, book a free Business Technology Assessment. Call (952) 941-7333. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. High-compliance IT support: https://www.veracitytechmn.com/industries/high-compliance-it-support. Related: CMMC Phase 2 Suspended: What MN Defense Contractors Still Owe: https://www.veracitytechmn.com/resources/cmmc-phase-2-suspended-what-minnesota-defense-contractors-still-owe. Related: AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive: https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours.
 
-Sources: CISA, CISA Adds Three Known Exploited Vulnerabilities to Catalog, December 4, 2026; CISA, Binding Operational Directive 26-04: Prioritizing Security Updates Based on Risk, June 10, 2026; Ping Identity security advisory PingIDM-SECADV202607, December 2026; Microsoft Security Response Center advisory for CVE-2026-139934, December 2026; The Hacker News, CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation, December 5, 2026; Security Affairs, U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog, December 5, 2026; GovConFeed, CISA's Three-Day Patch Clock Hits Agencies Dec. 7, and Contractors Are Next, December 2026. Status checked December 2026."""}
+Sources: CISA, CISA Adds Three Known Exploited Vulnerabilities to Catalog, December 4, 2026; CISA, Binding Operational Directive 26-04: Prioritizing Security Updates Based on Risk, June 10, 2026; Ping Identity security advisory PingIDM-SECADV202607, December 2026; Microsoft Security Response Center advisory for CVE-2026-139934, December 2026; The Hacker News, CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation, December 5, 2026; Security Affairs, U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog, December 5, 2026; GovConFeed, CISA's Three-Day Patch Clock Hits Agencies Dec. 7, and Contractors Are Next, December 2026. Status checked December 2026."""},
+    {"slug": "exchange-zero-day-december-2026-owa-cve-2026-145693", "title": "Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet", "excerpt": "On December 6, 2026, Microsoft disclosed CVE-2026-145693, an actively exploited flaw in Exchange Outlook Web Access, and there is no patch yet. If your firm runs Exchange on its own servers, the emergency mitigation is the fix until Microsoft ships one. Here is how to check whether it is in place, and why Exchange 2016 and 2019 will never be patched.", "category": "Cybersecurity", "published_date": "2026-12-07", "read_time": "6 min read", "content": """On December 6, 2026, Microsoft disclosed CVE-2026-145693, a flaw in Exchange Outlook Web Access that attackers are already exploiting. There is no patch yet. If your firm runs Exchange on its own servers, check today whether Microsoft's emergency mitigation is in place. If your email lives in Microsoft 365, you are not affected. For a Compliance Lead or IT Manager, the pain is concrete: a hijacked webmail session can read and send your firm's email, and email is where wire fraud starts.
+
+## What the flaw does
+
+Microsoft sums up the situation in four words: "Exploitation has been detected." An attacker sends a specially crafted email to a user. If the user opens that email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript runs in the browser, inside the victim's webmail session. The flaw is a cross-site scripting issue, rated 9.3 out of 10, critical. Inside a trusted session, that code can read mail, send mail, and act as the user. Microsoft has not named victims, an attacker group, or published indicators of compromise.
+
+## Who is affected, and who is not
+
+**Exchange Server Subscription Edition (SE), any update level: affected.** Being current on patches does not exempt you.
+
+**Exchange Online, the Microsoft 365 service: not affected.** If your firm moved email to the cloud, this flaw does not touch you.
+
+**Exchange Server 2016 and 2019: out of support, and Microsoft says to consider them permanently vulnerable.** Only Exchange SE will get a fix, and Microsoft has not announced a release date.
+
+Plenty of small Minnesota manufacturers, contractors, and professional firms still run Exchange on a server in the office, often on 2016 or 2019, because email worked and nobody wanted to pay to move it. This week, that server is the risk.
+
+## The mitigation you may already have
+
+Microsoft is not shipping a new mitigation. The protection is exactly the same one it deployed in May 2026 for CVE-2026-42897, a similar Outlook Web Access flaw, and servers that still have the May mitigation in place are already mitigated for the new flaw. If your firm applied the May fix and never removed it, you may already be covered. Check anyway.
+
+**Option 1, recommended: the Exchange Emergency Mitigation Service.** The EM Service has been enabled by default since September 2021. On Exchange SE servers running a June 2026 build or newer, the mitigation is already published and applies automatically. If the EM Service is disabled, Microsoft recommends enabling it right away. Note the limit: the EM Service cannot check for new mitigations on servers running a build older than June 2026.
+
+**Option 2: apply it by script.** For disconnected or air-gapped servers, use the Exchange on-premises Mitigation Tool (EOMT) from an elevated Exchange Management Shell, with the older CVE number, because the mitigation is the same one: .\\EOMT.ps1 -CVE "CVE-2026-42897".
+
+**Verify it, do not assume it.** Microsoft tells administrators to confirm the mitigation on every server, either by checking the applied and blocked mitigations on each server, or by running the Exchange Health Checker script. Early reports suggest the mitigation does not always switch itself back on after a server restart, so a check that says "applied" on one server says nothing about the next one.
+
+The mitigation has known side effects: OWA print calendar stops working, inline images may not display correctly, published calendars may return an HTTP 500 error, and the OWACalendar.Proxy healthset may show unhealthy and set off monitoring alerts. Microsoft recommends ignoring those alerts until the fix is out and the mitigation is removed. It also does not work in Internet Explorer or in Edge running in Internet Explorer mode. None of that is a reason to skip it. A broken calendar printout is an annoyance. An attacker sending mail as your controller is a loss.
+
+## Why a webmail flaw is a wire fraud problem
+
+Email is the channel Minnesota firms use to move money: a contractor emails pay applications, a manufacturer emails vendor payment instructions, a financial firm emails client instructions. An attacker inside a real employee's webmail session does not need to forge anything. The message comes from a real mailbox, with the real signature, in the middle of a real thread. The most common next step is a changed payment instruction: new bank details for a vendor, a revised invoice, an urgent wire request that looks like it came from the owner. The attacker does not need your server. Your employee's open inbox is enough.
+
+## What to do this week
+
+1. Find out which Exchange you run. Ask your IT provider today: are we on Exchange Online, Exchange SE, or Exchange 2016 or 2019? If the answer is Exchange Online, write down the check and you are done.
+2. Confirm the mitigation on every server, not just one. If it is missing, apply it now, through the EM Service or with the EOMT script.
+3. If you are on Exchange 2016 or 2019, start the move now. There will be no patch for those versions, ever. Get a quote and a timeline this week for Exchange SE or Exchange Online.
+4. Warn your staff: do not open unexpected emails in webmail, and call the sender before acting on any payment change that arrives by email.
+5. Watch for the patch and keep the mitigation until it is installed. Microsoft has promised a security update for Exchange SE but has not announced a date.
+
+## Questions Minnesota firms are asking
+
+**We use Microsoft 365. Are we affected?**
+No. Exchange Online is not impacted, according to Microsoft.
+
+**We patched Exchange in June. Are we safe?**
+Not automatically. The June 2026 update lets the EM Service apply this mitigation, but the mitigation is a separate step that has to be applied and confirmed on each server. Being patched and being mitigated are two different things this week.
+
+**How long until a patch?**
+Microsoft has not announced a date. The mitigation is the protection until then, and it is the same mitigation from May, so most firms can apply it today.
+
+**We still run Exchange 2016. What should we do?**
+Exchange 2016 and 2019 will never be patched for this flaw. Treat this as the deadline you did not have, and plan the move to Exchange SE or Exchange Online now.
+
+No patch, an exploited flaw, and a mitigation many firms applied once in May and then forgot. If you run Exchange on your own servers, confirm today that the mitigation is still in place. If you want Veracity to check your servers and confirm the fix with you, book a free Business Technology Assessment. Call (952) 941-7333. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. High-compliance IT support: https://www.veracitytechmn.com/industries/high-compliance-it-support. Related: CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure: https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws. Related: AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive: https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours.
+
+Sources: Microsoft Exchange Team, Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693, December 6, 2026; Microsoft Security Response Center advisory for CVE-2026-145693, December 2026; Security Affairs, December 7, 2026; Cyber Security News, December 7, 2026. Status checked December 2026."""}
 ]
