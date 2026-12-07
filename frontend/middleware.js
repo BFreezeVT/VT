@@ -261,6 +261,7 @@ const BLOG_SLUGS = new Set([
   "downtime-doesnt-just-cost-money-it-costs-trust",
   "dry-january-for-your-business-6-tech-habits-to-quit-cold-turkey",
   "ever-had-an-it-relationship-that-felt-like-a-bad-date",
+  "exchange-zero-day-december-2026-owa-cve-2026-145693",
   "feeling-lucky-thats-not-how-well-run-businesses-operate",
   "financial-services-finra-sec-requirements",
   "financial-services-wire-fraud-prevention",
