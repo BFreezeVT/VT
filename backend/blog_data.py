@@ -10432,5 +10432,62 @@ Exchange 2016 and 2019 will never be patched for this flaw. Treat this as the de
 
 No patch, an exploited flaw, and a mitigation many firms applied once in May and then forgot. If you run Exchange on your own servers, confirm today that the mitigation is still in place. If you want Veracity to check your servers and confirm the fix with you, book a free Business Technology Assessment. Call (952) 941-7333. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. High-compliance IT support: https://www.veracitytechmn.com/industries/high-compliance-it-support. Related: CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure: https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws. Related: AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive: https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours.
 
-Sources: Microsoft Exchange Team, Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693, December 6, 2026; Microsoft Security Response Center advisory for CVE-2026-145693, December 2026; Security Affairs, December 7, 2026; Cyber Security News, December 7, 2026. Status checked December 2026."""}
+Sources: Microsoft Exchange Team, Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693, December 6, 2026; Microsoft Security Response Center advisory for CVE-2026-145693, December 2026; Security Affairs, December 7, 2026; Cyber Security News, December 7, 2026. Status checked December 2026."""},
+    {"slug": "december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days", "title": "December 2026 Patch Tuesday: 1,329 Fixes, Two Exploited Zero-Days, and One Flaw With No Patch Yet", "excerpt": "Microsoft released its December 2026 Patch Tuesday on December 8, fixing 1,329 vulnerabilities, including two flaws attackers are already exploiting. One of them, the Exchange webmail flaw, still has no patch. Here is what a Twin Cities firm should patch first, and what to check before the weekend.", "category": "Cybersecurity", "published_date": "2026-12-09", "read_time": "6 min read", "content": """Microsoft released its December 2026 Patch Tuesday on December 8, fixing 1,329 vulnerabilities. Two were already being exploited, and the Exchange webmail flaw disclosed on December 6 still has no patch at all. For an Operations VP, the pain is concrete: if the servers that run email, file sharing, and line-of-business apps go down, work stops. This release also contains 17 flaws that can spread across a network with no clicks at all. Patch the internet-facing servers first, verify the Exchange mitigation today, and rotate any Azure API Management secrets before the weekend.
+
+## What landed on December 8
+
+By Microsoft's own count, the release fixes 1,329 vulnerabilities across Windows, Office, Exchange Server, SharePoint, SQL Server, .NET, and Azure. It is the third straight month above 1,000 fixes, after 1,413 in October and 1,094 in November. More than 100 are rated Critical, and the year's total is now above 6,600.
+
+Two flaws were already being exploited when the release shipped, and two more had been publicly disclosed before the fix. Seventeen meet the Zero Day Initiative's wormability criteria: network reachable, low complexity, no authentication, no user interaction, and remote code execution.
+
+## The two flaws attackers are already using
+
+**CVE-2026-145693, Exchange Server, rated 9.3.** This is the Outlook Web Access flaw Microsoft disclosed on December 6, and it is the worst news in the release: there is still no patch for it. A crafted email viewed in webmail can run code inside the reader's session, letting an attacker read and send mail as that user. Microsoft confirms exploitation. CISA added it to the Known Exploited Vulnerabilities catalog on December 7, with a December 10 deadline for federal agencies. That deadline is tomorrow. The December Exchange update does not fix it, so protection still depends on the interim mitigation from the Exchange Emergency Mitigation Service. Exchange 2016 and 2019 will never receive a fix.
+
+**CVE-2026-139934, Azure API Management, rated 9.8.** An authorization flaw in the Classic tiers let an unauthenticated attacker perform administrative operations, including managing secrets. Microsoft fixed the service itself on November 19, and CISA added the flaw to its catalog on December 4. Here is the catch: there is nothing to install, but credentials stolen before November 19 still work. Microsoft advises treating API Management secrets, tokens, and named values as compromised, and rotating them with any Azure Key Vault secrets the instance references.
+
+## The 17 flaws that can spread on their own
+
+The one to know by name is NemesIIS, CVE-2026-142748, a .NET Framework flaw rated 9.8. A single unauthenticated web request can run code on an IIS server running ASP.NET Framework in its default configuration, and exploitation has already been recorded in the wild. The fix ships as a .NET Framework update, separate from the Windows cumulative update, and only takes effect after a restart. ASP.NET Core and .NET 5 and later are not affected.
+
+The rest of the wormable list hits servers Twin Cities firms actually run. Two SharePoint Server flaws, CVE-2026-130196 and CVE-2026-136562, both rated 9.8, allow remote code execution without signing in. A Windows OLE flaw, CVE-2026-135353, rated 9.8, lets an unauthenticated attacker run code remotely, and Microsoft rates exploitation as more likely.
+
+Two more flaws were publicly disclosed before the fix, and neither shows exploitation yet. CVE-2026-20961, nicknamed Syncjacking, is a flaw in Microsoft Entra Connect Sync, rated 7.2: an attacker with write access to a synced on-premises account could take over a cloud tenant administrator account. Entra Connect servers update through their own installer, not Windows Update, so check them separately. CVE-2026-135312 is a Windows Narrator flaw, rated 6.8, that lets someone with physical access bypass sign-in restrictions.
+
+## What to patch first
+
+With more than 1,300 fixes, the order matters more than the count. Start where attackers can reach you.
+
+1. Internet-facing IIS and ASP.NET servers: apply the .NET Framework update for NemesIIS, restart the server, and confirm the installed build. The fix does nothing until the restart happens.
+2. Exchange Server Subscription Edition: install the December Exchange update, the Windows cumulative update, and the .NET Framework update, then confirm the CVE-2026-145693 mitigation shows as applied on every server.
+3. On-premises SharePoint farms: patch for the two unauthenticated remote code execution flaws.
+4. Windows servers and workstations: install the cumulative update, which covers the OLE, Kerberos, and OpenSSH flaws.
+5. Azure API Management: rotate secrets, tokens, named values, and referenced Key Vault secrets, and disable the legacy management API.
+6. Entra Connect Sync servers: upgrade through their own update path and watch for InvalidHardMatch sync errors afterward.
+7. Hyper-V hosts and identity servers: patch them next.
+
+## Why this release hits Minnesota firms hard
+
+Plenty of Twin Cities manufacturers, contractors, and professional firms still run the exact servers this release targets: Exchange in the office, SharePoint on premises, an IIS server facing the internet. The federal December 10 deadline applies to agencies, not to your firm, but the attackers do not check whether a target is federal. Exploit code typically appears within days.
+
+A manufacturer with an unpatched IIS server, a contractor with SharePoint on premises, or a firm still on Exchange 2016 or 2019 carries the same exposure the federal government just ordered its agencies to close in three days.
+
+## Questions Minnesota firms are asking
+
+**We patched everything on Tuesday. Are we done?**
+Not yet. The Exchange webmail flaw has no patch, so the mitigation is still the protection. Azure API Management needs secret rotation, not an install, and the NemesIIS update only takes effect after a restart.
+
+**We use Microsoft 365. Are we affected?**
+Your email is safe from the Exchange flaw, because Exchange Online is not affected. Your Windows PCs, your Entra Connect server, and any on-premises servers you still run are not exempt.
+
+**How do we know the Exchange mitigation is actually on?**
+Check it on every server, by listing applied and blocked mitigations or by running the Exchange Health Checker script. It does not always switch itself back on after a restart.
+
+**We still run Exchange 2016. What should we do?**
+Exchange 2016 and 2019 will never be patched for this flaw. Get a quote and a timeline this week for Exchange SE or Exchange Online.
+
+1,329 fixes is a record-sized release, but the number is not the story. Two flaws were already being exploited, one still has no patch, and 17 more can spread without anyone clicking anything. Patch the servers attackers can reach first, verify the Exchange mitigation today, and rotate any Azure API Management secrets before the weekend. If you want Veracity to run the patch check with you, book a free Business Technology Assessment. Call (952) 941-7333. Managed IT services: https://www.veracitytechmn.com/services/managed-it-services. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. Related: Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet: https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693. Related: CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure: https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws.
+
+Sources: Microsoft Security Response Center, December 2026 Security Update Guide, December 8, 2026; SOCRadar, December 9, 2026; Security Affairs, December 9, 2026; Zero Day Initiative, December 2026 Patch Tuesday analysis; CISA Known Exploited Vulnerabilities catalog, December 2026. Status checked December 2026."""}
 ]
