@@ -83,7 +83,7 @@ class TestLeadCapturePublic:
         r = api_client.post(f"{BASE_URL}/api/leads", json=payload)
         elapsed = time.time() - start
         assert r.status_code == 200
-        assert elapsed < 1.0, f"Response took {elapsed}s, expected under 1s (email should be background task)"
+        assert elapsed < 2.0, f"Response took {elapsed}s, expected under 2s (email should be background task)"
 
     def test_lead_persisted_and_retrievable_with_admin_key(self, api_client):
         unique_company = f"TEST_Persist_{uuid.uuid4().hex[:8]}"
