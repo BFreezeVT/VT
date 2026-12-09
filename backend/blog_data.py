@@ -10489,5 +10489,50 @@ Exchange 2016 and 2019 will never be patched for this flaw. Get a quote and a ti
 
 1,329 fixes is a record-sized release, but the number is not the story. Two flaws were already being exploited, one still has no patch, and 17 more can spread without anyone clicking anything. Patch the servers attackers can reach first, verify the Exchange mitigation today, and rotate any Azure API Management secrets before the weekend. If you want Veracity to run the patch check with you, book a free Business Technology Assessment. Call (952) 941-7333. Managed IT services: https://www.veracitytechmn.com/services/managed-it-services. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. Related: Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet: https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693. Related: CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure: https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws.
 
-Sources: Microsoft Security Response Center, December 2026 Security Update Guide, December 8, 2026; SOCRadar, December 9, 2026; Security Affairs, December 9, 2026; Zero Day Initiative, December 2026 Patch Tuesday analysis; CISA Known Exploited Vulnerabilities catalog, December 2026. Status checked December 2026."""}
+Sources: Microsoft Security Response Center, December 2026 Security Update Guide, December 8, 2026; SOCRadar, December 9, 2026; Security Affairs, December 9, 2026; Zero Day Initiative, December 2026 Patch Tuesday analysis; CISA Known Exploited Vulnerabilities catalog, December 2026. Status checked December 2026."""},
+    {"slug": "ai-governance-for-financial-firms-minnesota", "title": "No New AI Law? FINRA and the SEC Already Wrote the Rules, and Colorado's Deadline Is January 1", "excerpt": "There is no single federal AI law for financial firms, but FINRA, the SEC, and Colorado have all said the old rules already cover AI. Here is what a Twin Cities firm has to show an examiner, and the January 1 deadline that reaches across state lines.", "category": "Financial Services", "published_date": "2026-12-09", "read_time": "6 min read", "content": """If you are the compliance lead or the owner at a Twin Cities wealth management firm, RIA, broker-dealer, or community bank, here is the short answer. There is no single federal AI law for your firm, and that does not protect you. The rules you already follow now cover AI, the examiners have said so in writing, and the first state deadline lands January 1, 2027, 23 days away.
+
+        ## What FINRA told broker-dealers
+
+        FINRA's 2026 Annual Regulatory Oversight Report, released December 9, 2025, has a standalone section on generative AI. FINRA's rules are technology neutral: a firm stays responsible whether a person or a GenAI tool does the work. The report ties AI to supervision under Rule 3110, communications, recordkeeping, and fair dealing, and suggests firms store prompt and output logs, track which model version ran and when, validate outputs with a human in the loop, and test AI agents for privacy, integrity, reliability, and accuracy. Agents acting without human validation are a flagged risk. None of this is new rule text. In practice, it is what an examiner will ask to see.
+
+        ## What the SEC is doing
+
+        The SEC's Division of Examinations released its 2026 examination priorities on November 17, 2025, and AI is a named focus. Examiners check whether a firm's AI claims are accurate, and whether governance, controls, and human oversight are in place. On March 18, 2024, the SEC settled charges against two investment advisers, Delphia (USA) Inc. and Global Predictions Inc., for false and misleading statements about their use of AI: Delphia paid $225,000 and Global Predictions paid $175,000. The SEC calls the practice AI washing.
+
+        Then there is Regulation S-P, amended in May 2024, whose compliance dates have already passed: December 3, 2025 for larger entities, including RIAs with $1.5 billion or more under management, and June 3, 2026 for smaller ones. It requires a written incident response program, notice to affected people within 30 days of certain breaches, oversight of service providers holding customer information, and records to prove it. An AI meeting assistant or CRM agent touching client data is a service provider arrangement, so your vendor oversight and incident response plan have to cover it.
+
+        ## Colorado's January 1 deadline reaches Minnesota firms
+
+        Colorado rewrote its AI law this year. Governor Polis signed Senate Bill 26-189 on May 14, 2026, repealing and replacing the 2024 Colorado AI Act, which never took effect. The new law applies to consequential decisions made on or after January 1, 2027. It is narrower than the original: it centers on automated decision-making technology that materially influences a consequential decision, and it requires notice before use, an explanation after an adverse outcome, a way to correct inaccurate data, and meaningful human review. The Colorado Attorney General adopted implementing rules on November 19, 2026. It follows the client, not the firm: if your tools help decide anything consequential for a Colorado resident, the notice and review duties can reach a Minnesota firm.
+
+        ## Minnesota's own rule is narrower, but it is real
+
+        As of November 2026, Minnesota has no comprehensive AI law: the 2025 and 2026 bills did not pass, and the next session starts January 12, 2027. What Minnesota does have is the Minnesota Consumer Data Privacy Act. Section 325M.14 lets a person question an automated decision with legal or similarly significant effects, learn why the profiling produced it, see the data it used, and have the decision run again if the data was wrong. The Act reaches only large data operations, so it will not touch every Twin Cities firm. For insurers, the NAIC Model Bulletin on AI, adopted by 24 states plus Washington, D.C., asks for a written AI Systems Program.
+
+        ## Your staff is already using AI. Start with the inventory
+
+        Every rule above assumes you know which AI tools your firm uses. Most firms do not. Verizon's 2026 Data Breach Investigations Report found that 45 percent of employees are now regular AI users on corporate devices, up from 15 percent the year before, and 67 percent reach AI through personal accounts the firm does not control. Shadow AI is now the third most common non-malicious insider action in the report, up fourfold from the year before. IBM's Cost of a Data Breach report found that one in five breached organizations reported a shadow AI link, and that high shadow AI exposure added about $670,000 to the average breach cost. An adviser pasting a client spreadsheet into a free chatbot is a Regulation S-P incident waiting for a date.
+
+        ## The seven-step fix to run before January 1
+
+        1. Inventory every AI tool in use, including shadow tools and AI features inside Microsoft 365, Salesforce, and your advisor platform. Give each tool an owner.
+        2. Rate each tool by the data it touches.
+        3. Write the policy: approved tools, approved uses, and who signs off. One page beats a binder nobody reads.
+        4. Bring AI vendors into your Regulation S-P service provider oversight.
+        5. Keep prompt and output logs where AI produces client communications, and track the model version.
+        6. Put a human in the loop: name who checks AI output and how often. Retest when a vendor ships an update.
+        7. Write the incident response step for AI: what happens when a tool exposes data, and who decides whether it is a notice event. Test it before January 1, not during an exam.
+
+        ## Questions Minnesota financial firms are asking
+
+        **We are an RIA, not a broker-dealer. Does FINRA's report apply to us?**
+        No. FINRA regulates broker-dealers, not RIAs. But the SEC's 2026 exam priorities and Regulation S-P do apply to RIAs, and the SEC asks the same questions: can you show what your AI tools do, who checks them, and what happens when they change?
+
+        **We do not use AI. Do we still need a policy?**
+        If your staff uses any AI tool, including a free chatbot or an AI feature inside software you already pay for, you use AI. The inventory in step one is how you find out. A policy claiming your firm does not use AI, while advisers paste client data into a chatbot, is worse than no policy: an examiner will read it as a control that failed.
+
+        If your firm is a Twin Cities RIA, broker-dealer, bank, or insurer, the exam question is no longer whether you use AI. It is whether you can show the inventory, the logs, and the human who checks the output. Veracity will build that evidence pack with you in a free Business Technology Assessment. Call (952) 941-7333. Compliance services: https://www.veracitytechmn.com/services/compliance-services. Financial IT support: https://www.veracitytechmn.com/industries/financial-it-support. Related: Financial Services FINRA and SEC IT Requirements: https://www.veracitytechmn.com/resources/financial-services-finra-sec-requirements.
+
+        Sources: FINRA, 2026 Annual Regulatory Oversight Report, December 9, 2025; SEC, 2026 Examination Priorities, November 17, 2025; SEC press release 2024-36, March 18, 2024; SEC, Regulation S-P amendments, May 2024; Colorado Senate Bill 26-189, signed May 14, 2026; Constangy, Colorado repeals and replaces 2024 AI law; Verizon, 2026 Data Breach Investigations Report; IBM, Cost of a Data Breach Report 2025; NAIC, Model Bulletin on the Use of AI Systems by Insurers, December 2023; Recording Law, Minnesota AI Laws (2027), November 2026. Status checked December 2026."""}
 ]
