@@ -256,6 +256,7 @@ const BLOG_SLUGS = new Set([
   "cybersecurity-awareness-month-4-habits-every-workplace-needs",
   "cybersecurity-predictions-2027",
   "data-privacy-day-how-to-protect-your-business-from-costly-data-breaches",
+  "december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days",
   "disaster-recovery-planning",
   "dont-get-hooked-understanding-and-preventing-phishing-scams",
   "downtime-doesnt-just-cost-money-it-costs-trust",
