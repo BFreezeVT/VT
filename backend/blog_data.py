@@ -10489,5 +10489,50 @@ Exchange 2016 and 2019 will never be patched for this flaw. Get a quote and a ti
 
 1,329 fixes is a record-sized release, but the number is not the story. Two flaws were already being exploited, one still has no patch, and 17 more can spread without anyone clicking anything. Patch the servers attackers can reach first, verify the Exchange mitigation today, and rotate any Azure API Management secrets before the weekend. If you want Veracity to run the patch check with you, book a free Business Technology Assessment. Call (952) 941-7333. Managed IT services: https://www.veracitytechmn.com/services/managed-it-services. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. Related: Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet: https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693. Related: CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure: https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws.
 
-Sources: Microsoft Security Response Center, December 2026 Security Update Guide, December 8, 2026; SOCRadar, December 9, 2026; Security Affairs, December 9, 2026; Zero Day Initiative, December 2026 Patch Tuesday analysis; CISA Known Exploited Vulnerabilities catalog, December 2026. Status checked December 2026."""}
+Sources: Microsoft Security Response Center, December 2026 Security Update Guide, December 8, 2026; SOCRadar, December 9, 2026; Security Affairs, December 9, 2026; Zero Day Initiative, December 2026 Patch Tuesday analysis; CISA Known Exploited Vulnerabilities catalog, December 2026. Status checked December 2026."""},
+    {"slug": "nemesiis-iis-exploitation-december-2026", "title": "2,261 IIS Servers Hit in One Day: The Flaw You Patched Yesterday Is Already Being Exploited", "excerpt": "Microsoft patched NemesIIS on December 8. By the morning of December 10, attackers had hit 2,261 IIS servers, and some were already staging ransomware. If your firm runs IIS, Exchange, or SharePoint on its own servers, patching is now incident response. Here is the order to do it in.", "category": "Cybersecurity", "published_date": "2026-12-10", "read_time": "6 min read", "content": """NemesIIS is a critical flaw in classic ASP.NET on .NET Framework, and it went from patch to mass exploitation in less than a day. Microsoft fixed it on December 8, 2026. By 2:30 a.m. UTC on December 10, Huntress had counted 2,261 IIS servers hit, up from 532 the previous afternoon. CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 9, with a December 12 deadline for federal agencies. If your firm runs a Windows server with IIS, the patch window is over. Patch today, restart the server, and then check whether anyone already got in.
+
+For an Operations VP, the stakes are plain: the servers this flaw hits run email, file sharing, and the line-of-business apps your crews and office staff use all day. An attacker needs no password and no click from anyone on your team. One crafted web request is enough to run code on the server. If that server goes down on pour day or on the line, work stops. Yesterday this was a patch to schedule. Today it is incident response.
+
+## What NemesIIS is, and why it spread so fast
+
+NemesIIS is CVE-2026-142748, a code-injection flaw (CWE-94) in the way ASP.NET compiles pages on the fly, rated 9.8 out of 10 by Microsoft. A crafted request path can inject attacker-controlled code into source generated during compilation, which then runs with the permissions of the web application pool. Searchlight Cyber found it with OpenAI's Daybreak models and reported it to Microsoft on December 2. The fix shipped December 8, with a working proof of concept public within a day.
+
+It affects classic ASP.NET on .NET Framework 3.5 and versions 4.6.2 through 4.8.1 running on IIS. ASP.NET Core and .NET 5 and later are not affected. The exposure is enormous: Palo Alto Networks Unit 42 counted more than 1.2 million internet-facing ASP.NET instances, over 90 percent of them on IIS. Exchange, SharePoint, Remote Desktop Web Access, WSUS, Citrix portals, and in-house ASP.NET apps can all be the way in.
+
+The speed is what makes this different from an ordinary bad Patch Tuesday. Exploitation attempts began the evening of December 8, hours after the fix shipped. Huntress counted more than 532 affected servers by 4:37 p.m. UTC on December 9, more than 1,579 by 9:00 p.m., and 2,261 hosts by 2:30 a.m. UTC on December 10. Those counts come from one vendor's customer base, not a worldwide total.
+
+## What attackers do after they get in
+
+Most attacks start with simple discovery commands: whoami, hostname, ipconfig. That is the attacker confirming the code runs. A minority go much further. Huntress observed webshells being planted, a Rust-based dropper delivering the XMRig cryptocurrency miner, and commands hunting for ASP.NET machine keys, database connection strings, and API secrets. Cynet observed webshell staging, privilege escalation, and SQL Server database hunting, plus loaders tied to Cobalt Strike and ransomware staging. Bitdefender observed attempted Mallox ransomware deployment.
+
+The machine key theft is the part to take seriously. With a stolen machine key, an attacker can forge ViewState, the mechanism ASP.NET uses to protect page data from tampering. Patching stops new attacks. It does not undo an intrusion that already happened, and it does not invalidate a stolen key.
+
+## The second flaw on the same servers: IIS2Bleed
+
+The same December update set contains a second IIS flaw, and it needs a different update. IIS2Bleed is CVE-2026-145705, an out-of-bounds read in HTTP.sys, the Windows driver that handles HTTP traffic. It scores 7.5. Crafted multi-range requests over HTTP/2 or HTTP/3 can make HTTP.sys return memory beyond the requested file, and a request can also crash the system. Leaked memory can expose machine keys and connection strings.
+
+Cisco Talos reported no observed in-the-wild exploitation of IIS2Bleed as of December 9. The December Windows cumulative update closes it, and the .NET Framework update for NemesIIS does not. If you cannot update right away, CERT-EU advises disabling HTTP/2 and HTTP/3 in HTTP.sys. If a server was reachable from the internet before the update, rotate its machine key and secrets after patching.
+
+## What to do today, in order
+
+**1. Patch internet-facing IIS first, then internal servers.** Install the December .NET Framework security update that matches your operating system and .NET version, and restart the server. The fix needs the restart. A patch tool that reports installed while a reboot is still pending is not done.
+
+**2. Install the December Windows cumulative update too.** It fixes IIS2Bleed. The two updates address different components, and installing one does not fix the other.
+
+**3. Check for compromise before you call it done.** Review IIS logs for unusual long paths, encoded quotation marks, and paths leading through Windows/WinSxS to default.aspx. Look for unexpected child processes of w3wp.exe, especially vbc.exe, cmd.exe, whoami.exe, and HOSTNAME.EXE, and for new files. Do not trust a 404 in the log as proof you are safe: Huntress found the same exploit payload returning 404, 500, and 200 depending on the server's build. Check the installed .NET build instead.
+
+**4. Rotate secrets if exposure cannot be ruled out.** If a server was reachable from the internet before the patch, rotate the ASP.NET machine key, database connection strings, and API secrets after patching. If you find signs of code execution, treat the host as compromised.
+
+**5. Mind the other deadline landing today.** December 10 is also the federal deadline for the Exchange zero-day mitigation, CVE-2026-145693. If you run Exchange on your own servers, confirm the emergency mitigation is applied. The December Exchange update does not fix that flaw.
+
+## Frequently asked questions
+
+**Does this affect us if we use Microsoft 365?** Exchange Online is not affected, and cloud-hosted apps running on .NET Core or .NET 5 and later are not affected either. The exposure is on-premises Windows servers running IIS with classic ASP.NET. Many firms have a mix: email in the cloud, but an old server still running a legacy app, WSUS, or a vendor portal nobody remembers. Check for IIS before you conclude you are clear.
+
+**We patched on Tuesday. Are we done?** If the patch installed, the server restarted, and no exploitation attempts reached it before that, you are in good shape. Still check the logs for December 8 and 9.
+
+The patch window is now measured in hours, not weeks. Microsoft disclosed NemesIIS on December 8 and attackers were exploiting it the same evening. The firms that patched Tuesday afternoon and restarted are fine. The firms still waiting are now doing incident response instead. If you want Veracity to run the patch and compromise check with you, book a free Business Technology Assessment. Call (952) 941-7333. Managed IT services: https://www.veracitytechmn.com/services/managed-it-services. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. Related: December 2026 Patch Tuesday: 1,329 Fixes, Two Exploited Zero-Days, and One Flaw With No Patch Yet: https://www.veracitytechmn.com/resources/december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days. Related: Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet: https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693.
+
+Sources: Huntress, Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET, December 9-10, 2026; Cisco Talos, CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), December 9, 2026; Microsoft Security Response Center, CVE-2026-142748 and CVE-2026-145705 advisories, December 8, 2026; CISA Known Exploited Vulnerabilities catalog, December 9, 2026; Palo Alto Networks Unit 42; Bitdefender; Cynet. Status checked December 10, 2026."""}
 ]

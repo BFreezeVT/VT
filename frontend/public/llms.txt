@@ -44,6 +44,7 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [Responsible AI Consulting](https://www.veracitytechmn.com/responsible-ai-consulting): Responsible AI practices and consulting.
 
 ## Resources
+- [2,261 IIS Servers Hit in One Day: The Flaw You Patched Yesterday Is Already Being Exploited](https://www.veracitytechmn.com/resources/nemesiis-iis-exploitation-december-2026): NemesIIS mass exploitation of IIS servers, the December 8 patch, and the compromise check Minnesota firms should run today.
 - [December 2026 Patch Tuesday: 1,329 Fixes, Two Exploited Zero-Days, and One Flaw With No Patch Yet](https://www.veracitytechmn.com/resources/december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days): Microsoft's December 8, 2026 Patch Tuesday fixes 1,329 flaws, including two already being exploited, and the Exchange webmail flaw still has no patch.
 - [Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet](https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693): Actively exploited Exchange Outlook Web Access flaw disclosed December 6, 2026, with no patch yet and the emergency mitigation to check.
 - [CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure](https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws): Three actively exploited flaws added to the CISA KEV catalog December 4, 2026, with a December 7 patch deadline.
@@ -53,6 +54,5 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [Polaris Privacy Penalties Over Opt-Out Failures](https://www.veracitytechmn.com/resources/minnesota-consumer-data-privacy-act-fines-polaris): Minnesota and California privacy penalties for ignoring website opt-outs.
 - [5 Things Your IT Provider Should Help You Budget For](https://www.veracitytechmn.com/resources/5-things-your-it-service-provider-should-help-you-forecast): IT budgeting and forecasting.
 - [Your Bank Was Not Hacked. Its Vendor Was. What the Chase, Visa and Mastercard Leak Means for Minnesota Firms](https://www.veracitytechmn.com/resources/jpmorgan-visa-mastercard-vendor-breach-what-minnesota-firms-should-do): Vendor breach affecting Chase, Visa, and Mastercard.
-- [One Checkbox Voided a Cyber Policy. Your 2027 Renewal Asks the Same Question.](https://www.veracitytechmn.com/resources/cyber-insurance-renewal-2027-what-underwriters-require-minnesota): Cyber insurance renewal requirements for 2027.
 
-Last updated: December 9, 2026
+Last updated: December 10, 2026
