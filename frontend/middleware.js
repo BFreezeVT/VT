@@ -330,6 +330,7 @@ const BLOG_SLUGS = new Set([
   "more-tools-wont-fix-your-weak-security",
   "msp-vs-break-fix-it-support",
   "national-clean-out-your-computer-day-declutter-your-computer-to-boost-productivity-and-security",
+  "nemesiis-iis-exploitation-december-2026",
   "new-year-new-tech-top-it-upgrades-to-supercharge-your-business-in-2025",
   "new-years-resolutions-for-cybercriminals-spoiler-your-business-is-on-their-list",
   "optimizely-hack-178-websites-what-minnesota-businesses-should-check-now",
