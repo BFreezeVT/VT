@@ -10534,5 +10534,57 @@ Cisco Talos reported no observed in-the-wild exploitation of IIS2Bleed as of Dec
 
 The patch window is now measured in hours, not weeks. Microsoft disclosed NemesIIS on December 8 and attackers were exploiting it the same evening. The firms that patched Tuesday afternoon and restarted are fine. The firms still waiting are now doing incident response instead. If you want Veracity to run the patch and compromise check with you, book a free Business Technology Assessment. Call (952) 941-7333. Managed IT services: https://www.veracitytechmn.com/services/managed-it-services. Cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. Related: December 2026 Patch Tuesday: 1,329 Fixes, Two Exploited Zero-Days, and One Flaw With No Patch Yet: https://www.veracitytechmn.com/resources/december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days. Related: Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet: https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693.
 
-Sources: Huntress, Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET, December 9-10, 2026; Cisco Talos, CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), December 9, 2026; Microsoft Security Response Center, CVE-2026-142748 and CVE-2026-145705 advisories, December 8, 2026; CISA Known Exploited Vulnerabilities catalog, December 9, 2026; Palo Alto Networks Unit 42; Bitdefender; Cynet. Status checked December 10, 2026."""}
+Sources: Huntress, Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET, December 9-10, 2026; Cisco Talos, CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), December 9, 2026; Microsoft Security Response Center, CVE-2026-142748 and CVE-2026-145705 advisories, December 8, 2026; CISA Known Exploited Vulnerabilities catalog, December 9, 2026; Palo Alto Networks Unit 42; Bitdefender; Cynet. Status checked December 10, 2026."""},
+    {"slug": "microsoft-emergency-iis-patch-december-2026-cve-2026-105519", "title": "You Patched Tuesday. Microsoft Just Shipped an Emergency Fix Anyway", "excerpt": "Microsoft shipped an emergency IIS fix on December 10, 2026 for a second exploited flaw, CVE-2026-105519, that Tuesday's patch does not cover. CISA set a December 13 deadline, and the same list includes a 9.6-rated Fortinet firewall console flaw. Here is the weekend checklist for Twin Cities firms.", "category": "Cybersecurity", "published_date": "2026-12-11", "read_time": "6 min read", "content": """If you are the Operations VP who signed off on Tuesday's patching and expected a quiet weekend, read this before Friday ends. Microsoft shipped an emergency fix on December 10, 2026 for a second actively exploited flaw in Internet Information Services (IIS), the Windows web server behind many in-house applications and portals. The December 8 updates do not fix this one. CISA added it to its Known Exploited Vulnerabilities catalog the same day, with a December 13, 2026 federal deadline. For a Twin Cities firm running IIS: install the December 10 update, restart, and verify it took.
+
+## What Microsoft fixed on December 10
+
+The flaw is CVE-2026-105519, rated Critical, CVSS 8.1, an improper resolution of path equivalence vulnerability in IIS. A crafted web request can confuse how IIS resolves a protected path, letting an unauthenticated attacker bypass application access restrictions. Depending on setup, Microsoft says the result can be access to protected functionality, denial of service, or remote code execution.
+
+There is an important condition. Microsoft says exploitation requires an application using ASP.NET Forms authentication with configuration-based access restrictions on a protected endpoint, settings not present in every deployment. So not every IIS server is equally exposed. But most Minnesota SMBs cannot answer that configuration question from memory. If you do not know whether your portal or vendor web app uses Forms authentication, treat the server as in scope until someone who can check has checked.
+
+Microsoft said it is aware of active exploitation, released the update outside its regular schedule, and strongly recommends installing it as soon as possible, completing required restarts, and prioritizing internet-facing IIS systems and business-critical applications. For a construction firm with a project portal or a manufacturer with a supplier login page, the server the internet can reach goes first, not the one easiest to reboot.
+
+## This is not NemesIIS, and Tuesday's patch does not cover it
+
+This is the part that will trip people up. CVE-2026-105519 is separate from NemesIIS, CVE-2026-142748, the 9.8-rated ASP.NET flaw Microsoft fixed on December 8 and attackers exploited at scale within a day. Huntress counted 2,261 affected IIS servers on the morning of December 10 and 3,247 servers in about 2,945 organizations by 9:16 p.m. UTC that evening. The NemesIIS fix ships as a .NET Framework update. The December 10 emergency fix ships as a Windows update. You need both, and installing one does not prove the other is in place.
+
+That detail gets lost when a busy team reports that "the servers are patched." Patched against what, with which update, and did the server restart? A server with Tuesday's update but not the December 10 update is still exposed to the newer flaw if its application meets the conditions above. A server that never restarted may not be protected either, because Microsoft says systems are not protected until they restart, apart from certain hotpatch packages.
+
+Ask for these update numbers by name: Server 2025 KB5143580, Server 2022 KB5143584, Server 2019 KB5143582, Server 2016 KB5143581. If your provider cannot say which KB is on each internet-facing server, you have an assurance, not verification.
+
+## The same CISA list added a firewall flaw with a December 13 deadline
+
+CISA added four exploited vulnerabilities on December 10. The second most relevant to Minnesota SMBs is CVE-2026-147577, a 9.6-rated improper authentication flaw in Fortinet FortiManager and FortiAnalyzer, including cloud editions. Fortinet says it was found being exploited in the wild on FortiManager, the console used to manage FortiGate firewalls. An unauthenticated attacker can execute code through crafted web requests. CISA set December 13, 2026 for this one too.
+
+The check is fast: versions 8.0.1 through 8.0.2 should upgrade to 8.0.3 or later, and 7.6.8 to 7.6.9 or later. Versions 7.4 and 7.2 are not affected. Workarounds include local-in policies for approved administrator addresses, trusted hosts for every administrator, or disabling the web interface. The other two December 10 additions, Palo Alto PAN-OS (CVE-2026-0342, deadline December 24) and JetBrains TeamCity (CVE-2026-136858, deadline December 13), matter if you run those products.
+
+Why bundle a firewall console into an IIS post? The pattern is the same: the management and web layers in front of everything else are being exploited before the next scheduled patch window. See our cybersecurity services: https://www.veracitytechmn.com/services/cybersecurity-services and construction IT support: https://www.veracitytechmn.com/industries/construction-it-support.
+
+## Your weekend checklist, in order
+
+1. **Inventory first.** List every internet-facing Windows server running IIS, including the vendor app nobody owns anymore. If nobody can produce that list, that is your first finding.
+2. **Install both fixes,** internet-facing servers first.
+3. **Restart and verify** the KB number on each server. A pending restart is not a patch.
+4. **Check for compromise.** CERT-EU recommends rotating machine keys and other secrets where exposure cannot be excluded, because keys stolen before patching keep working after it.
+5. **Check the firewall console** against FortiManager 8.0.3 and 7.6.9, or confirm a workaround.
+6. **Write down what you verified:** server, KB, restart time, who checked. That note is your evidence for an insurer or client.
+
+Our December 10 post covers the NemesIIS compromise check in more detail: https://www.veracitytechmn.com/resources/nemesiis-iis-exploitation-december-2026.
+
+## Questions Twin Cities firms are asking
+
+**We patched on Tuesday. Are we done?** No. Tuesday's .NET Framework update fixes NemesIIS. The December 10 Windows update fixes CVE-2026-105519. Microsoft's advisory for the newer flaw does not list the Tuesday update as a fix for it.
+
+**We do not run a public website. Does this affect us?** Possibly. IIS often sits behind portals and vendor applications. The question is whether any IIS server is reachable.
+
+**Can this wait until Monday?** CISA's December 13 deadline is a Sunday. It does not legally bind a private Minnesota firm, but it shows how fast this needs to move. Attackers do not observe weekends.
+
+**What should we ask our IT provider today?** One question: which December 10 KB is installed and restarted on each of our internet-facing IIS servers, and what version is our FortiManager running? A specific answer means the work happened. A general answer means you should keep asking.
+
+Rebooting a production server on a Friday is disruptive, and waiting until Monday is understandable. But this is the second exploited IIS flaw in three days, compromised servers rose by roughly a thousand in a day, and the fix exists. The disruption you can schedule is cheaper than the one an attacker schedules. Where does your firm land: patch Friday, or wait for Monday? Tell us what you would do, and why.
+
+If you want a second set of eyes on that server list before the weekend, book a free Business Technology Assessment or call Veracity Technologies in Minnetonka at (952) 941-7333. We will run the check with you and tell you plainly what we find.
+
+Sources: Microsoft Security Response Center, customer guidance for the out-of-band IIS security update CVE-2026-105519 and the CVE-2026-105519 advisory, December 10, 2026; CISA, CISA Adds Four Known Exploited Vulnerabilities to Catalog, December 10, 2026; Fortinet PSIRT advisory FG-IR-26-290, December 9, 2026; Huntress NemesIIS exploitation counts as reported December 10, 2026; CERT-EU security advisory 2026-024, updated December 10, 2026. Status checked December 11, 2026."""}
 ]
