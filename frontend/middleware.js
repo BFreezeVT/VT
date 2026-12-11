@@ -325,6 +325,7 @@ const BLOG_SLUGS = new Set([
   "mfa-implementation-guide-business",
   "microsoft-copilot-techniques-to-boost-business-productivity",
   "microsoft-copilot-vs-chatgpt-for-business",
+  "microsoft-emergency-iis-patch-december-2026-cve-2026-105519",
   "midyear-reality-check-whats-changed-in-your-systems-since-january",
   "minnesota-consumer-data-privacy-act-fines-polaris",
   "more-tools-wont-fix-your-weak-security",

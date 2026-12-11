@@ -44,6 +44,7 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [Responsible AI Consulting](https://www.veracitytechmn.com/responsible-ai-consulting): Responsible AI practices and consulting.
 
 ## Resources
+- [You Patched Tuesday. Microsoft Just Shipped an Emergency Fix Anyway](https://www.veracitytechmn.com/resources/microsoft-emergency-iis-patch-december-2026-cve-2026-105519): Microsoft emergency December 10, 2026 IIS patch for CVE-2026-105519, the Fortinet FortiManager flaw, and the weekend checklist before the December 13 CISA deadline.
 - [2,261 IIS Servers Hit in One Day: The Flaw You Patched Yesterday Is Already Being Exploited](https://www.veracitytechmn.com/resources/nemesiis-iis-exploitation-december-2026): NemesIIS mass exploitation of IIS servers, the December 8 patch, and the compromise check Minnesota firms should run today.
 - [December 2026 Patch Tuesday: 1,329 Fixes, Two Exploited Zero-Days, and One Flaw With No Patch Yet](https://www.veracitytechmn.com/resources/december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days): Microsoft's December 8, 2026 Patch Tuesday fixes 1,329 flaws, including two already being exploited, and the Exchange webmail flaw still has no patch.
 - [Microsoft Found Attackers Inside Exchange Webmail. There Is No Patch Yet](https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693): Actively exploited Exchange Outlook Web Access flaw disclosed December 6, 2026, with no patch yet and the emergency mitigation to check.
@@ -53,6 +54,5 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
 - [Polaris Privacy Penalties Over Opt-Out Failures](https://www.veracitytechmn.com/resources/minnesota-consumer-data-privacy-act-fines-polaris): Minnesota and California privacy penalties for ignoring website opt-outs.
 - [5 Things Your IT Provider Should Help You Budget For](https://www.veracitytechmn.com/resources/5-things-your-it-service-provider-should-help-you-forecast): IT budgeting and forecasting.
-- [Your Bank Was Not Hacked. Its Vendor Was. What the Chase, Visa and Mastercard Leak Means for Minnesota Firms](https://www.veracitytechmn.com/resources/jpmorgan-visa-mastercard-vendor-breach-what-minnesota-firms-should-do): Vendor breach affecting Chase, Visa, and Mastercard.
 
-Last updated: December 10, 2026
+Last updated: December 11, 2026
