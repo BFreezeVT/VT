@@ -161,7 +161,7 @@ const industryData = [
     ],
     testimonialIndices: [8, 3, 6],
     aiLinks: [
-      { slug: "ai-risk-assessment", label: "AI Risk Assessment for Regulated Firms" },
+      { slug: "ai-readiness-assessment", label: "AI Readiness and Risk Assessment for Regulated Firms" },
       { slug: "responsible-ai-consulting", label: "Responsible AI for High-Compliance Orgs" },
     ],
     ctaText: "Get Your Free Compliance Security Audit",

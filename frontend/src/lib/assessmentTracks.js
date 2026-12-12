@@ -96,57 +96,57 @@ export const ASSESSMENT_TRACKS = {
     shortName: "AI Readiness Assessment",
     sourcePage: "ai-readiness-assessment",
     intro:
-      "Score your data, tools, policy, and people across 10 questions in about 3 minutes. Results appear on screen immediately after submission.",
+      "Score AI readiness and AI risk together: data, tools, vendors, policy, and people across 10 questions in about 3 minutes. Results appear on screen immediately after submission.",
     questions: [
-      q("ai_readiness", "AI Readiness", "How prepared is your organization to adopt AI safely and effectively?", [
-        ["Prepared, with data and leadership aligned", 0],
-        ["Interested, but foundations are uneven", 5],
-        ["Not prepared, no starting point yet", 10],
+      q("ai_tools_in_use", "AI Usage", "Which AI tools are employees already using, approved or not?", [
+        ["Known list, approved and governed", 0],
+        ["Some employees use AI informally", 5],
+        ["Unknown, or no AI usage or awareness", 10],
       ]),
-      q("ai_governance", "AI Governance", "Do you have policies governing AI use in your organization?", [
-        ["Yes, formal AI governance", 0],
-        ["Informal guidelines", 5],
-        ["No policies at all", 10],
+      q("vendor_ai", "Vendor AI Risk", "Do you know which vendor tools have embedded AI features processing your data, and how that data is handled?", [
+        ["Inventoried, data handling reviewed for each", 0],
+        ["Aware of some, data handling unclear", 5],
+        ["Unknown, vendors added AI without review", 10],
       ]),
-      q("ai_security", "AI Security", "How are AI tools secured against data leakage?", [
-        ["Approved tools with data controls enforced", 0],
-        ["Some controls, inconsistently applied", 5],
+      q("data_exposure", "Data Exposure", "Can sensitive client or company data be pasted or uploaded into public AI tools?", [
+        ["Blocked or controlled, approved tools only", 0],
+        ["Policy says no, nothing enforces it", 5],
         ["No controls, tools are wide open", 10],
       ]),
-      q("ai_risk", "AI Risk Management", "How well do you understand your AI-related risks (shadow AI, compliance, accuracy)?", [
-        ["Risks inventoried and managed", 0],
-        ["Aware of risks, not yet managed", 5],
-        ["Risks not yet considered", 10],
+      q("ai_policy", "AI Governance", "Does a written AI acceptable use policy exist, with an approved tools list?", [
+        ["Yes, written, shared, and enforced", 0],
+        ["Drafted or informal only", 5],
+        ["No written policy", 10],
+      ]),
+      q("ai_compliance", "AI Compliance", "How does AI use line up with your compliance obligations (SOC 2, HIPAA, CMMC, or similar)?", [
+        ["Mapped and documented for auditors and clients", 0],
+        ["Considered informally, not documented", 5],
+        ["Not yet considered", 10],
       ]),
       q("copilot_readiness", "Microsoft Copilot Readiness", "Are SharePoint and OneDrive permissions clean enough for Copilot?", [
         ["Permissions reviewed and least-privilege", 0],
         ["Permissions exist but have not been audited", 5],
         ["Everyone can see almost everything", 10],
       ]),
-      q("workflow_automation", "Workflow Automation", "How much repetitive work is automated today?", [
-        ["Automated workflows across departments", 0],
-        ["Some automation in select areas", 5],
-        ["Little to no automation", 10],
-      ]),
-      q("ai_tools_in_use", "AI Usage", "Which AI tools are employees already using, approved or not?", [
-        ["Known list, approved and governed", 0],
-        ["Some employees use AI informally", 5],
-        ["Unknown, or no AI usage or awareness", 10],
-      ]),
-      q("ai_policy", "AI Governance", "Does a written AI acceptable use policy exist?", [
-        ["Yes, written, shared, and enforced", 0],
-        ["Drafted or informal only", 5],
-        ["No written policy", 10],
-      ]),
       q("data_location", "Data Readiness", "Where does company data live, and who can access what?", [
         ["Centralized, access controlled by role", 0],
         ["Spread across tools, partial visibility", 5],
         ["Scattered, limited or no visibility", 10],
       ]),
+      q("ai_oversight", "AI Accuracy and Oversight", "When AI produces work, who checks it for accuracy before it reaches clients or decisions?", [
+        ["Human review built into every AI workflow", 0],
+        ["Checked sometimes, depends on the person", 5],
+        ["AI output used as-is, no review step", 10],
+      ]),
       q("automation_candidate", "Workflow Automation", "Which repetitive workflow would automation help first?", [
         ["Identified, with volume and cost known", 0],
         ["Candidates in mind, not yet measured", 5],
         ["Not yet considered", 10],
+      ]),
+      q("ai_readiness", "AI Readiness", "Is there an owner and a roadmap for AI adoption tied to business outcomes?", [
+        ["Yes, owner named and roadmap reviewed", 0],
+        ["Interest exists, no owner or roadmap yet", 5],
+        ["No starting point yet", 10],
       ]),
     ],
   },
@@ -169,6 +169,10 @@ export const GAP_GUIDANCE = {
   "Workflow Automation": "Manual repetition is a hidden tax on capacity. Automating the highest-volume workflow pays back first.",
   "AI Usage": "Informal AI use is the risky middle. Employees get the productivity, the business gets the exposure.",
   "Data Readiness": "Scattered data limits every AI and reporting effort. Centralizing with role-based access unlocks both.",
+  "Vendor AI Risk": "Vendor-embedded AI quietly processes company data. Knowing which tools do it, and on what terms, prevents surprise exposure.",
+  "Data Exposure": "One paste of client data into a public chatbot can become a compliance event. Controls beat intentions.",
+  "AI Compliance": "Auditors and clients increasingly ask how AI touches their data. Documented answers protect deals and audits.",
+  "AI Accuracy and Oversight": "Unreviewed AI output carries errors straight to clients. A human check keeps speed without the embarrassment.",
 };
 
 // Severity bands shared by overall and per-area scores.
@@ -231,7 +235,7 @@ export const AREA_FIX_GUIDANCE = {
   "AI Risk Management": fix(
     "Uninventoried AI risk becomes compliance and accuracy risk, discovered by a client or auditor instead of leadership.",
     ["Inventory where AI is used across the business.", "Rate each use by data sensitivity and client exposure.", "Assign owners and review the inventory quarterly."],
-    "AI as a Service", "/ai-risk-assessment"),
+    "AI as a Service", "/ai-readiness-assessment"),
   "Microsoft Copilot Readiness": fix(
     "Copilot surfaces whatever permissions allow. Loose SharePoint and OneDrive access can expose files people should not see.",
     ["Audit SharePoint and OneDrive permissions before rollout.", "Apply least-privilege access by role and department.", "Pilot Copilot with one group, then expand."],
@@ -244,6 +248,22 @@ export const AREA_FIX_GUIDANCE = {
     "Informal AI use is the risky middle: employees get the productivity, the business carries the exposure.",
     ["Survey which AI tools employees already use.", "Bring the useful ones under approved, governed accounts.", "Set clear rules for client and company data."],
     "AI as a Service", "/shadow-ai-risk-assessment"),
+  "Vendor AI Risk": fix(
+    "CRM, email, and project tools keep adding AI features that process company data, often without clear disclosure or retention limits.",
+    ["Inventory vendor tools with embedded AI features.", "Review each vendor data handling, retention, and training terms.", "Turn off or contractually control features that touch sensitive data."],
+    "AI as a Service", "/ai-readiness-assessment"),
+  "Data Exposure": fix(
+    "A single employee pasting client data into a public chatbot can create a compliance violation no traditional audit catches.",
+    ["Standardize on approved AI tools with data controls enforced.", "Block or monitor public AI services for sensitive data.", "Train staff on what data never goes into AI tools."],
+    "AI as a Service", "/ai-security-assessment"),
+  "AI Compliance": fix(
+    "AI usage that conflicts with SOC 2, HIPAA, or CMMC obligations becomes an audit finding or a lost client questionnaire.",
+    ["Map AI use cases against the frameworks that apply.", "Document approved tools, data rules, and owners.", "Keep evidence current so client questions get fast answers."],
+    "AI as a Service", "/ai-governance"),
+  "AI Accuracy and Oversight": fix(
+    "Over-reliance on unmonitored automation fails silently or sends inaccurate output to clients and decisions.",
+    ["Add a human review step to every client-facing AI workflow.", "Spot-check AI output quality on a schedule.", "Assign an owner for each automated process."],
+    "AI as a Service", "/responsible-ai-consulting"),
   "Data Readiness": fix(
     "Scattered data limits every AI and reporting effort, and makes access control nearly impossible to prove.",
     ["Centralize company data into managed locations.", "Set role-based access and remove broad sharing links.", "Clean up duplicates and stale files before AI rollout."],

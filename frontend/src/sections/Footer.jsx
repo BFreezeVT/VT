@@ -97,7 +97,6 @@ export default function Footer() {
             <div className="space-y-2">
               <Link data-testid="footer-link-ai-readiness-assessment" to="/ai-readiness-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Readiness Assessment</Link>
               <Link data-testid="footer-link-ai-governance" to="/ai-governance" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Governance</Link>
-              <Link data-testid="footer-link-ai-risk-assessment" to="/ai-risk-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Risk Assessment</Link>
               <Link data-testid="footer-link-ai-security-assessment" to="/ai-security-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Security Assessment</Link>
               <Link data-testid="footer-link-microsoft-copilot-readiness" to="/microsoft-copilot-readiness" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Microsoft Copilot Readiness</Link>
               <Link data-testid="footer-link-ai-policy-development" to="/ai-policy-development" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Policy Development</Link>

@@ -4,7 +4,8 @@ import Navigation from "./sections/Navigation";
 import PasswordGate from "./components/PasswordGate";
 import HeroSection from "./sections/HeroSection";
 import TrustIndicators from "./sections/TrustIndicators";
-import { useEffect, useRef, useCallback, lazy, Suspense } from "react";
+import { Component, useEffect, useRef, useCallback, lazy, Suspense } from "react";
+import DiscoveryCall from "./pages/DiscoveryCall";
 import { useLocation } from "react-router-dom";
 
 // Route-level code splitting - each non-homepage page (and its dependencies like recharts/jspdf)
@@ -36,7 +37,6 @@ const MaximizingAI = lazy(() => import("./pages/MaximizingAI"));
 const CybersecurityThatWorks = lazy(() => import("./pages/CybersecurityThatWorks"));
 const AiriaRequest = lazy(() => import("./pages/AiriaRequest"));
 const ContactUs = lazy(() => import("./pages/ContactUs"));
-const DiscoveryCall = lazy(() => import("./pages/DiscoveryCall"));
 const SOC2Compliance = lazy(() => import("./pages/SOC2Compliance"));
 const PressReleases = lazy(() => import("./pages/PressReleases"));
 const SupportCenter = lazy(() => import("./pages/SupportCenter"));
@@ -163,7 +163,42 @@ function LazySection({ children }) {
 }
 
 function RouteFallback() {
-  return <div className="min-h-screen bg-[#1c2f4a]" data-testid="route-loading-fallback" />;
+  return (
+    <div className="min-h-screen bg-[#1c2f4a] flex items-center justify-center px-6" data-testid="route-loading-fallback">
+      <p className="text-white text-base font-semibold">Loading, one moment...</p>
+    </div>
+  );
+}
+
+// If a lazy route chunk fails to load (for example a stale bundle after a
+// new deployment), show a recoverable message instead of a blank page.
+class RouteErrorBoundary extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { failed: false };
+  }
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  render() {
+    if (this.state.failed) {
+      return (
+        <div className="min-h-screen bg-[#1c2f4a] flex items-center justify-center px-6" data-testid="route-error-fallback">
+          <div className="text-center">
+            <p className="text-white text-lg font-bold mb-3">This page did not load.</p>
+            <p className="text-[#94a8be] text-sm mb-6">A refresh usually fixes it. Prefer to talk now? Call (952) 941-7333.</p>
+            <button
+              onClick={() => window.location.reload()}
+              className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-sm px-6 h-11"
+            >
+              Refresh the Page
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
 }
 
 function App() {
@@ -171,6 +206,7 @@ function App() {
     <BrowserRouter>
       <PasswordGate>
         <ScrollToTop />
+        <RouteErrorBoundary>
         <Suspense fallback={<RouteFallback />}>
           <Routes>
           <Route path="/" element={<HomePage />} />
@@ -211,6 +247,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
+        </RouteErrorBoundary>
       </PasswordGate>
     </BrowserRouter>
   );

@@ -28,7 +28,6 @@ const TOOL_LINKS = [
 
 const AI_LINKS = [
   { to: "/ai-governance", label: "AI Governance" },
-  { to: "/ai-risk-assessment", label: "AI Risk Assessment" },
   { to: "/ai-security-assessment", label: "AI Security Assessment" },
   { to: "/microsoft-copilot-readiness", label: "Microsoft Copilot Readiness" },
   { to: "/ai-policy-development", label: "AI Policy Development" },
