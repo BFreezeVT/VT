@@ -5,6 +5,8 @@ const industries = [
   {
     icon: HardHat,
     title: "Construction",
+    img: "/images/industry-construction.webp",
+    imgAlt: "Construction project manager reviewing a 3D building model on a tablet at the job site",
     slug: "construction-it-support",
     linkText: "Construction IT support",
     desc: "Job site connectivity, BIM security, Procore and Sage integration, and rapid-response IT for teams that can’t afford downtime on pour day.",
@@ -13,6 +15,8 @@ const industries = [
   {
     icon: Landmark,
     title: "Financial Services",
+    img: "/images/industry-financial.webp",
+    imgAlt: "Financial advisor and client reviewing secure portfolio dashboards",
     slug: "financial-it-support",
     linkText: "Financial services IT support",
     desc: "SOC 2, PCI-DSS, and SEC/FINRA-aligned cybersecurity for banks, RIAs, and fintech firms where a single breach means regulatory action.",
@@ -21,6 +25,8 @@ const industries = [
   {
     icon: Factory,
     title: "Manufacturing",
+    img: "/images/industry-manufacturing.webp",
+    imgAlt: "Technician monitoring connected CNC machinery on the plant floor",
     slug: "manufacturing-it-support",
     linkText: "Manufacturing IT support",
     desc: "OT/IT convergence security, SCADA protection, and network segmentation for plants where connected machinery meets legacy systems.",
@@ -29,6 +35,8 @@ const industries = [
   {
     icon: ShieldCheck,
     title: "High-Compliance Industries",
+    img: "/images/industry-high-compliance.webp",
+    imgAlt: "Compliance officer reviewing an audit-ready security dashboard",
     slug: "high-compliance-it-support",
     linkText: "High-compliance IT support",
     desc: "CMMC, HIPAA, ITAR, and NIST 800-171 expertise for defense contractors, healthcare orgs, and government suppliers with zero tolerance for gaps.",
@@ -65,8 +73,10 @@ export default function Industries() {
             <div
               key={ind.title}
               data-testid={`industry-card-${i}`}
-              className={`grid-border-card p-8 group animate-fade-in-up stagger-${i + 3} !bg-white/[0.08] !border-white/[0.15]`}
+              className={`grid-border-card group animate-fade-in-up stagger-${i + 3} !bg-white/[0.08] !border-white/[0.15] overflow-hidden`}
             >
+              <img src={ind.img} alt={ind.imgAlt} loading="lazy" width={960} height={540} className="w-full h-44 object-cover" />
+              <div className="p-8">
               <div className="flex items-start gap-4 mb-5">
                 <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center border border-white/15 bg-white/[0.06] group-hover:border-[#0077B3] transition-colors">
                   <ind.icon className="w-6 h-6 text-[#3ab8e8]" />
@@ -100,6 +110,7 @@ export default function Industries() {
                   {ind.linkText} <ArrowRight className="w-3 h-3" />
                 </Link>
               )}
+              </div>
             </div>
           ))}
         </div>

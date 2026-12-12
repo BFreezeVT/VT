@@ -1,6 +1,6 @@
-import { Heart, ShieldAlert } from "lucide-react";
+import { Heart, ShieldCheck } from "lucide-react";
 
-const STRESSED_IMG = "https://images.unsplash.com/photo-1758520144705-b39e11ff32e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxzdHJlc3NlZCUyMGJ1c2luZXNzJTIwcGVyc29uJTIwY29tcHV0ZXIlMjBwcm9ibGVtJTIwb2ZmaWNlfGVufDB8fHx8MTc3NjQ1MDkyMHww&ixlib=rb-4.1.0&q=75&w=960";
+const GUARANTEE_IMG = "/images/guarantee-confident-owner.webp";
 
 export default function RiskReversal() {
   return (
@@ -12,25 +12,25 @@ export default function RiskReversal() {
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-          {/* Image - emotional trigger */}
+          {/* Image - confident owner, matching the guarantee */}
           <div className="animate-fade-in-up">
-            <div className="relative overflow-hidden border border-[#FF5722]/20">
+            <div className="relative overflow-hidden border border-[#0077B3]/30">
               <img
                 data-testid="risk-image"
-                src={STRESSED_IMG}
-                alt="Business professional stressed after discovering a cybersecurity breach"
+                src={GUARANTEE_IMG}
+                alt="Confident business owner shaking hands with a Veracity consultant"
                 className="w-full h-auto object-cover"
                 loading="lazy"
                 width={960}
-                height={540}
+                height={640}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#112240] via-[#112240]/30 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#112240] via-[#112240]/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6">
                 <div className="flex items-center gap-2 mb-2">
-                  <ShieldAlert className="w-4 h-4 text-[#FF5722]" />
-                  <p className="text-[#FF5722] text-xs uppercase tracking-wider font-semibold">Don’t let this be you</p>
+                  <ShieldCheck className="w-4 h-4 text-[#5cc0e8]" />
+                  <p className="text-[#5cc0e8] text-xs uppercase tracking-wider font-semibold">Confidence, backed in writing</p>
                 </div>
-                <p className="text-white text-sm">The average breach costs 9 months of exposure and millions in damages. Prevention costs a fraction.</p>
+                <p className="text-white text-sm">Three actionable improvements, or we donate $100 to your favorite industry charity.</p>
               </div>
             </div>
           </div>

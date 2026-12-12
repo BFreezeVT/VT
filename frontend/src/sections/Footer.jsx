@@ -116,13 +116,12 @@ export default function Footer() {
           <div>
             <p className="overline text-[#94a8be] mb-4">Navigate</p>
             <div className="space-y-2">
-              <button data-testid="footer-link-why" onClick={() => scrollTo("why-it")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Why Specialized IT</button>
-              <button data-testid="footer-link-approach" onClick={() => scrollTo("approach")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Our Approach</button>
+              <button data-testid="footer-link-why" onClick={() => scrollTo("case-study")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Why Veracity</button>
+              <button data-testid="footer-link-approach" onClick={() => scrollTo("how-it-works")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">How It Works</button>
               <button data-testid="footer-link-industries" onClick={() => scrollTo("industries")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Industries</button>
               <button data-testid="footer-link-ai" onClick={() => scrollTo("ai-service")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI as a Service</button>
               <button data-testid="footer-link-compliance" onClick={() => scrollTo("compliance")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Compliance</button>
               <button data-testid="footer-link-faq" onClick={() => scrollTo("faq")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">FAQ</button>
-              <button data-testid="footer-link-audit" onClick={() => scrollTo("audit")} className="block text-[#0077B3] hover:text-white text-sm transition-colors font-medium">Free Audit</button>
               <Link data-testid="footer-link-bta" to="/business-technology-assessment" className="block text-[#0077B3] hover:text-white text-sm transition-colors font-medium">Business Technology Assessment</Link>
               <Link data-testid="footer-link-free-network-assessment" to="/free-network-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Free Network Assessment</Link>
               <Link data-testid="footer-link-2-free-hours" to="/2-free-hours" className="block text-[#94a8be] hover:text-white text-sm transition-colors">2 Free Hours of Support</Link>

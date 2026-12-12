@@ -1,9 +1,10 @@
 import { ArrowDown, ShieldCheck } from "lucide-react";
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
-// Self-hosted WebP (61KB) - was a 777KB unoptimized JPEG hosted externally, a major Core Web Vitals drag
-const HERO_BG = "/images/hero-bg.webp";
+// Self-hosted WebP - operations team reviewing security dashboards, Minneapolis skyline
+const HERO_BG = "/images/homepage-hero-operations.webp";
 
 const rotatingWords = ["AI-Driven", "Automated", "Intelligent", "Optimized"];
 
@@ -38,12 +39,14 @@ export default function HeroSection() {
       itemScope
       itemType="https://schema.org/WPHeader"
     >
-      {/* Background: night skyline kept only as a faint watermark under a light wash */}
+      {/* Background: operations team photo under a left-to-right light wash so the
+          headline stays readable while the team and skyline show through */}
       <div
-        className="absolute inset-0 bg-cover bg-center scale-110 opacity-40"
+        className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${HERO_BG})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-[#eef4fa]/85 to-white/90" />
+      <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-[#eef4fa]/85 to-white/25" />
+      <div className="absolute inset-0 bg-gradient-to-b from-white/40 via-transparent to-white/70" />
 
       {/* Animated grid overlay */}
       <div
@@ -82,14 +85,13 @@ export default function HeroSection() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 animate-fade-in-up stagger-4">
-            <a
+            <Link
               data-testid="hero-cta-button"
-              href="#audit"
-              onClick={(e) => { e.preventDefault(); scrollTo("audit"); }}
+              to="/business-technology-assessment"
               className="bg-[#0077B3] text-white hover:bg-[#005f8f] rounded-sm font-bold text-base px-8 h-12 animate-pulse-glow inline-flex items-center justify-center"
             >
               Take the Business Technology Assessment
-            </a>
+            </Link>
             {completed && (
               <a
                 data-testid="hero-secondary-cta"
@@ -120,7 +122,7 @@ export default function HeroSection() {
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
           <button
             data-testid="scroll-indicator"
-            onClick={() => scrollTo("intro-stats")}
+            onClick={() => scrollTo("business-reality")}
             className="text-[#33475e] hover:text-[#0077B3] transition-colors"
             aria-label="Scroll down"
           >
