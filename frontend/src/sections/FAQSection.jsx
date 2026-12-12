@@ -18,7 +18,7 @@ const faqCategories = [
       },
       {
         q: "How is pricing structured?",
-        a: "Customized based on your organization\u2019s size, industry, compliance requirements, and complexity. We offer a free AI Business Intelligence Assessment with no obligation. Call (952) 941-7333 to start a conversation.",
+        a: "Customized based on your organization\u2019s size, industry, compliance requirements, and complexity. We offer a free Business Technology Assessment and AI Readiness Assessment with no obligation. Call (952) 941-7333 to start a conversation.",
       },
       {
         q: "Can you help us transition from our current provider?",
@@ -67,7 +67,7 @@ const faqCategories = [
         a: "Yes. We help organizations establish AI usage policies, deploy technical guardrails, audit existing tool usage, and build governed AI environments that let employees use AI productively without creating security or compliance exposure.",
       },
       {
-        q: "What is an AI Business Intelligence Assessment?",
+        q: "What are the Business Technology Assessment and AI Readiness Assessment?",
         a: "It's a structured evaluation of your organization's AI readiness, current tool usage, governance gaps, and automation opportunities. The output is a prioritized roadmap showing where AI can reduce cost, improve efficiency, and reduce risk in your specific environment.",
       },
       {

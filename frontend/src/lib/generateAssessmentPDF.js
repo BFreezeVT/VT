@@ -9,12 +9,12 @@ async function loadPdfHelpers() {
 function buildAssessmentDoc(helpers, { companyName, overallScore, scoreLabel, subScores, topGaps, topOpportunities, roi }) {
   const { createBrandedDoc, addSectionHeader, addScoreBlock, addROIBlock, addListSection, addNextStepsAndFooter } = helpers;
   const { doc, y: startY } = createBrandedDoc(
-    "Executive ROI & Readiness Report",
+    "Assessment Results Report",
     `Prepared for: ${companyName || "Your Organization"}  |  ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`
   );
   let y = startY;
 
-  y = addScoreBlock(doc, y, { scoreText: String(overallScore), scoreSubLabel: "Overall Business Intelligence Score (out of 100)", tag: scoreLabel });
+  y = addScoreBlock(doc, y, { scoreText: String(overallScore), scoreSubLabel: "Overall Assessment Score (out of 100)", tag: scoreLabel });
 
   y = addSectionHeader(doc, "Readiness Score Breakdown", y);
   doc.setFontSize(9.5);
@@ -30,13 +30,13 @@ function buildAssessmentDoc(helpers, { companyName, overallScore, scoreLabel, su
   y = addROIBlock(doc, y, roi);
   y = addListSection(doc, y, "Top Gaps Identified", topGaps.map((g) => ({ label: `${g.label} (${g.score}/100)`, desc: g.desc })));
   y = addListSection(doc, y, "Top Opportunities", topOpportunities.map((o) => ({ label: o.label, desc: o.opportunity })));
-  addNextStepsAndFooter(doc, y, "Schedule a free review call with Veracity Technologies to walk through every score, prioritize the highest-impact improvements, and build a clear roadmap to reduce manual work, strengthen AI readiness, and lower operational risk.");
+  addNextStepsAndFooter(doc, y, "Wish to learn more? Book a discovery call with Veracity Technologies to walk through every score and prioritize the highest-impact improvements.");
 
   return doc;
 }
 
 /**
- * Generates and downloads a branded "Executive ROI & Readiness Report" PDF summarizing a
+ * Generates and downloads a branded "Assessment Results Report" PDF summarizing a
  * completed Business Technology Assessment - client-side only, no backend call required.
  * Async: the jsPDF chunk loads on first call only.
  */

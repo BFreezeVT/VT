@@ -11,7 +11,7 @@ export default function AboutUsCTA() {
           See What a Partnership with Veracity Could Look Like for Your Business
         </h2>
         <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">
-          Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.
+          Start with either assessment, technology or AI readiness. Ten questions, about 3 minutes, results on screen immediately.
         </p>
         <Link to="/business-technology-assessment" data-testid="about-us-bottom-cta">
           <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-sm font-semibold px-8 h-12">

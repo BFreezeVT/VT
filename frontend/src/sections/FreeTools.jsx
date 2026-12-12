@@ -5,10 +5,18 @@ const tools = [
   {
     icon: ClipboardCheck,
     title: "Business Technology Assessment",
-    desc: "Score your IT, cybersecurity, compliance, and AI readiness in under 3 minutes.",
+    desc: "10 questions on IT, cybersecurity, compliance, and continuity. About 3 minutes, results on screen immediately.",
     link: "/business-technology-assessment",
     testid: "tools-bta",
     cta: "Start the Assessment",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "AI Readiness Assessment",
+    desc: "10 questions on AI data, tools, policy, and people. About 3 minutes, results on screen immediately.",
+    link: "/ai-readiness-assessment",
+    testid: "tools-ai-assessment",
+    cta: "Start the AI Assessment",
   },
   {
     icon: ShieldCheck,
@@ -55,11 +63,11 @@ export default function FreeTools() {
             See Where You Stand Before You Spend a Dollar
           </h2>
           <p className="text-[#4a5e78] text-base max-w-2xl mx-auto leading-relaxed">
-            Four free interactive tools. No sales call, no obligation. Start with the one that fits your biggest question.
+            Five free interactive tools. No sales call, no obligation. Start with the one that fits your biggest question.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
           {tools.map((tool) => (
             <Link
               key={tool.title}

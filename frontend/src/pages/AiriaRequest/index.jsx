@@ -49,7 +49,7 @@ export default function AiriaRequest() {
       testId="airia-request-page"
       cta={{
         title: "Explore AI Safely, Strategically, and Successfully",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "Pair the Airia request with a Business Technology Assessment, 10 questions, results on screen immediately, so the conversation starts from your actual numbers.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >

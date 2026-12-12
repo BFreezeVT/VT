@@ -13,22 +13,22 @@ const INSIDE = [
 
 const TESTIMONIALS = [
   {
-    title: "Veracity Technologies is Our Top Choice",
-    quote: "Partnering with Veracity Technologies has been incredibly rewarding, providing peace of mind by handling all our IT issues so we can focus on generating revenue. Their quick response time, exceptional service, and unmatched expertise make them the top choice for any business seeking an IT partner. With outstanding customer service and deep technology understanding, I highly recommend Veracity Technologies for all your IT needs.",
-    name: "Leah Swartzbaugh",
-    role: "Vice President, AMI-Imaging",
+    title: "Responsive and Knowledgeable",
+    quote: "Veracity Technologies has helped streamline our company's operations. Their proactive, responsive, and knowledgeable team minimizes downtime and ensures consistent operations.",
+    name: "Cody Nuernberg",
+    role: "President, BLD Connection",
   },
   {
-    title: "Our Go-To MSP: Veracity Technologies",
-    quote: "Partnering with Veracity as our IT MSP has been an excellent decision. Their responsiveness and seamless network maintenance allow us to focus on core business objectives and software development. Veracity's holistic approach, commitment to our growth, and tailored service without unnecessary upselling truly set them apart. I highly recommend Veracity for their outstanding customer service, swift responsiveness, and proactive network maintenance.",
-    name: "Joel Prest",
-    role: "Director of IT, Atticus Administration",
+    title: "Prompt Response, Real Expertise",
+    quote: "Their prompt response to issues and the expertise of the technical staff, who intimately understand our systems for complex projects, has been invaluable.",
+    name: "Ryan Morris",
+    role: "Vice President, Fraser Morris",
   },
   {
-    title: "Transform Your IT Experience with Veracity Technologies",
-    quote: "Teaming up with Veracity Technologies has given us a dedicated point of contact, enabling us to scale operations and minimize IT expenses. Their genuine investment in our success and unwavering commitment to cybersecurity set them apart. With their expertise and lightning-fast response times, I wholeheartedly endorse Veracity Technologies as your next Managed Services Provider.",
-    name: "Jeff Lehman",
-    role: "President, Building Material Supply, Inc.",
+    title: "Large-Scale Expertise, Small-Firm Collaboration",
+    quote: "Their exceptional responsiveness ensures our questions and issues are addressed within hours. What sets Veracity apart is their unique blend of large-scale expertise and small-firm collaboration.",
+    name: "Lauren Holec",
+    role: "Manager, Athena Actuarial",
   },
 ];
 
@@ -43,7 +43,7 @@ export default function CybersecurityThatWorks() {
       extraSchemas={[buildBookSchema("Cybersecurity That Works", "Practical cybersecurity guidance for small businesses: why hackers target you, what attacks cost, and the essential steps to protect your company.", "cybersecurity-that-works", ["Veracity Technologies"])]}
       cta={{
         title: "Protect Your Company Before It Is Too Late",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "See which parts of your security already work and which do not. The Business Technology Assessment scores 10 areas, results on screen immediately.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >

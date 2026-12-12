@@ -1,20 +1,12 @@
 import { Link } from "react-router-dom";
 import { ShieldAlert, Phone, ChevronLeft } from "lucide-react";
 import { Button } from "../components/ui/button";
+import SiteHeader from "../components/SiteHeader";
 
 export default function NotFound() {
   return (
     <div className="min-h-screen bg-[#1c2f4a] flex flex-col" data-testid="not-found-page">
-      <nav className="bg-[#003B71]/95 backdrop-blur-md border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link to="/" className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "Outfit" }}>
-            VERACITY<span className="text-[#0077B3]"> TECHNOLOGIES</span>
-          </Link>
-          <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white text-sm">
-            <Phone className="w-4 h-4" /> (952) 941-7333
-          </a>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <main className="flex-1 flex items-center justify-center px-6">
         <div className="text-center max-w-lg">

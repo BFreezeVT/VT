@@ -33,7 +33,7 @@ const industryData = [
       { title: "AI Governance for Advisory Firms", body: "Advisors are adopting AI tools for research, communications, and portfolio analysis faster than compliance teams can review them. We help financial firms build an AI governance framework - an approved tools list, data classification rules for client PII, and audit logging - so AI adoption accelerates productivity without creating an unmonitored compliance gap." },
       { title: "Business Continuity for Trading Operations", body: "A financial firm's continuity plan has to account for market-hours-sensitive operations: a four-hour outage during trading hours carries very different stakes than the same outage overnight. We build recovery time objectives around your actual trading and settlement windows, with tested failover for the systems that can't afford to be down when markets are open." },
     ],
-    testimonialIndices: [12, 16, 13],
+    testimonialIndices: [2, 6, 3],
     aiLinks: [
       { slug: "ai-governance", label: "AI Governance for Financial Firms" },
       { slug: "microsoft-copilot-readiness", label: "Microsoft Copilot for Financial Services" },
@@ -75,7 +75,7 @@ const industryData = [
       { title: "Procore & Sage Integration Security", body: "Procore and Sage 300 CRE are the operational backbone of most construction firms, connecting field data, financials, and subcontractor communication in one place - which makes their access controls and integration points critical. We harden Procore and Sage permissions, secure API integrations between the two platforms and other tools, and monitor for unusual access patterns like off-hours financial exports." },
       { title: "Business Continuity for Active Job Sites", body: "A ransomware event or outage doesn't just threaten your office - it can halt bidding, payment processing, and field communication mid-project. We build continuity plans specific to active job sites: offline-capable field access to critical documents, tested backup restoration for project data, and a documented plan for keeping crews connected even if your primary systems are down." },
     ],
-    testimonialIndices: [0, 1, 14],
+    testimonialIndices: [0, 1, 4],
     aiLinks: [
       { slug: "ai-automation-consulting", label: "AI Automation for Contractors" },
       { slug: "ai-adoption-strategy", label: "AI Readiness for Construction Companies" },
@@ -117,7 +117,7 @@ const industryData = [
       { title: "Industrial IoT Device Management", body: "Connected sensors on production equipment generate valuable operational data, but each one is a network endpoint that's rarely patched and often shipped with default credentials. We inventory every IoT device on your network, enforce credential rotation where supported, and isolate IoT traffic on its own segmented network so a compromised sensor can't become a path into your ERP or SCADA systems." },
       { title: "Network Segmentation Architecture", body: "The single most effective control against production-halting ransomware is proper network segmentation - separating IT (email, ERP, office systems) from OT (PLCs, SCADA, HMIs) with firewalls and a demilitarized zone (DMZ) that inspects traffic between the two. We design segmentation architecture around the IEC 62443 zones-and-conduits model, so a phishing email in the front office can never reach the production line." },
     ],
-    testimonialIndices: [4, 9, 17],
+    testimonialIndices: [4, 9, 7],
     aiLinks: [
       { slug: "ai-security-assessment", label: "AI Security for Manufacturing" },
       { slug: "shadow-ai-risk-assessment", label: "Shadow AI Risk for Manufacturers" },
@@ -159,7 +159,7 @@ const industryData = [
       { title: "CMMC Level 2 Enclave Architecture", body: "For organizations handling Controlled Unclassified Information (CUI), CMMC Level 2 typically requires isolating CUI in a dedicated, FIPS-validated enclave rather than securing your entire network to the same standard - a faster and less disruptive path to certification. We design and deploy CUI enclaves using Microsoft GCC High or equivalent government cloud environments, scoped precisely to minimize what falls under assessment." },
       { title: "Multi-Framework Documentation Strategy", body: "Organizations facing CMMC, HIPAA, and state privacy laws simultaneously often duplicate work maintaining separate documentation for each. We build a single control matrix mapping technical and administrative controls across every framework you're subject to, so one piece of evidence - an access log, an encryption policy - can satisfy multiple auditors without being recreated three times." },
     ],
-    testimonialIndices: [8, 13, 16],
+    testimonialIndices: [8, 3, 6],
     aiLinks: [
       { slug: "ai-risk-assessment", label: "AI Risk Assessment for Regulated Firms" },
       { slug: "responsible-ai-consulting", label: "Responsible AI for High-Compliance Orgs" },

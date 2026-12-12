@@ -20,6 +20,8 @@ import CityFormSection from "./CityFormSection";
 const CITY_OG_IMAGE = "https://images.unsplash.com/photo-1585168121124-bc4c43c0251b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxNaW5uZWFwb2xpcyUyMFN0JTIwUGF1bCUyME1pbm5lc290YSUyMHNreWxpbmV8ZW58MHx8fHwxNzg2OTkxNTU5fDA&ixlib=rb-4.1.0&q=85";
 
 import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
+import SiteHeader from "../../components/SiteHeader";
+import SiteFooter from "../../components/SiteFooter";
 
 export default function ServiceAreaPage() {
   const { citySlug } = useParams();
@@ -113,30 +115,7 @@ export default function ServiceAreaPage() {
       ))}
 
       {/* Nav */}
-      <nav className="bg-[#003B71]/95 backdrop-blur-md border-b border-white/10 sticky top-0 z-50" data-testid="city-nav">
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link to="/" className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "Outfit, sans-serif" }}>
-            VERACITY<span className="text-[#0077B3]"> TECHNOLOGIES</span>
-          </Link>
-          <div className="hidden md:flex items-center gap-6">
-            <Link to="/" data-testid="city-nav-home" className="text-[#94a8be] hover:text-white text-sm transition-colors flex items-center gap-1">
-              <ChevronLeft className="w-3 h-3" /> Home
-            </Link>
-            <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white text-sm">
-              <Phone className="w-4 h-4" /> (952) 941-7333
-            </a>
-            {completed && (
-              <Button
-                data-testid="city-nav-cta"
-                onClick={() => document.getElementById("city-form")?.scrollIntoView({ behavior: "smooth" })}
-                className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-semibold text-sm px-5"
-              >
-                {city.ctaText}
-              </Button>
-            )}
-          </div>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <main role="main">
         <CityHero city={city} />
@@ -176,19 +155,7 @@ export default function ServiceAreaPage() {
       </main>
 
       {/* Footer */}
-      <footer className="bg-[#003B71] border-t border-[#00325f] py-8">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-[#94a8be]/60 text-xs">
-            &copy; {new Date().getFullYear()} Veracity Technologies. All rights reserved.
-          </p>
-          <div className="flex items-center gap-6 text-sm text-[#94a8be]">
-            <a href="tel:9529417333" className="hover:text-white transition-colors flex items-center gap-1">
-              <Phone className="w-3 h-3" /> (952) 941-7333
-            </a>
-            <Link to="/" className="hover:text-white transition-colors">Home</Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

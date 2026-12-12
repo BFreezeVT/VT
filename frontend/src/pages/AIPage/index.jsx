@@ -12,6 +12,7 @@ import AIPageFAQ from "./AIPageFAQ";
 import AIPageCTA from "./AIPageCTA";
 import AIPageRelated from "./AIPageRelated";
 import AIPageFooter from "./AIPageFooter";
+import FreeAuditOffer from "../../sections/FreeAuditOffer";
 
 export default function AIPage() {
   const { aiSlug } = useParams();
@@ -84,6 +85,7 @@ export default function AIPage() {
         <AIPageHero page={page} />
         <AIPageAnswerBox page={page} />
         <AIPageFramework page={page} />
+        {page.slug === "ai-readiness-assessment" && <FreeAuditOffer track="ai" />}
         <AIPageFAQ page={page} />
         <AIPageCTA page={page} />
         <AIPageRelated otherPages={otherPages} />

@@ -53,6 +53,7 @@ export function addScoreBlock(doc, y, { scoreText, scoreSubLabel, tag }) {
 
 /** Intro sentence + 2 stat boxes (hours reclaimed / savings) + disclaimer note. */
 export function addROIBlock(doc, y, roi) {
+  if (!roi) return y;
   y = addSectionHeader(doc, "Personalized Efficiency Forecast", y);
   doc.setFontSize(9.5);
   doc.setFont("helvetica", "normal");

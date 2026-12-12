@@ -15,7 +15,7 @@ const cityData = [
     localChallenge: "With Opus Business Park housing hundreds of firms in tight office quarters, network congestion and shared-building security vulnerabilities are a daily reality. We design isolated, high-performance networks for multi-tenant environments.",
     localFact: "Our headquarters at 5929 Baker Rd, Suite 420 means we can have a technician at your Minnetonka office in under 15 minutes - faster than your coffee order.",
     ctaText: "Schedule Your Free Minnetonka IT Audit",
-    testimonialIndices: [0, 5, 7],
+    testimonialIndices: [10, 15, 17],
     faq: [
       { q: "How fast can Veracity get a technician to a Minnetonka office?", a: "Veracity is headquartered at 5929 Baker Rd, Suite 420 in Minnetonka, so a technician can reach most Minnetonka offices in under 15 minutes. For urgent issues, remote support starts immediately while a technician is dispatched." },
       { q: "What IT problems do Minnetonka businesses in Opus Business Park face?", a: "Minnetonka's Opus Business Park houses hundreds of firms in tight office quarters, which creates network congestion and shared-building security risks. Veracity designs isolated, high-performance networks for multi-tenant buildings so one tenant's traffic never exposes another's data." },
@@ -39,7 +39,7 @@ const cityData = [
     localChallenge: "Downtown Minneapolis high-rises present unique challenges: aging building infrastructure, shared ISP risers, and dense wireless interference from neighboring tenants. We architect dedicated, secure connectivity solutions for tower environments.",
     localFact: "Minneapolis ranks in the top 10 U.S. cities for cyberattacks on small and mid-size businesses. Our 24/7 SOC catches threats before they become headlines.",
     ctaText: "Schedule Your Free Minneapolis IT Audit",
-    testimonialIndices: [1, 8, 14],
+    testimonialIndices: [11, 18, 14],
     faq: [
       { q: "What makes IT support different for a downtown Minneapolis high-rise?", a: "Downtown Minneapolis towers have aging building infrastructure, shared ISP risers, and dense wireless interference from neighboring tenants. Veracity architects dedicated, secure connectivity for tower environments so a Minneapolis firm is not sharing its network path with the floor above or below." },
       { q: "Is Minneapolis really a high-risk city for cyberattacks on small businesses?", a: "Yes. Minneapolis ranks in the top 10 U.S. cities for cyberattacks on small and mid-size businesses. Veracity runs a 24/7 security operations center that catches threats before they become headlines, which matters more in a city where attackers are actively targeting local firms." },
@@ -63,7 +63,7 @@ const cityData = [
     localChallenge: "Saint Paul's government contractors face strict CMMC and NIST 800-171 requirements that most MSPs can't navigate. We specialize in getting contractors audit-ready without disrupting active projects.",
     localFact: "Over 40% of Saint Paul businesses we serve are government-adjacent - and every one of them passed their last compliance audit on the first attempt.",
     ctaText: "Schedule Your Free Saint Paul IT Audit",
-    testimonialIndices: [2, 11, 16],
+    testimonialIndices: [12, 11, 16],
     faq: [
       { q: "Can Veracity get a Saint Paul government contractor CMMC ready?", a: "Yes. Saint Paul's government contractors face strict CMMC and NIST 800-171 requirements that most MSPs cannot navigate. Veracity specializes in getting contractors audit-ready without disrupting active projects, with documented controls and an audit trail built in from the start." },
       { q: "What IT support do Saint Paul law firms need?", a: "Saint Paul law firms handle privileged client files and court documents that demand strict access controls and encrypted storage. Veracity implements role-based access, encrypted backups, and compliance documentation that satisfies both legal and government standards." },
@@ -87,7 +87,7 @@ const cityData = [
     localChallenge: "Bloomington's hospitality and retail businesses handle massive volumes of payment card data daily. PCI-DSS compliance isn't optional - and most firms don't realize they're exposed until it's too late.",
     localFact: "We helped a Bloomington hospitality group process over 2 million secure transactions annually after implementing our PCI-compliant network architecture.",
     ctaText: "Schedule Your Free Bloomington IT Audit",
-    testimonialIndices: [3, 9, 17],
+    testimonialIndices: [13, 19, 17],
     faq: [
       { q: "How does Veracity keep Bloomington retailers PCI-DSS compliant?", a: "Bloomington's hospitality and retail businesses handle massive volumes of payment card data daily, and PCI-DSS compliance is not optional. Veracity implements PCI-compliant network architecture, secure payment processing, and continuous monitoring so card data stays protected." },
       { q: "Do you support businesses around the Mall of America in Bloomington?", a: "Yes. Veracity supports businesses in the Mall of America district, the Normandale Lake area, the Old Shakopee Road corridor, the 494 Strip, and East Bloomington. The Mall draws 40 million visitors a year, and the businesses around it need IT that never slows down." },
@@ -111,7 +111,7 @@ const cityData = [
     localChallenge: "Brooklyn Park's manufacturing firms are increasingly connecting OT systems to IT networks without proper segmentation. One compromised PLC can halt an entire production line - we build air-gapped architectures that prevent it.",
     localFact: "Brooklyn Park is home to over 1,200 businesses - and the city's population has grown 15% in the last decade, outpacing IT infrastructure at nearly every firm.",
     ctaText: "Schedule Your Free Brooklyn Park IT Audit",
-    testimonialIndices: [4, 10, 15],
+    testimonialIndices: [14, 10, 15],
     faq: [
       { q: "How does Veracity protect Brooklyn Park manufacturers from OT cyberattacks?", a: "Brooklyn Park's manufacturing firms increasingly connect operational technology to IT networks without proper segmentation, and one compromised PLC can halt an entire production line. Veracity builds air-gapped architectures that keep factory systems isolated from office networks." },
       { q: "Does Veracity support medical device companies in Brooklyn Park?", a: "Yes. Brooklyn Park is home to medical device manufacturers that need secure design data, regulated production systems, and FDA-aligned controls. Veracity secures both the office network and the manufacturing floor with segmented, monitored infrastructure." },
@@ -135,7 +135,7 @@ const cityData = [
     localChallenge: "Plymouth's medtech and biotech firms handle regulated data under HIPAA and FDA 21 CFR Part 11. A misconfigured backup or unencrypted laptop can trigger an audit nightmare - we prevent that proactively.",
     localFact: "Plymouth companies average 3.2 more connected devices per employee than the national average. That's 3.2 more attack vectors we monitor per seat.",
     ctaText: "Schedule Your Free Plymouth IT Audit",
-    testimonialIndices: [6, 12, 18],
+    testimonialIndices: [16, 12, 18],
     faq: [
       { q: "What IT compliance do Plymouth medtech companies need?", a: "Plymouth's medtech and biotech firms handle regulated data under HIPAA and FDA 21 CFR Part 11. A misconfigured backup or unencrypted laptop can trigger an audit problem, so Veracity builds compliant environments with encrypted storage, access controls, and documented procedures." },
       { q: "How does Veracity secure Plymouth corporate campuses?", a: "Plymouth is home to corporate campuses along Carlson Parkway and Highway 55 that run hundreds of connected devices per employee. Veracity monitors every endpoint, segments the network by department, and secures remote access so a large campus stays protected without slowing people down." },
@@ -159,7 +159,7 @@ const cityData = [
     localChallenge: "Maple Grove's healthcare providers juggle EMR systems, connected medical devices, and patient portals - all of which need HIPAA-compliant security without slowing down clinical workflows. We integrate security seamlessly into care delivery.",
     localFact: "We manage IT for healthcare practices in Maple Grove that collectively serve over 150,000 patients annually - with zero HIPAA breaches.",
     ctaText: "Schedule Your Free Maple Grove IT Audit",
-    testimonialIndices: [0, 7, 18],
+    testimonialIndices: [10, 17, 18],
     faq: [
       { q: "How does Veracity keep Maple Grove clinics HIPAA compliant?", a: "Maple Grove's healthcare providers juggle EMR systems, connected medical devices, and patient portals, all of which need HIPAA-compliant security without slowing down clinical work. Veracity integrates security into care delivery so clinicians can focus on patients, not IT." },
       { q: "Does Veracity support the Maple Grove Hospital area?", a: "Yes. Veracity supports healthcare practices in the Maple Grove Hospital area, Arbor Lakes, Weaver Lake, Rush Creek, and Elm Creek. The practices Veracity manages collectively serve over 150,000 patients annually with zero HIPAA breaches." },
@@ -183,7 +183,7 @@ const cityData = [
     localChallenge: "Eden Prairie's tech-savvy workforce expects seamless collaboration tools, instant VPN access, and zero-friction cloud applications. Shadow IT adoption is rampant - we govern it before it becomes a liability.",
     localFact: "Eden Prairie was named 'Best Place to Live in America' by Money Magazine. We make sure its businesses have the best IT to match.",
     ctaText: "Schedule Your Free Eden Prairie IT Audit",
-    testimonialIndices: [1, 5, 13],
+    testimonialIndices: [11, 15, 13],
     faq: [
       { q: "How does Veracity stop shadow IT in Eden Prairie companies?", a: "Eden Prairie's tech-savvy workforce adopts collaboration tools and cloud apps on its own, creating shadow IT that becomes a liability. Veracity governs it with approved tool policies, single sign-on, and monitoring that finds unsanctioned apps before they expose company data." },
       { q: "Does Veracity support Eden Prairie logistics and hearing technology firms?", a: "Yes. Eden Prairie is home to C.H. Robinson's global logistics operations and Starkey's hearing technology innovation. Veracity supports both with secure data handling, reliable connectivity for global operations, and compliance-ready infrastructure." },
@@ -207,7 +207,7 @@ const cityData = [
     localChallenge: "Woodbury's rapid commercial growth means many businesses move into brand-new spaces with builder-grade networking. We design proper infrastructure from cabling to cloud before you move in - not after the first outage.",
     localFact: "Woodbury has added over 200 new businesses in the last 3 years. We've onboarded and secured networks for new Woodbury offices in as little as 48 hours.",
     ctaText: "Schedule Your Free Woodbury IT Audit",
-    testimonialIndices: [2, 9, 15],
+    testimonialIndices: [12, 19, 15],
     faq: [
       { q: "Why do new Woodbury offices need IT designed before move-in?", a: "Woodbury's rapid commercial growth means many businesses move into brand-new spaces with builder-grade networking. Veracity designs proper infrastructure from cabling to cloud before you move in, not after the first outage, so a new Woodbury office works from day one." },
       { q: "How fast can Veracity onboard a new Woodbury office?", a: "Woodbury has added over 200 new businesses in the last 3 years, and Veracity has onboarded and secured new Woodbury offices in as little as 48 hours. The free Business Technology Assessment shows exactly what a new office needs before the first employee logs in." },
@@ -231,7 +231,7 @@ const cityData = [
     localChallenge: "Eagan's data-heavy companies process enormous volumes of sensitive information daily. Network latency and data exfiltration aren't theoretical risks - they're daily operational concerns we monitor in real time.",
     localFact: "Thomson Reuters processes billions of data points from Eagan daily. Even if your operation is smaller, your data deserves the same level of protection.",
     ctaText: "Schedule Your Free Eagan IT Audit",
-    testimonialIndices: [3, 8, 16],
+    testimonialIndices: [13, 18, 16],
     faq: [
       { q: "How does Veracity protect Eagan data and analytics companies?", a: "Eagan's data-heavy companies process enormous volumes of sensitive information daily, and network latency and data exfiltration are daily operational concerns. Veracity monitors data flows in real time, encrypts data at rest and in transit, and secures access so sensitive information never leaves the building unprotected." },
       { q: "Does Veracity serve businesses near MSP Airport in Eagan?", a: "Yes. Veracity serves Eagan businesses along the Yankee Doodle corridor, Pilot Knob Road, Eagan Town Center, Diffley Road, and Cedar Grove, including logistics, freight, and aviation services firms that depend on uninterrupted connectivity near the airport." },
@@ -255,7 +255,7 @@ const cityData = [
     localChallenge: "Burnsville's manufacturing and warehouse operations run legacy equipment alongside modern IoT sensors. Bridging that gap without exposing OT systems to IT threats requires specialized network segmentation we deliver daily.",
     localFact: "We reduced unplanned downtime by 97% for a Burnsville manufacturing client in the first 6 months - saving an estimated $340,000 in lost production.",
     ctaText: "Schedule Your Free Burnsville IT Audit",
-    testimonialIndices: [4, 11, 17],
+    testimonialIndices: [14, 11, 17],
     faq: [
       { q: "How does Veracity secure Burnsville manufacturing plants?", a: "Burnsville's manufacturing and warehouse operations run legacy equipment alongside modern IoT sensors, and bridging that gap without exposing operational technology to IT threats requires specialized network segmentation. Veracity designs segmented networks that keep production systems isolated from office networks." },
       { q: "What IT do Burnsville distribution warehouses need?", a: "Burnsville distribution and warehousing firms depend on inventory systems, shipping platforms, and barcode scanners that must stay online. Veracity provides redundant connectivity, monitored networks, and rapid response so a warehouse never stops because the network did." },
@@ -279,7 +279,7 @@ const cityData = [
     localChallenge: "Multi-location businesses across the Twin Cities struggle with inconsistent IT across sites - different vendors, different standards, different security postures. We unify everything under one managed platform with consistent security policies.",
     localFact: "The Twin Cities is home to 16 Fortune 500 companies - more per capita than any other metro. If they take cybersecurity seriously, so should you.",
     ctaText: "Schedule Your Free Twin Cities IT Audit",
-    testimonialIndices: [0, 1, 2, 8, 14, 16],
+    testimonialIndices: [10, 11, 12, 18, 14, 16],
     faq: [
       { q: "How does Veracity unify IT for multi-location Twin Cities businesses?", a: "Multi-location businesses across the Twin Cities struggle with inconsistent IT across sites, with different vendors, different standards, and different security postures. Veracity unifies everything under one managed platform with consistent security policies, so every location gets the same protection and the same support." },
       { q: "Does Veracity serve both Minneapolis and Saint Paul across the Twin Cities?", a: "Yes. Veracity serves businesses across the entire Twin Cities metro, including the Minneapolis core, the Saint Paul core, first-ring suburbs, second-ring suburbs, and the outer metro. The team lives and works here, with boots on the ground rather than a remote call center." },
@@ -303,7 +303,7 @@ const cityData = [
     localChallenge: "St. Louis Park's smaller professional firms often lack dedicated IT staff but handle sensitive client data - legal files, financial records, health information. We serve as their full IT department with compliance built in.",
     localFact: "St. Louis Park firms that partner with us report 4.2 fewer IT disruptions per month compared to their previous provider. That's nearly a disruption-free work week, every week.",
     ctaText: "Schedule Your Free St. Louis Park IT Audit",
-    testimonialIndices: [6, 10, 13],
+    testimonialIndices: [16, 10, 13],
     faq: [
       { q: "What IT support do St. Louis Park professional firms need?", a: "St. Louis Park's smaller professional firms often lack dedicated IT staff but handle sensitive client data, including legal files, financial records, and health information. Veracity serves as their full IT department with compliance built in, so a small firm gets enterprise protection without hiring an IT team." },
       { q: "Does Veracity serve creative agencies in St. Louis Park?", a: "Yes. Veracity serves creative and marketing agencies in St. Louis Park's Excelsior and Grand district, the West End, and Park Place Boulevard, with secure file storage for large media assets, reliable collaboration tools, and protection for client intellectual property." },
@@ -351,7 +351,7 @@ const cityData = [
     localChallenge: "Lakeville's Airlake industrial zone houses manufacturing firms connecting legacy PLCs to modern ERP systems. Without proper OT/IT segmentation, a single ransomware infection can cascade from the front office to the factory floor.",
     localFact: "Lakeville added over 1,500 new businesses in the last 5 years. We've secured networks for new Lakeville operations faster than the paint dried.",
     ctaText: "Schedule Your Free Lakeville IT Audit",
-    testimonialIndices: [3, 7, 11],
+    testimonialIndices: [13, 17, 11],
     faq: [
       { q: "How does Veracity secure Lakeville manufacturing plants?", a: "Lakeville's Airlake industrial zone houses manufacturing firms connecting legacy PLCs to modern ERP systems. Without proper OT and IT segmentation, one ransomware infection can cascade from the front office to the factory floor, so Veracity builds segmented networks that keep production isolated and protected." },
       { q: "What IT do Lakeville construction contractors need?", a: "Lakeville construction firms coordinate crews, subcontractors, and project data across job sites using mobile devices on unsecured networks. Veracity deploys mobile device management, conditional access, and encrypted cloud storage so field data stays protected." },
@@ -375,7 +375,7 @@ const cityData = [
     localChallenge: "Shakopee's warehouse and distribution operations run 24/7 shifts with workers accessing systems on shared terminals. Managing access control, preventing credential sharing, and securing shift-change handoffs requires specialized policies most MSPs overlook.",
     localFact: "Shakopee's GDP has grown 340% in the last decade. The cybersecurity budgets of its businesses? Not nearly as much. We close that gap.",
     ctaText: "Schedule Your Free Shakopee IT Audit",
-    testimonialIndices: [4, 9, 14],
+    testimonialIndices: [14, 19, 14],
     faq: [
       { q: "How does Veracity secure Shakopee warehouse and distribution operations?", a: "Shakopee's warehouse and distribution operations run 24/7 shifts with workers accessing systems on shared terminals. Managing access control, preventing credential sharing, and securing shift-change handoffs requires specialized policies that most MSPs overlook, and Veracity builds them into every engagement." },
       { q: "What IT do Shakopee e-commerce fulfillment centers need?", a: "Shakopee's e-commerce fulfillment centers, including Amazon's operations, depend on inventory systems, shipping platforms, and barcode scanners that must stay online around the clock. Veracity provides redundant connectivity and 24/7 monitoring so fulfillment never stops because the network did." },
@@ -399,7 +399,7 @@ const cityData = [
     localChallenge: "Richfield's small businesses often operate with consumer-grade routers and no firewall. One phishing email away from a breach, they need enterprise protection at a price that fits their budget. That's exactly what we deliver.",
     localFact: "We've upgraded 30+ Richfield small businesses from consumer-grade to enterprise-grade security - most for less than they were paying for their old 'IT guy.'",
     ctaText: "Schedule Your Free Richfield IT Audit",
-    testimonialIndices: [5, 10, 19],
+    testimonialIndices: [15, 10, 19],
     faq: [
       { q: "Why do Richfield small businesses need enterprise-grade security?", a: "Richfield's small businesses often operate with consumer-grade routers and no firewall, leaving them one phishing email away from a breach. Veracity delivers enterprise protection at a price that fits a small business budget, and has upgraded more than 30 Richfield businesses from consumer-grade to enterprise-grade security." },
       { q: "What IT do Richfield automotive shops need?", a: "Richfield automotive shops run diagnostic systems, customer databases, and payment processing that must stay connected and secure. Veracity secures shop networks, protects customer records, and keeps diagnostic tools online with monitored, reliable connectivity." },
@@ -423,7 +423,7 @@ const cityData = [
     localChallenge: "Roseville's non-profits and government-adjacent organizations handle grant data, donor PII, and compliance documentation. They need SOC 2-level security on a non-profit budget - we make that possible.",
     localFact: "Roseville organizations we support process over $180 million in annual grant funding. Every dollar is tracked through systems we secure and maintain.",
     ctaText: "Schedule Your Free Roseville IT Audit",
-    testimonialIndices: [2, 6, 12],
+    testimonialIndices: [12, 16, 12],
     faq: [
       { q: "How does Veracity help Roseville non-profits get SOC 2 level security on a budget?", a: "Roseville's non-profits and government-adjacent organizations handle grant data, donor PII, and compliance documentation, and they need SOC 2 level security on a non-profit budget. Veracity makes that possible with right-sized controls, documented policies, and monitoring that proves compliance without enterprise pricing." },
       { q: "What IT do Roseville state government agencies need?", a: "Roseville state government agencies handle public records and citizen data under strict compliance rules. Veracity builds secure, auditable environments with role-based access, encrypted storage, and reporting that satisfies government standards." },
@@ -447,7 +447,7 @@ const cityData = [
     localChallenge: "North metro businesses often feel like second-class citizens to MSPs headquartered in the south or west. Response times suffer, on-site visits are delayed. We treat Coon Rapids clients with the same urgency as those 5 minutes from our office.",
     localFact: "Our average response time for Coon Rapids clients is 12 minutes - despite being headquartered in Minnetonka. That's what dedicated account management looks like.",
     ctaText: "Schedule Your Free Coon Rapids IT Audit",
-    testimonialIndices: [0, 4, 15],
+    testimonialIndices: [10, 14, 15],
     faq: [
       { q: "How fast can Veracity respond to a Coon Rapids business?", a: "Veracity's average response time for Coon Rapids clients is 12 minutes, despite being headquartered in Minnetonka. North metro businesses often feel like second-class citizens to MSPs in the south or west, but Veracity treats Coon Rapids clients with the same urgency as those five minutes from the office." },
       { q: "What IT does Mercy Hospital's Coon Rapids campus need?", a: "Coon Rapids is home to Mercy Hospital's campus, where patient records, medical devices, and clinical systems demand HIPAA compliance and constant uptime. Veracity secures healthcare environments with encrypted storage, access controls, and 24/7 monitoring." },
@@ -471,7 +471,7 @@ const cityData = [
     localChallenge: "Apple Valley's healthcare and financial firms handle PHI and PII but often rely on the same MSP that manages their neighbor's dental office. Compliance gaps hide in plain sight until an auditor finds them. We find them first.",
     localFact: "Apple Valley businesses we serve have maintained a 100% compliance pass rate across HIPAA and SOC 2 audits for 3 consecutive years.",
     ctaText: "Schedule Your Free Apple Valley IT Audit",
-    testimonialIndices: [1, 8, 13],
+    testimonialIndices: [11, 18, 13],
     faq: [
       { q: "How does Veracity keep Apple Valley healthcare clinics HIPAA compliant?", a: "Apple Valley's healthcare and financial firms handle PHI and PII but often rely on the same MSP that manages a neighbor's dental office, so compliance gaps hide in plain sight until an auditor finds them. Veracity finds them first with continuous monitoring and documented compliance, and Apple Valley businesses Veracity serves have maintained a 100 percent compliance pass rate across HIPAA and SOC 2 audits for 3 consecutive years." },
       { q: "What IT do Apple Valley financial advisors need?", a: "Apple Valley financial advisors handle client portfolios and sensitive financial data that demand encryption, access controls, and secure communication. Veracity builds compliant environments for advisors along the Cedar Avenue corridor and Galaxie Avenue." },
@@ -495,7 +495,7 @@ const cityData = [
     localChallenge: "Chanhassen's smaller firms often share one broadband connection for the entire office. When that connection goes down, everything stops. We implement failover connectivity and SD-WAN to ensure Chanhassen businesses never go offline.",
     localFact: "Fun fact: we can drive from our Minnetonka HQ to Chanhassen in 12 minutes. That's faster than most MSPs can even assign your ticket.",
     ctaText: "Schedule Your Free Chanhassen IT Audit",
-    testimonialIndices: [5, 12, 18],
+    testimonialIndices: [15, 12, 18],
     faq: [
       { q: "What happens when a Chanhassen business loses its only internet connection?", a: "Chanhassen's smaller firms often share one broadband connection for the entire office, so when that connection goes down, everything stops. Veracity implements failover connectivity and SD-WAN to ensure Chanhassen businesses never go offline, even if the primary connection fails." },
       { q: "How fast can Veracity reach a Chanhassen office?", a: "Veracity can drive from its Minnetonka headquarters to Chanhassen in 12 minutes, which is faster than most MSPs can even assign a ticket. For urgent issues, remote support starts immediately while a technician is on the way." },
@@ -543,7 +543,7 @@ const cityData = [
     localChallenge: "Victoria's rapid growth means businesses are moving into new construction with builder-grade networking and no cybersecurity plan. We design complete IT environments - cabling, firewall, cloud, backup - before your team moves in.",
     localFact: "Victoria's population has nearly doubled in a decade. We've built IT infrastructure for new Victoria businesses faster than the city can pave the roads to reach them.",
     ctaText: "Schedule Your Free Victoria IT Audit",
-    testimonialIndices: [0, 5, 11],
+    testimonialIndices: [10, 15, 11],
     faq: [
       { q: "What IT do new Victoria businesses need before they open?", a: "Victoria's rapid growth means businesses are moving into new construction with builder-grade networking and no cybersecurity plan. Veracity designs complete IT environments, including cabling, firewall, cloud, and backup, before a team moves in, so a new Victoria business opens secure from day one." },
       { q: "How does Veracity help Victoria construction contractors with IT?", a: "Victoria construction contractors coordinate crews, blueprints, and project data across job sites. Veracity provides secure cloud storage, mobile device management, and remote support so project data is accessible from any site and protected everywhere." },
@@ -567,7 +567,7 @@ const cityData = [
     localChallenge: "Waconia's healthcare clinics and financial institutions handle PHI and PII but often share IT resources with the local computer shop. Compliance gaps accumulate silently until an audit or breach reveals them. We prevent that with continuous monitoring and documented compliance.",
     localFact: "We can reach any Waconia business from our Minnetonka headquarters in 25 minutes - and our remote monitoring catches issues before we'd ever need to make that drive.",
     ctaText: "Schedule Your Free Waconia IT Audit",
-    testimonialIndices: [3, 7, 14],
+    testimonialIndices: [13, 17, 14],
     faq: [
       { q: "How does Veracity keep Waconia healthcare clinics compliant?", a: "Waconia's healthcare clinics and financial institutions handle PHI and PII but often share IT resources with the local computer shop, so compliance gaps accumulate silently until an audit or breach reveals them. Veracity prevents that with continuous monitoring and documented compliance." },
       { q: "How fast can Veracity reach a Waconia business?", a: "Veracity can reach any Waconia business from its Minnetonka headquarters in 25 minutes, and remote monitoring catches issues before a drive would ever be needed. For urgent issues, remote support starts immediately." },
@@ -591,7 +591,7 @@ const cityData = [
     localChallenge: "Chaska's corporate relocations often bring legacy IT environments from their previous locations. Migrating those systems - Active Directory, file servers, VPN configurations - without downtime requires careful planning that most MSPs rush through. We don't rush.",
     localFact: "Chaska is home to over 1,800 businesses. The ones partnering with Veracity report 40% fewer IT disruptions in their first quarter compared to their previous provider.",
     ctaText: "Schedule Your Free Chaska IT Audit",
-    testimonialIndices: [1, 9, 15],
+    testimonialIndices: [11, 19, 15],
     faq: [
       { q: "How does Veracity migrate a Chaska company that just relocated?", a: "Chaska's corporate relocations often bring legacy IT environments from their previous locations, including Active Directory, file servers, and VPN configurations. Migrating those systems without downtime requires careful planning that most MSPs rush through, and Veracity does not rush." },
       { q: "What IT do Chaska healthcare providers need?", a: "Chaska healthcare providers handle patient records and clinical systems that demand HIPAA compliance and constant uptime. Veracity builds compliant environments with encrypted storage, access controls, and 24/7 monitoring for providers in the Jonathan industrial area and along Highway 212." },
@@ -615,7 +615,7 @@ const cityData = [
     localChallenge: "Stillwater's tourism and hospitality businesses process thousands of payment card transactions weekly, especially during summer and holiday seasons. PCI-DSS compliance isn't optional - and seasonal staff turnover creates constant credential management challenges we handle seamlessly.",
     localFact: "Stillwater businesses we support process over $8 million in card transactions annually during peak season alone - every one of them PCI compliant.",
     ctaText: "Schedule Your Free Stillwater IT Audit",
-    testimonialIndices: [2, 10, 17],
+    testimonialIndices: [12, 10, 17],
     faq: [
       { q: "How does Veracity keep Stillwater hospitality businesses PCI compliant?", a: "Stillwater's tourism and hospitality businesses process thousands of payment card transactions weekly, especially during summer and holiday seasons, so PCI-DSS compliance is not optional. Veracity secures payment processing and point-of-sale systems, and Stillwater businesses it supports process over $8 million in card transactions annually during peak season, every one of them PCI compliant." },
       { q: "What IT do Stillwater law firms need?", a: "Stillwater law firms handle privileged client files and court documents that demand strict access controls and encrypted storage. Veracity implements role-based access, encrypted backups, and compliance documentation that satisfies legal standards." },
@@ -639,7 +639,7 @@ const cityData = [
     localChallenge: "Blaine's healthcare and sports facilities handle large volumes of personal data - patient records, membership databases, payment systems - across multiple locations. Securing multi-site environments with consistent policies requires an MSP that doesn't treat each location as a separate project.",
     localFact: "The National Sports Center hosts over 4 million visitors annually. The businesses surrounding it need IT as reliable as the venue itself - and that's what we deliver.",
     ctaText: "Schedule Your Free Blaine IT Audit",
-    testimonialIndices: [4, 8, 11],
+    testimonialIndices: [14, 18, 11],
     faq: [
       { q: "How does Veracity secure Blaine's multi-site healthcare and sports facilities?", a: "Blaine's healthcare and sports facilities handle large volumes of personal data, including patient records, membership databases, and payment systems, across multiple locations. Securing multi-site environments with consistent policies requires an MSP that does not treat each location as a separate project, and Veracity builds unified security for all of them." },
       { q: "What IT do Blaine retail and dining businesses need?", a: "Blaine retail and dining businesses along Lexington Avenue and Highway 65 process payments, manage inventory, and handle customer data that demand PCI compliance and secure networks. Veracity secures point-of-sale systems and keeps retail operations running." },
@@ -663,7 +663,7 @@ const cityData = [
     localChallenge: "Anoka's government-adjacent businesses and legal firms handle sensitive case files, court documents, and county data that require strict access controls and audit trails. We implement role-based access, encrypted storage, and compliance documentation that satisfies both government and legal standards.",
     localFact: "Anoka County processes over 200,000 court filings annually. The firms supporting that legal ecosystem trust Veracity to keep their systems - and their clients' data - secure.",
     ctaText: "Schedule Your Free Anoka IT Audit",
-    testimonialIndices: [6, 13, 18],
+    testimonialIndices: [16, 13, 18],
     faq: [
       { q: "What IT support do Anoka government-adjacent businesses need?", a: "Anoka's government-adjacent businesses and legal firms handle sensitive case files, court documents, and county data that require strict access controls and audit trails. Veracity implements role-based access, encrypted storage, and compliance documentation that satisfies both government and legal standards." },
       { q: "How does Veracity help Anoka law firms protect client files?", a: "Anoka County processes over 200,000 court filings annually, and the firms supporting that legal ecosystem trust Veracity to keep their systems and their clients' data secure. Veracity uses encrypted document storage, access controls, and secure email so privileged information stays privileged." },
@@ -687,7 +687,7 @@ const cityData = [
     localChallenge: "Andover's newer businesses often start with consumer-grade routers and free antivirus, planning to 'upgrade later.' By the time later arrives, they've already been compromised. We onboard businesses with enterprise-grade security from their first day of operations.",
     localFact: "We've onboarded 15 new Andover businesses in the last year alone - each one secured and compliant within 72 hours of engagement.",
     ctaText: "Schedule Your Free Andover IT Audit",
-    testimonialIndices: [0, 7, 15],
+    testimonialIndices: [10, 17, 15],
     faq: [
       { q: "Why do Andover businesses get compromised before they upgrade their IT?", a: "Andover's newer businesses often start with consumer-grade routers and free antivirus, planning to upgrade later, but by the time later arrives they have already been compromised. Veracity onboards businesses with enterprise-grade security from their first day of operations, and has onboarded 15 new Andover businesses in the last year alone, each secured within 72 hours." },
       { q: "What IT do Andover medical clinics need?", a: "Andover medical clinics handle patient records that demand HIPAA compliance. Veracity builds compliant environments with encrypted storage, access controls, and 24/7 monitoring for clinics along Hanson Boulevard and Bunker Lake Boulevard." },
@@ -711,7 +711,7 @@ const cityData = [
     localChallenge: "St. Cloud's manufacturing and granite industry firms run 24/7 operations with a mix of modern ERP systems and legacy machinery. OT/IT convergence security is critical - and most MSPs serving Central Minnesota don't have the expertise. We do.",
     localFact: "St. Cloud is 65 miles from our Minnetonka HQ - and with our remote monitoring, AI-powered threat detection, and rapid-response protocols, distance is irrelevant. Our average remote resolution time is under 8 minutes.",
     ctaText: "Schedule Your Free St. Cloud IT Audit",
-    testimonialIndices: [1, 4, 9],
+    testimonialIndices: [11, 14, 19],
     faq: [
       { q: "How does Veracity bring Minneapolis-caliber IT to St. Cloud?", a: "St. Cloud is the economic engine of Central Minnesota, home to St. Cloud State University, CentraCare Health, and a diverse manufacturing base, but it has historically lacked access to specialized MSPs. Veracity bridges that gap, bringing Minneapolis-caliber IT and cybersecurity expertise to Central Minnesota's largest commercial hub." },
       { q: "What IT do St. Cloud manufacturers need for OT and IT convergence?", a: "St. Cloud's manufacturing and granite industry firms run 24/7 operations with a mix of modern ERP systems and legacy machinery. OT and IT convergence security is critical, and most MSPs serving Central Minnesota do not have the expertise. Veracity segments operational technology from IT and monitors both continuously." },
@@ -759,7 +759,7 @@ const cityData = [
     localChallenge: "Mound's growing remote workforce creates a distributed attack surface - home offices connecting to corporate resources over residential internet with consumer-grade security. We deploy zero-trust remote access, endpoint protection, and VPN solutions that secure every connection regardless of location.",
     localFact: "Remote workers in Mound connecting through our secure access platform report zero security incidents - while enjoying faster, more reliable connections than their previous VPN solutions.",
     ctaText: "Schedule Your Free Mound IT Audit",
-    testimonialIndices: [5, 10, 17],
+    testimonialIndices: [15, 10, 17],
     faq: [
       { q: "How does Veracity secure Mound's remote workforce?", a: "Mound's growing remote workforce creates a distributed attack surface, with home offices connecting to corporate resources over residential internet with consumer-grade security. Veracity deploys zero-trust remote access, endpoint protection, and VPN solutions that secure every connection regardless of location, and remote workers in Mound connecting through its secure access platform report zero security incidents." },
       { q: "What IT do Mound marine services businesses need?", a: "Mound marine services businesses on Lake Minnetonka handle customer records, scheduling, and payment processing that need reliable connectivity and secure networks. Veracity builds monitored systems that keep marine operations running through the busy summer season." },
@@ -783,7 +783,7 @@ const cityData = [
     localChallenge: "Minnetrista's home-based executives often connect to corporate VPNs, financial platforms, and client portals over residential internet with no firewall, no endpoint protection, and no monitoring. We build enterprise-grade home office environments with managed firewalls, secure Wi-Fi, and 24/7 monitoring.",
     localFact: "We've secured 20+ executive home offices in Minnetrista - each one with the same enterprise-grade protection as a downtown corporate suite.",
     ctaText: "Schedule Your Free Minnetrista IT Audit",
-    testimonialIndices: [6, 12, 15],
+    testimonialIndices: [16, 12, 15],
     faq: [
       { q: "How does Veracity secure Minnetrista executive home offices?", a: "Minnetrista's home-based executives often connect to corporate VPNs, financial platforms, and client portals over residential internet with no firewall, no endpoint protection, and no monitoring. Veracity builds enterprise-grade home office environments with managed firewalls, secure Wi-Fi, and 24/7 monitoring, and has secured more than 20 executive home offices in Minnetrista." },
       { q: "What IT do Minnetrista investment managers need?", a: "Minnetrista investment managers handle client portfolios and sensitive financial data from home offices that often lack the security their work demands. Veracity builds compliant environments with encryption, access controls, and 24/7 monitoring for investment professionals on Game Farm Road and County Road 110." },
@@ -807,7 +807,7 @@ const cityData = [
     localChallenge: "Elk River's manufacturers and industrial firms are connecting legacy equipment to modern networks without proper segmentation. A ransomware infection that jumps from an office PC to a production controller can halt operations for weeks. We architect networks that keep OT and IT safely separated.",
     localFact: "Elk River manufacturers we serve have maintained zero unplanned production stoppages due to IT issues - saving an estimated $500,000+ in prevented downtime annually.",
     ctaText: "Schedule Your Free Elk River IT Audit",
-    testimonialIndices: [3, 9, 14],
+    testimonialIndices: [13, 19, 14],
     faq: [
       { q: "How does Veracity protect Elk River manufacturers from ransomware?", a: "Elk River's manufacturers and industrial firms are connecting legacy equipment to modern networks without proper segmentation, and a ransomware infection that jumps from an office PC to a production controller can halt operations for weeks. Veracity architects networks that keep operational technology and IT safely separated, and Elk River manufacturers it serves have maintained zero unplanned production stoppages due to IT issues." },
       { q: "What IT does Allina's Elk River healthcare campus need?", a: "Elk River is home to Allina healthcare facilities where patient records, medical devices, and clinical systems demand HIPAA compliance and constant uptime. Veracity secures healthcare environments with encrypted storage, access controls, and 24/7 monitoring." },
@@ -831,7 +831,7 @@ const cityData = [
     localChallenge: "Rogers' retail and distribution businesses process high volumes of transactions and inventory data across multiple systems. POS security, inventory management, and payment compliance need to work seamlessly - one misconfigured system can expose thousands of customer records.",
     localFact: "Rogers has added more commercial square footage per capita than any city in the northwest metro over the last 5 years. We've secured a growing share of it.",
     ctaText: "Schedule Your Free Rogers IT Audit",
-    testimonialIndices: [0, 8, 11],
+    testimonialIndices: [10, 18, 11],
     faq: [
       { q: "What IT do Rogers retail and distribution businesses need?", a: "Rogers' retail and distribution businesses process high volumes of transactions and inventory data across multiple systems. POS security, inventory management, and payment compliance need to work seamlessly, and one misconfigured system can expose thousands of customer records, so Veracity secures every system end to end." },
       { q: "How does Veracity help new Rogers businesses set up IT right?", a: "Rogers has added more commercial square footage per capita than any city in the northwest metro over the last 5 years, and most Rogers businesses are new. New businesses either build IT right from day one or spend years patching mistakes, and Veracity makes sure it is the former." },
@@ -855,7 +855,7 @@ const cityData = [
     localChallenge: "Albertville's retail and hospitality businesses face constant PCI-DSS pressure from the sheer volume of card transactions processed daily. Add seasonal staffing surges and you have a constantly changing workforce accessing payment systems - each one a potential credential risk we actively manage.",
     localFact: "Albertville Premium Outlets sees 4+ million visitors annually. The businesses surrounding it process enough card transactions to make PCI compliance a daily requirement, not an annual checkbox.",
     ctaText: "Schedule Your Free Albertville IT Audit",
-    testimonialIndices: [2, 7, 18],
+    testimonialIndices: [12, 17, 18],
     faq: [
       { q: "How does Veracity keep Albertville retail businesses PCI compliant?", a: "Albertville's retail and hospitality businesses face constant PCI-DSS pressure from the sheer volume of card transactions processed daily. Add seasonal staffing surges and you have a constantly changing workforce accessing payment systems, each one a potential credential risk that Veracity actively manages." },
       { q: "What IT do businesses around Albertville Premium Outlets need?", a: "Albertville Premium Outlets sees more than 4 million visitors annually, and the businesses surrounding it process enough card transactions to make PCI compliance a daily requirement, not an annual checkbox. Veracity secures payment processing, point-of-sale systems, and inventory management for the entire outlet area." },
@@ -903,7 +903,7 @@ const cityData = [
     localChallenge: "Medina businesses often face limited broadband options compared to inner-ring suburbs. We implement SD-WAN, cellular failover, and bandwidth optimization to ensure reliable connectivity regardless of location - so your business performs like it's on Nicollet Mall even when it's on Pioneer Trail.",
     localFact: "We've deployed failover internet solutions for Medina businesses that maintain 99.99% uptime - even during the broadband outages that plague rural Hennepin County.",
     ctaText: "Schedule Your Free Medina IT Audit",
-    testimonialIndices: [0, 5, 11],
+    testimonialIndices: [10, 15, 11],
     faq: [
       { q: "How does Veracity fix unreliable internet for Medina businesses?", a: "Medina businesses often face limited broadband options compared to inner-ring suburbs. Veracity implements SD-WAN, cellular failover, and bandwidth optimization to ensure reliable connectivity regardless of location, and has deployed failover internet solutions for Medina businesses that maintain 99.99 percent uptime even during broadband outages." },
       { q: "What IT do Medina healthcare clinics need?", a: "Medina healthcare clinics handle patient records that demand HIPAA compliance. Veracity builds compliant environments with encrypted storage, access controls, and 24/7 monitoring for clinics along the Highway 55 corridor and in the Hamel area." },
@@ -927,7 +927,7 @@ const cityData = [
     localChallenge: "Hopkins' density means businesses share buildings, share ISPs, and often share network vulnerabilities with neighboring tenants. A compromised HVAC vendor in a shared building can become your breach. We implement network isolation and tenant-specific security even in multi-tenant environments.",
     localFact: "Hopkins hosts Raspberry Festival - Minnesota's oldest and largest city festival. The businesses here have the same spirit: small-town pride with world-class ambition. Our IT matches that.",
     ctaText: "Schedule Your Free Hopkins IT Audit",
-    testimonialIndices: [3, 10, 15],
+    testimonialIndices: [13, 10, 15],
     faq: [
       { q: "How does Veracity protect Hopkins businesses in shared buildings?", a: "Hopkins' density means businesses share buildings, share ISPs, and often share network vulnerabilities with neighboring tenants. A compromised HVAC vendor in a shared building can become your breach, so Veracity implements network isolation and tenant-specific security even in multi-tenant environments." },
       { q: "What IT do Hopkins restaurants and food service businesses need?", a: "Hopkins restaurants and food service businesses on Mainstreet process payments and manage reservations that demand PCI compliance and secure networks. Veracity secures point-of-sale systems and keeps payment processing protected." },
@@ -951,7 +951,7 @@ const cityData = [
     localChallenge: "Savage's growing construction and trades businesses coordinate crews, subcontractors, and project data across multiple job sites using mobile devices on unsecured networks. We deploy MDM, conditional access, and encrypted cloud storage so field data stays protected.",
     localFact: "Savage businesses we serve report a 35% reduction in IT support tickets within the first 90 days - because proactive monitoring catches problems before users even notice them.",
     ctaText: "Schedule Your Free Savage IT Audit",
-    testimonialIndices: [1, 9, 14],
+    testimonialIndices: [11, 19, 14],
     faq: [
       { q: "How does Veracity protect Savage construction companies working across job sites?", a: "Savage's growing construction and trades businesses coordinate crews, subcontractors, and project data across multiple job sites using mobile devices on unsecured networks. Veracity deploys mobile device management, conditional access, and encrypted cloud storage so field data stays protected." },
       { q: "What IT do Savage healthcare clinics need?", a: "Savage healthcare clinics handle patient records that demand HIPAA compliance. Veracity builds compliant environments with encrypted storage, access controls, and 24/7 monitoring for clinics along the Highway 13 corridor and in Savage Town Center." },
@@ -975,7 +975,7 @@ const cityData = [
     localChallenge: "Golden Valley's mid-market firms sit in the supply chain of Fortune 500 companies - and attackers know it. A breach at a small accounting firm that serves General Mills is a backdoor into the enterprise. We help mid-market firms meet the vendor security requirements their corporate clients demand.",
     localFact: "General Mills and Honeywell both require vendor cybersecurity attestations. Golden Valley firms partnering with Veracity pass those vendor reviews on the first attempt.",
     ctaText: "Schedule Your Free Golden Valley IT Audit",
-    testimonialIndices: [6, 8, 17],
+    testimonialIndices: [16, 18, 17],
     faq: [
       { q: "How does Veracity help Golden Valley firms pass Fortune 500 vendor security reviews?", a: "Golden Valley's mid-market firms sit in the supply chain of Fortune 500 companies, and attackers know it. A breach at a small accounting firm that serves General Mills is a backdoor into the enterprise, so Veracity helps mid-market firms meet the vendor security requirements their corporate clients demand, and Golden Valley firms partnering with Veracity pass those vendor reviews on the first attempt." },
       { q: "What IT do Golden Valley corporate headquarters need?", a: "Golden Valley is home to General Mills' global headquarters and Honeywell's regional campus, along with dozens of professional services firms along I-394 and Highway 55. Veracity provides enterprise-grade connectivity, secure remote access, and 24/7 monitoring for large campuses." },
@@ -999,7 +999,7 @@ const cityData = [
     localChallenge: "Prior Lake's hospitality and gaming-adjacent businesses process massive transaction volumes with strict tribal gaming commission and PCI requirements. Compliance failures don't just mean fines - they mean loss of gaming privileges. We ensure every system meets the standard.",
     localFact: "Mystic Lake Casino sees over 4 million visitors annually. The businesses in Prior Lake's orbit handle data volumes that rival downtown Minneapolis - and we secure it all.",
     ctaText: "Schedule Your Free Prior Lake IT Audit",
-    testimonialIndices: [4, 7, 11],
+    testimonialIndices: [14, 17, 11],
     faq: [
       { q: "How does Veracity keep Prior Lake hospitality businesses compliant?", a: "Prior Lake's hospitality and gaming-adjacent businesses process massive transaction volumes with strict tribal gaming commission and PCI requirements. Compliance failures do not just mean fines, they mean loss of gaming privileges, so Veracity ensures every system meets the standard." },
       { q: "What IT do Prior Lake healthcare providers need?", a: "Prior Lake healthcare providers handle patient records that demand HIPAA compliance. Veracity builds compliant environments with encrypted storage, access controls, and 24/7 monitoring for providers in the Eagle Creek and Fish Point areas." },
@@ -1023,7 +1023,7 @@ const cityData = [
     localChallenge: "Champlin's medical and dental practices handle PHI across multiple small offices, often with shared front-desk computers and minimal access controls. HIPAA compliance in a 5-person dental office requires the same technical safeguards as a hospital - we deliver it at a scale and price that fits.",
     localFact: "We've made more Champlin dental and medical offices HIPAA-compliant in the last year than any other MSP in the north metro. Zero audit findings across all of them.",
     ctaText: "Schedule Your Free Champlin IT Audit",
-    testimonialIndices: [2, 10, 18],
+    testimonialIndices: [12, 10, 18],
     faq: [
       { q: "How does Veracity make Champlin dental offices HIPAA compliant?", a: "Champlin's medical and dental practices handle PHI across multiple small offices, often with shared front-desk computers and minimal access controls. HIPAA compliance in a 5-person dental office requires the same technical safeguards as a hospital, and Veracity delivers it at a scale and price that fits. Veracity has made more Champlin dental and medical offices HIPAA-compliant in the last year than any other MSP in the north metro, with zero audit findings across all of them." },
       { q: "What IT do Champlin service businesses need?", a: "Champlin service businesses coordinate schedules, customer records, and payments across the Mississippi River corridor. Veracity provides secure cloud storage, mobile device management, and remote support so service teams stay connected and customer data stays protected." },
@@ -1047,7 +1047,7 @@ const cityData = [
     localChallenge: "White Bear Lake's east metro location means many businesses feel underserved by MSPs clustered in the western suburbs. Response times suffer, on-site visits are deprioritized. We treat White Bear Lake clients with the same urgency and attention as those five minutes from our Minnetonka office.",
     localFact: "Our average remote resolution time for White Bear Lake clients is 7 minutes. For issues requiring on-site support, we dispatch same-day - guaranteed.",
     ctaText: "Schedule Your Free White Bear Lake IT Audit",
-    testimonialIndices: [5, 13, 15],
+    testimonialIndices: [15, 13, 15],
     faq: [
       { q: "How fast can Veracity respond to a White Bear Lake business?", a: "Veracity's average remote resolution time for White Bear Lake clients is 7 minutes. For issues requiring on-site support, Veracity dispatches same-day, guaranteed. White Bear Lake's east metro location means many businesses feel underserved by MSPs clustered in the western suburbs, but Veracity treats White Bear Lake clients with the same urgency as those five minutes from the Minnetonka office." },
       { q: "What IT do White Bear Lake law offices need?", a: "White Bear Lake law offices handle privileged client files and court documents that demand strict access controls and encrypted storage. Veracity implements role-based access, encrypted backups, and compliance documentation that satisfies legal standards." },
@@ -1071,7 +1071,7 @@ const cityData = [
     localChallenge: "Vadnais Heights' insurance agencies and professional firms handle sensitive client PII across multiple carrier systems and compliance frameworks simultaneously. Managing data governance across 10+ insurance platforms without a unified security policy creates hidden exposure. We centralize it.",
     localFact: "Insurance and financial firms in Vadnais Heights that partner with us maintain unified security policies across an average of 12 different carrier and vendor platforms - without adding complexity to their daily workflows.",
     ctaText: "Schedule Your Free Vadnais Heights IT Audit",
-    testimonialIndices: [6, 9, 17],
+    testimonialIndices: [16, 19, 17],
     faq: [
       { q: "How does Veracity unify security for Vadnais Heights insurance agencies?", a: "Vadnais Heights' insurance agencies and professional firms handle sensitive client PII across multiple carrier systems and compliance frameworks simultaneously. Managing data governance across more than 10 insurance platforms without a unified security policy creates hidden exposure, and Veracity centralizes it, so firms maintain unified security policies across an average of 12 different carrier and vendor platforms." },
       { q: "What IT do Vadnais Heights professional services firms need?", a: "Vadnais Heights professional services firms handle client PII, contracts, and financial records that demand encryption and access controls. Veracity builds compliant environments for firms along the County Road D corridor and in the I-35E business park." },
@@ -1095,7 +1095,7 @@ const cityData = [
     localChallenge: "Growth is Delano's biggest IT problem. A company adds a location, hires ten people, and adopts three new tools in a year, and the network that worked for a five-person shop starts dropping connections and exposing data. Veracity designs IT foundations that scale, so a Delano business never has to rebuild its network to keep growing.",
     localFact: "Delano grew by more than 20 percent between the 2020 Census and the 2025 estimate, from 6,484 residents to 7,788, one of the fastest growth rates in the western metro.",
     ctaText: "Schedule Your Free Delano IT Audit",
-    testimonialIndices: [0, 7, 14],
+    testimonialIndices: [10, 17, 14],
     faq: [
       { q: "How does Veracity build IT that scales with Delano's growth?", a: "Growth is Delano's biggest IT problem. A company adds a location, hires ten people, and adopts three new tools in a year, and the network that worked for a five-person shop starts dropping connections and exposing data. Veracity designs IT foundations that scale, so a Delano business never has to rebuild its network to keep growing." },
       { q: "What IT do Delano manufacturers need?", a: "Delano manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1119,7 +1119,7 @@ const cityData = [
     localChallenge: "In Litchfield, IT usually falls to whoever is most comfortable with computers, on top of their real job. That works until the day they are on vacation and the email server goes down. Veracity replaces that single point of failure with a team, a plan, and monitoring that catches problems before anyone in the office notices.",
     localFact: "Litchfield is the county seat of Meeker County and home to the Litchfield Opera House, a downtown landmark built in 1900.",
     ctaText: "Schedule Your Free Litchfield IT Audit",
-    testimonialIndices: [1, 8, 15],
+    testimonialIndices: [11, 18, 15],
     faq: [
       { q: "What happens when the one person who handles IT in Litchfield goes on vacation?", a: "In Litchfield, IT usually falls to whoever is most comfortable with computers, on top of their real job, and that works until the day they are on vacation and the email server goes down. Veracity replaces that single point of failure with a team, a plan, and monitoring that catches problems before anyone in the office notices." },
       { q: "What IT do Litchfield food processors need?", a: "Litchfield food processors run production schedules that do not wait for a server to come back. Veracity secures production systems and office networks with segmented infrastructure and 24/7 monitoring, so a threat never stops the line." },
@@ -1143,7 +1143,7 @@ const cityData = [
     localChallenge: "A business that grew by adding one system at a time ends up with a network nobody fully understands. One vendor for email, another for backups, a firewall nobody has touched in years. Veracity audits the whole picture, consolidates it, and monitors it around the clock.",
     localFact: "Norwood Young America was formed in 1997 by the merger of the cities of Norwood and Young America, in Carver County along the Highway 212 corridor.",
     ctaText: "Schedule Your Free Norwood Young America IT Audit",
-    testimonialIndices: [2, 9, 16],
+    testimonialIndices: [12, 19, 16],
     faq: [
       { q: "How does Veracity untangle a Norwood Young America business built on patchwork IT?", a: "A business that grew by adding one system at a time ends up with a network nobody fully understands, with one vendor for email, another for backups, and a firewall nobody has touched in years. Veracity audits the whole picture, consolidates it, and monitors it around the clock, so Norwood Young America businesses get one unified, secure plan." },
       { q: "What IT do Norwood Young America manufacturers need?", a: "Norwood Young America manufacturers along the Highway 212 corridor connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously." },
@@ -1167,7 +1167,7 @@ const cityData = [
     localChallenge: "A ransomware attack on a Hutchinson manufacturer does not just lock files. It stops the line, idles the shift, and misses the shipment. Most plants still run office IT and production systems on the same flat network, so one phishing email can reach the floor. Veracity segments the network and monitors it continuously.",
     localFact: "Hutchinson is the largest city in McLeod County and a manufacturing center on the South Fork of the Crow River, with major employers in precision manufacturing and medical devices.",
     ctaText: "Schedule Your Free Hutchinson IT Audit",
-    testimonialIndices: [3, 10, 17],
+    testimonialIndices: [13, 10, 17],
     faq: [
       { q: "How does Veracity keep a Hutchinson production line running during a cyberattack?", a: "A ransomware attack on a Hutchinson manufacturer does not just lock files, it stops the line, idles the shift, and misses the shipment. Most plants still run office IT and production systems on the same flat network, so one phishing email can reach the floor. Veracity segments the network and monitors it continuously to keep production moving." },
       { q: "What IT do Hutchinson medical device companies need?", a: "Hutchinson medical device companies handle regulated design data and production systems that demand secure, compliant environments. Veracity builds segmented, monitored infrastructure for precision manufacturing and medical device operations along the Highway 7 corridor and in the Northwoods business park." },
@@ -1191,7 +1191,7 @@ const cityData = [
     localChallenge: "St. Peter holds three kinds of sensitive data at once: student records, patient files, and public records. Each carries its own rules, FERPA for the college, HIPAA for the clinic, and public records law for the county. Veracity builds security that satisfies all three without making daily work harder.",
     localFact: "St. Peter is home to Gustavus Adolphus College and is the county seat of Nicollet County. Its downtown was rebuilt after a tornado devastated the city in 1998.",
     ctaText: "Schedule Your Free St. Peter IT Audit",
-    testimonialIndices: [4, 11, 18],
+    testimonialIndices: [14, 11, 18],
     faq: [
       { q: "How does Veracity protect St. Peter institutions that hold three kinds of sensitive data?", a: "St. Peter holds three kinds of sensitive data at once: student records, patient files, and public records. Each carries its own rules, FERPA for the college, HIPAA for the clinic, and public records law for the county, and Veracity builds security that satisfies all three without making daily work harder." },
       { q: "What IT does Gustavus Adolphus College in St. Peter need?", a: "Gustavus Adolphus College in St. Peter handles student records, research data, and faculty systems that demand FERPA compliance and reliable networks. Veracity builds secure campus environments with access controls, encrypted storage, and 24/7 monitoring for the Gustavus campus and the surrounding community." },
@@ -1215,7 +1215,7 @@ const cityData = [
     localChallenge: "A food processor runs on a schedule measured in hours, not days. When a server fails or a system goes unpatched, a production run is at risk and the food safety records that go with it. Veracity modernizes the backbone and monitors it, so the line keeps moving and the data stays intact.",
     localFact: "The Jolly Green Giant was born in Le Sueur. The Minnesota Valley Canning Company was founded here in 1903 and became Green Giant.",
     ctaText: "Schedule Your Free Le Sueur IT Audit",
-    testimonialIndices: [5, 12, 19],
+    testimonialIndices: [15, 12, 19],
     faq: [
       { q: "How does Veracity protect Le Sueur food processors from IT downtime?", a: "A Le Sueur food processor runs on a schedule measured in hours, not days. When a server fails or a system goes unpatched, a production run is at risk along with the food safety records that go with it. Veracity modernizes the backbone and monitors it, so the line keeps moving and the data stays intact." },
       { q: "What IT do Le Sueur manufacturers need?", a: "Le Sueur manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1239,7 +1239,7 @@ const cityData = [
     localChallenge: "Growth is the hard part. A Belle Plaine shop adds a second location, a manufacturer hires twenty people, and the network that served a small team starts dropping connections. Veracity builds IT that scales in step with the business, with security that covers every new user and device from day one.",
     localFact: "Belle Plaine sits on the Minnesota River in Scott County and grew by more than 3 percent between the 2020 Census and the 2025 estimate, from 7,395 residents to 7,632.",
     ctaText: "Schedule Your Free Belle Plaine IT Audit",
-    testimonialIndices: [6, 13, 0],
+    testimonialIndices: [16, 13, 10],
     faq: [
       { q: "How does Veracity build IT that grows with Belle Plaine businesses?", a: "Growth is the hard part in Belle Plaine. A shop adds a second location, a manufacturer hires twenty people, and the network that served a small team starts dropping connections. Veracity builds IT that scales in step with the business, with security that covers every new user and device from day one." },
       { q: "What IT do Belle Plaine manufacturers need?", a: "Belle Plaine manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1263,7 +1263,7 @@ const cityData = [
     localChallenge: "Jordan businesses often run on IT that was set up years ago and patched ever since, with no one local to call when it breaks. Veracity provides proactive, monitored IT with a team that answers, so a Jordan business is never waiting on a vendor from two counties away.",
     localFact: "Jordan is home to the Scott County Fair and sits on the Minnesota River in Scott County along Highway 169.",
     ctaText: "Schedule Your Free Jordan IT Audit",
-    testimonialIndices: [7, 14, 1],
+    testimonialIndices: [17, 14, 11],
     faq: [
       { q: "How does Veracity help Jordan businesses that have been patching the same IT for years?", a: "Jordan businesses often run on IT that was set up years ago and patched ever since, with no one local to call when it breaks. Veracity provides proactive, monitored IT with a team that answers, so a Jordan business is never waiting on a vendor from two counties away." },
       { q: "What IT do Jordan manufacturers need?", a: "Jordan manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1287,7 +1287,7 @@ const cityData = [
     localChallenge: "Faribault's schools and manufacturers both run on data that cannot be lost or exposed, but they face different rules and different threats. A school protects student records under strict privacy law. A manufacturer protects production systems from ransomware. Veracity builds security that covers both without forcing one solution on two different problems.",
     localFact: "Faribault is home to the Minnesota State Academy for the Deaf and the Minnesota State Academy for the Blind, plus Shattuck-St. Mary's School.",
     ctaText: "Schedule Your Free Faribault IT Audit",
-    testimonialIndices: [8, 15, 2],
+    testimonialIndices: [18, 15, 12],
     faq: [
       { q: "How does Veracity protect Faribault schools that serve vulnerable students?", a: "Faribault is home to the Minnesota State Academy for the Deaf, the Minnesota State Academy for the Blind, and Shattuck-St. Mary's School. Schools that serve vulnerable students cannot afford an IT failure, and Veracity builds secure, reliable networks with the compliance and privacy protections these institutions require." },
       { q: "What IT do Faribault manufacturers need?", a: "Faribault manufacturers run production systems that cannot stop, and their data cannot be lost or exposed. Veracity builds secure, reliable networks with segmented infrastructure and 24/7 monitoring for manufacturers in the Faribault industrial park and along the Highway 60 corridor." },
@@ -1311,7 +1311,7 @@ const cityData = [
     localChallenge: "A college and a manufacturer face different attacks. The college worries about research data and student privacy. The manufacturer worries about ransomware stopping the line. Both need protection that fits their risk, not a generic package. Veracity builds security around each organization's actual exposure.",
     localFact: "Northfield is home to Carleton College and St. Olaf College. In 1876, its citizens defeated the James-Younger gang's attempt to rob the First National Bank.",
     ctaText: "Schedule Your Free Northfield IT Audit",
-    testimonialIndices: [9, 16, 3],
+    testimonialIndices: [19, 16, 13],
     faq: [
       { q: "How does Veracity protect Northfield colleges from cyberattacks?", a: "Northfield is home to Carleton College and St. Olaf College, and a college worries about research data and student privacy. Veracity builds secure campus environments with access controls, encrypted storage, and 24/7 monitoring that protect research data and student records under FERPA." },
       { q: "What IT do Northfield manufacturers need?", a: "A Northfield manufacturer worries about ransomware stopping the line, which is a different risk from a college's. Veracity builds security around each organization's actual exposure, segmenting production systems from office networks so a threat never stops production." },
@@ -1335,7 +1335,7 @@ const cityData = [
     localChallenge: "Family businesses in New Prague often run on systems built up over decades, with no one watching for threats and no plan for when the person who knows the system retires. Veracity documents, monitors, and secures the whole environment, so the business does not depend on one person's memory.",
     localFact: "New Prague was settled by Czech immigrants and celebrates its heritage each year with the Dozinky festival, a traditional Czech harvest celebration.",
     ctaText: "Schedule Your Free New Prague IT Audit",
-    testimonialIndices: [10, 17, 4],
+    testimonialIndices: [10, 17, 14],
     faq: [
       { q: "How does Veracity help New Prague family businesses that depend on one person's IT knowledge?", a: "Family businesses in New Prague often run on systems built up over decades, with no one watching for threats and no plan for when the person who knows the system retires. Veracity documents, monitors, and secures the whole environment, so the business does not depend on one person's memory." },
       { q: "What IT do New Prague manufacturers need?", a: "New Prague manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1359,7 +1359,7 @@ const cityData = [
     localChallenge: "Hastings is two IT worlds in one city. The county offices live under public-sector compliance. The manufacturers live under production deadlines. Most MSPs are built for one or the other. Veracity builds a single program that satisfies the compliance rules and keeps the lines running.",
     localFact: "Hastings is the county seat of Dakota County and sits at the confluence of the Mississippi River and the St. Croix River.",
     ctaText: "Schedule Your Free Hastings IT Audit",
-    testimonialIndices: [11, 18, 5],
+    testimonialIndices: [11, 18, 15],
     faq: [
       { q: "How does Veracity serve Hastings' two IT worlds at once?", a: "Hastings is two IT worlds in one city. The county offices live under public-sector compliance, and the manufacturers live under production deadlines. Most MSPs are built for one or the other, but Veracity builds a single program that satisfies the compliance rules and keeps the lines running." },
       { q: "What IT do Hastings government offices need?", a: "Hastings is the Dakota County seat, and its government offices handle public records and citizen data under strict compliance rules. Veracity builds secure, auditable environments with role-based access, encrypted storage, and reporting that satisfies government standards." },
@@ -1383,7 +1383,7 @@ const cityData = [
     localChallenge: "Mankato's businesses are big enough to be targets and far enough from the metro to be underserved. Ransomware, phishing, and compliance audits hit southern Minnesota just as hard as the Twin Cities, but many local companies still run on break-fix IT. Veracity closes that gap with managed, monitored security.",
     localFact: "Mankato is the largest city in southern Minnesota, with a 2020 Census population of 44,488, and is home to Minnesota State University, Mankato.",
     ctaText: "Schedule Your Free Mankato IT Audit",
-    testimonialIndices: [12, 19, 6],
+    testimonialIndices: [12, 19, 16],
     faq: [
       { q: "Why are Mankato businesses a target for cyberattacks?", a: "Mankato's businesses are big enough to be targets and far enough from the metro to be underserved. Ransomware, phishing, and compliance audits hit southern Minnesota just as hard as the Twin Cities, but many local companies still run on break-fix IT. Veracity closes that gap with managed, monitored security." },
       { q: "What IT does Minnesota State University, Mankato need?", a: "Minnesota State University, Mankato handles student records, research data, and faculty systems that demand FERPA compliance and reliable networks. Veracity builds secure campus environments with access controls, encrypted storage, and 24/7 monitoring for the university and the surrounding community." },
@@ -1407,7 +1407,7 @@ const cityData = [
     localChallenge: "New Ulm's manufacturers and healthcare providers run on systems that grew organically for years, with production data and patient records on the same aging network. Veracity brings order to that growth: segmented networks, managed security, and monitoring that protects both sides.",
     localFact: "New Ulm was founded by German immigrants in 1854. Schell's Brewery, founded here in 1860, is one of the oldest breweries in the United States.",
     ctaText: "Schedule Your Free New Ulm IT Audit",
-    testimonialIndices: [13, 0, 7],
+    testimonialIndices: [13, 10, 17],
     faq: [
       { q: "How does Veracity bring order to New Ulm businesses that grew organically for years?", a: "New Ulm's manufacturers and healthcare providers run on systems that grew organically for years, with production data and patient records on the same aging network. Veracity brings order to that growth with segmented networks, managed security, and monitoring that protects both sides." },
       { q: "What IT do New Ulm manufacturers need?", a: "New Ulm manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1431,7 +1431,7 @@ const cityData = [
     localChallenge: "A county seat holds the public's data: court records, property files, patient records, and business filings. The compliance bar is high and the consequences of a breach are public. Veracity builds security programs for Buffalo that meet those standards and prove it with monitoring and reporting.",
     localFact: "Buffalo is the county seat of Wright County and sits on the shores of Buffalo Lake, with Lake Pulaski nearby.",
     ctaText: "Schedule Your Free Buffalo IT Audit",
-    testimonialIndices: [14, 1, 8],
+    testimonialIndices: [14, 11, 18],
     faq: [
       { q: "How does Veracity protect a county seat like Buffalo from a public breach?", a: "A county seat holds the public's data: court records, property files, patient records, and business filings. The compliance bar is high and the consequences of a breach are public, so Veracity builds security programs for Buffalo that meet those standards and prove it with monitoring and reporting." },
       { q: "What IT does Buffalo Hospital need?", a: "Buffalo Hospital serves Wright County, and its providers handle patient records that demand HIPAA compliance and constant uptime. Veracity builds compliant environments with encrypted storage, access controls, and 24/7 monitoring for the Buffalo Hospital area." },
@@ -1455,7 +1455,7 @@ const cityData = [
     localChallenge: "When a business opens fast, IT is usually an afterthought: a consumer router, a shared password, no backup. That is exactly the setup ransomware looks for. Veracity gives new St. Michael businesses enterprise-grade security from the start, at a size that fits a growing company.",
     localFact: "St. Michael grew by more than 23 percent between the 2020 Census and the 2025 estimate, from 18,235 residents to 22,498, one of the fastest growth rates in Minnesota.",
     ctaText: "Schedule Your Free St. Michael IT Audit",
-    testimonialIndices: [15, 2, 9],
+    testimonialIndices: [15, 12, 19],
     faq: [
       { q: "Why should a new St. Michael business set up IT right from day one?", a: "When a business opens fast, IT is usually an afterthought: a consumer router, a shared password, no backup. That is exactly the setup ransomware looks for. Veracity gives new St. Michael businesses enterprise-grade security from the start, at a size that fits a growing company." },
       { q: "What IT do St. Michael construction companies need?", a: "St. Michael construction companies coordinate crews, blueprints, and project data across job sites. Veracity provides secure cloud storage, mobile device management, and remote support so project data is accessible from anywhere and protected everywhere." },
@@ -1479,7 +1479,7 @@ const cityData = [
     localChallenge: "Monticello's economy mixes highly regulated energy work with retail and manufacturing, and each has different security demands. A single generic IT package does not fit all three. Veracity builds layered security that fits each part of a business, with monitoring that proves it is working.",
     localFact: "Monticello is home to Xcel Energy's Monticello Nuclear Generating Plant, on the Mississippi River in Wright County.",
     ctaText: "Schedule Your Free Monticello IT Audit",
-    testimonialIndices: [16, 3, 10],
+    testimonialIndices: [16, 13, 10],
     faq: [
       { q: "How does Veracity hold Monticello businesses to the same standard as the nuclear plant?", a: "Xcel Energy's Monticello Nuclear Generating Plant operates under some of the strictest security rules in the country. The manufacturers, retailers, and offices around it deserve IT held to a serious standard too, and Veracity brings that same discipline to Monticello businesses with managed IT, cybersecurity, and monitoring built for environments where failure is not an option." },
       { q: "What IT do Monticello manufacturers need?", a: "Monticello manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1503,7 +1503,7 @@ const cityData = [
     localChallenge: "Metro MSPs cluster in the western suburbs, and a Zimmerman business is often last on the route. Response times stretch, on-site visits get deprioritized, and small problems become big ones. Veracity treats every client with the same urgency, no matter how far up 169 they are.",
     localFact: "Zimmerman sits on Highway 169 in Sherburne County, near the Sherburne National Wildlife Refuge, and grew by more than 11 percent between the 2020 Census and the 2025 estimate.",
     ctaText: "Schedule Your Free Zimmerman IT Audit",
-    testimonialIndices: [17, 4, 11],
+    testimonialIndices: [17, 14, 11],
     faq: [
       { q: "Why do Zimmerman businesses get deprioritized by metro IT providers?", a: "Metro MSPs cluster in the western suburbs, and a Zimmerman business is often last on the route. Response times stretch, on-site visits get deprioritized, and small problems become big ones. Veracity treats every client with the same urgency, no matter how far up Highway 169 they are." },
       { q: "What IT do Zimmerman retail and dining businesses need?", a: "Zimmerman retail and dining businesses on Highway 169 serve families and the steady flow of travelers heading north. Veracity secures point-of-sale systems, keeps payment processing PCI compliant, and provides reliable connectivity for businesses at the gateway to the north." },
@@ -1527,7 +1527,7 @@ const cityData = [
     localChallenge: "Distribution runs on connected systems: routing, inventory, and shipping all live on the network. When ransomware hits a logistics company, trucks stop moving and orders pile up. Veracity protects the systems that keep North Branch's freight moving.",
     localFact: "North Branch sits on Interstate 35 in Chisago County and grew by nearly 15 percent between the 2020 Census and the 2025 estimate, from 10,787 residents to 12,398.",
     ctaText: "Schedule Your Free North Branch IT Audit",
-    testimonialIndices: [18, 5, 12],
+    testimonialIndices: [18, 15, 12],
     faq: [
       { q: "How does Veracity protect North Branch distribution companies from ransomware?", a: "Distribution runs on connected systems: routing, inventory, and shipping all live on the network. When ransomware hits a logistics company, trucks stop moving and orders pile up, so Veracity protects the systems that keep North Branch's freight moving with segmented networks and 24/7 monitoring." },
       { q: "What IT do North Branch manufacturers need?", a: "North Branch manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },
@@ -1551,7 +1551,7 @@ const cityData = [
     localChallenge: "A lakeside business in Forest Lake can double its activity in summer and slow down in winter, but IT costs usually stay fixed. Veracity builds IT that flexes with the season, so a business pays for the protection it needs and is never caught short when the busy season hits.",
     localFact: "Forest Lake is named for the lake at its center and sits in Washington County along Interstate 35, with a 2020 Census population of 20,611.",
     ctaText: "Schedule Your Free Forest Lake IT Audit",
-    testimonialIndices: [19, 6, 13],
+    testimonialIndices: [19, 16, 13],
     faq: [
       { q: "How does Veracity build IT that flexes with Forest Lake's seasons?", a: "A lakeside business in Forest Lake can double its activity in summer and slow down in winter, but IT costs usually stay fixed. Veracity builds IT that flexes with the season, so a business pays for the protection it needs and is never caught short when the busy season hits." },
       { q: "What IT do Forest Lake manufacturers need?", a: "Forest Lake manufacturers connect production systems to office networks, which creates risk when one side is compromised. Veracity segments operational technology from IT and monitors both continuously, so a threat in the office never reaches the plant floor." },

@@ -40,7 +40,7 @@ export default function InitialConsultation() {
       testId="initial-consultation-page"
       cta={{
         title: "Get a Credible Third-Party Validation of Your IT",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "Make the first conversation count. Complete the Business Technology Assessment first and bring a scorecard, not a guess.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >
