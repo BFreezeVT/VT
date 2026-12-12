@@ -3,17 +3,7 @@
 
 export const assessmentAnchors = [
   "Business Technology Assessment",
-  "Technology Maturity Assessment",
-  "Strategic Technology Assessment",
-  "Technology Planning Assessment",
-  "Technology Risk Assessment",
-  "Business Technology Review",
-  "Cybersecurity Readiness Assessment",
-  "Microsoft Copilot Readiness Assessment",
   "AI Readiness Assessment",
-  "AI Maturity Assessment",
-  "AI Governance Assessment",
-  "Technology Health Assessment",
 ];
 
 function hashString(str) {
@@ -49,16 +39,9 @@ export function industryForCity(city) {
 
 export const aiPageSlugMeta = [
   { slug: "ai-readiness-assessment", name: "AI Readiness Assessment" },
-  { slug: "ai-governance", name: "AI Governance" },
-  { slug: "ai-risk-assessment", name: "AI Risk Assessment" },
-  { slug: "ai-security-assessment", name: "AI Security Assessment" },
+  { slug: "ai-governance", name: "AI Governance & Policy" },
   { slug: "microsoft-copilot-readiness", name: "Microsoft Copilot Readiness" },
-  { slug: "ai-policy-development", name: "AI Policy Development" },
-  { slug: "ai-data-governance", name: "AI Data Governance" },
-  { slug: "shadow-ai-risk-assessment", name: "Shadow AI Risk Assessment" },
-  { slug: "ai-automation-consulting", name: "AI Automation Consulting" },
-  { slug: "ai-adoption-strategy", name: "AI Adoption Strategy" },
-  { slug: "responsible-ai-consulting", name: "Responsible AI Consulting" },
+  { slug: "ai-automation-consulting", name: "AI Automation & Adoption" },
 ];
 
 export function aiPagesFor(seed, count = 2) {
@@ -79,12 +62,12 @@ const categoryIndustryMap = {
 };
 const categoryAIMap = {
   "Financial Services": "ai-governance",
-  "Manufacturing": "ai-security-assessment",
-  "Compliance": "ai-risk-assessment",
-  "Cybersecurity": "ai-security-assessment",
-  "Business Continuity": "shadow-ai-risk-assessment",
+  "Manufacturing": "ai-governance",
+  "Compliance": "ai-readiness-assessment",
+  "Cybersecurity": "ai-governance",
+  "Business Continuity": "ai-governance",
   "Managed IT": "ai-readiness-assessment",
-  "AI & Automation": "ai-adoption-strategy",
+  "AI & Automation": "ai-automation-consulting",
 };
 const categoryServiceMap = {
   "Managed IT": { slug: "managed-it-services", name: "Managed IT Services" },
