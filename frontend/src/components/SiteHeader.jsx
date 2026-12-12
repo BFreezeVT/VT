@@ -26,16 +26,14 @@ const TOOL_LINKS = [
   { to: "/ai-roi-preview", label: "ROI Calculator", testid: "nav-roi-calculator" },
 ];
 
+// AI as a Service: four clear offerings, one assessment door. The other AI
+// content pages stay live for search but are grouped under these in
+// presentation instead of listed as separate services.
 const AI_LINKS = [
-  { to: "/ai-governance", label: "AI Governance" },
-  { to: "/ai-security-assessment", label: "AI Security Assessment" },
+  { to: "/ai-readiness-assessment", label: "AI Readiness Assessment" },
+  { to: "/ai-governance", label: "AI Governance & Policy" },
   { to: "/microsoft-copilot-readiness", label: "Microsoft Copilot Readiness" },
-  { to: "/ai-policy-development", label: "AI Policy Development" },
-  { to: "/ai-data-governance", label: "AI Data Governance" },
-  { to: "/shadow-ai-risk-assessment", label: "Shadow AI Risk Assessment" },
-  { to: "/ai-automation-consulting", label: "AI Automation Consulting" },
-  { to: "/ai-adoption-strategy", label: "AI Adoption Strategy" },
-  { to: "/responsible-ai-consulting", label: "Responsible AI Consulting" },
+  { to: "/ai-automation-consulting", label: "AI Automation & Adoption" },
 ];
 
 export default function SiteHeader() {
@@ -125,7 +123,7 @@ export default function SiteHeader() {
               ))}
             </div>
             <details>
-              <summary className="text-[#0a1220] font-bold text-sm pt-2 cursor-pointer">AI Services</summary>
+              <summary className="text-[#0a1220] font-bold text-sm pt-2 cursor-pointer">AI as a Service</summary>
               <div className="space-y-2 pl-3 pt-2">
                 {AI_LINKS.map((l) => (
                   <Link key={l.to} to={l.to} className="block text-[#33475e] hover:text-[#0077B3] text-sm" onClick={() => setMobileOpen(false)}>{l.label}</Link>

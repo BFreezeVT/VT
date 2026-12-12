@@ -29,19 +29,16 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [High-Compliance IT Support](https://www.veracitytechmn.com/industries/high-compliance-it-support): IT services for defense contractors, healthcare, and government suppliers.
 
 ## Assessments
-- [Business Technology Assessment](https://www.veracitytechmn.com/business-technology-assessment): A free assessment scoring 12 areas of technology, cybersecurity, compliance, and AI readiness.
+- [Business Technology Assessment](https://www.veracitytechmn.com/business-technology-assessment): 10-question assessment of technology, cybersecurity, and compliance, with instant on-screen results.
+- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment): The single AI assessment, 10 questions scoring AI readiness and AI risk together, with instant on-screen results.
 - [Human Risk Simulation](https://www.veracitytechmn.com/human-risk-simulation): A free interactive tool testing employee decision-making against AI-driven phishing and social engineering.
-- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment): Evaluate AI readiness and adoption.
-- [AI Governance](https://www.veracitytechmn.com/ai-governance): AI governance frameworks and policies.
-- [AI Risk Assessment](https://www.veracitytechmn.com/ai-risk-assessment): AI risk topics, scored inside the single AI Readiness Assessment.
-- [AI Security Assessment](https://www.veracitytechmn.com/ai-security-assessment): Assess AI security posture.
+
+## AI as a Service
+Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI policy, AI data governance, AI adoption, responsible AI) are grouped under these offerings.
+- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment): Start here to score AI readiness and risk.
+- [AI Governance and Policy](https://www.veracitytechmn.com/ai-governance): AI governance, policy, data governance, security, shadow AI, and responsible AI, grouped as one offering.
 - [Microsoft Copilot Readiness](https://www.veracitytechmn.com/microsoft-copilot-readiness): Prepare for Microsoft Copilot rollout.
-- [AI Policy Development](https://www.veracitytechmn.com/ai-policy-development): Develop AI policies and acceptable use guidelines.
-- [AI Data Governance](https://www.veracitytechmn.com/ai-data-governance): Govern data used by AI tools.
-- [Shadow AI Risk Assessment](https://www.veracitytechmn.com/shadow-ai-risk-assessment): Discover and assess unauthorized AI tool use.
-- [AI Automation Consulting](https://www.veracitytechmn.com/ai-automation-consulting): Automate workflows with AI.
-- [AI Adoption Strategy](https://www.veracitytechmn.com/ai-adoption-strategy): Plan AI adoption.
-- [Responsible AI Consulting](https://www.veracitytechmn.com/responsible-ai-consulting): Responsible AI practices and consulting.
+- [AI Automation and Adoption](https://www.veracitytechmn.com/ai-automation-consulting): Workflow automation and AI adoption strategy, grouped as one offering.
 
 ## Resources
 - [You Patched Tuesday. Microsoft Just Shipped an Emergency Fix Anyway](https://www.veracitytechmn.com/resources/microsoft-emergency-iis-patch-december-2026-cve-2026-105519): Microsoft emergency December 10, 2026 IIS patch for CVE-2026-105519, the Fortinet FortiManager flaw, and the weekend checklist before the December 13 CISA deadline.

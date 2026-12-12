@@ -71,7 +71,8 @@ export default function AIPage() {
     return <NotFound />;
   }
 
-  const otherPages = aiPagesData.filter((p) => p.slug !== page.slug).slice(0, 3);
+  const AI_OFFERINGS = ["ai-readiness-assessment", "ai-governance", "microsoft-copilot-readiness", "ai-automation-consulting"];
+  const otherPages = aiPagesData.filter((p) => AI_OFFERINGS.includes(p.slug) && p.slug !== page.slug);
 
   return (
     <div className="min-h-screen bg-[#1c2f4a]" data-testid={`ai-page-${page.slug}`}>
