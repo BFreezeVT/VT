@@ -40,7 +40,7 @@ export default function TwoFreeHours() {
       testId="two-free-hours-page"
       cta={{
         title: "Still Dealing with Slow, Incompetent IT Support?",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "Use the two hours where they matter most. The Business Technology Assessment flags the biggest gaps first, results on screen immediately.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >

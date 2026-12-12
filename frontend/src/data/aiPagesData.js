@@ -72,11 +72,11 @@ const aiPagesData = [
     faqs: [
       { q: "What is the biggest AI risk most businesses overlook?", a: "Vendor-embedded AI features - tools your team already uses (CRM, email, project management) that quietly added AI capabilities that process your data without clear disclosure." },
       { q: "How is an AI Risk Assessment different from a cybersecurity audit?", a: "A cybersecurity audit evaluates network and endpoint security. An AI Risk Assessment specifically maps AI tool usage, data flows into AI systems, and AI-specific compliance exposure." },
-      { q: "Can this assessment help with a Business Technology Assessment?", a: "Yes - AI risk findings feed directly into the broader Business Technology Assessment, which combines AI risk with cybersecurity, compliance, and operational maturity into one score." },
+      { q: "Is this a separate assessment from the AI Readiness Assessment?", a: "No. AI risk and AI readiness are scored together in one 10-question AI Readiness Assessment, covering shadow AI, vendor AI, data exposure, compliance, and automation. Results appear on screen immediately." },
     ],
     metaTitle: "AI Risk Assessment Minnesota | Veracity Technologies",
     metaDescription: "Identify AI-related data exposure, compliance risk, and vendor risk with a structured AI Risk Assessment for Minneapolis-St. Paul organizations.",
-    ctaText: "Get Your AI Risk Assessment",
+    ctaText: "Start the AI Readiness Assessment",
   },
   {
     slug: "ai-security-assessment",

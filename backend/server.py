@@ -141,6 +141,8 @@ class AuditLeadCreate(BaseModel):
     source_industry: Optional[str] = None
     situation: Optional[str] = None
     contact_preference: Optional[str] = "call"
+    assessment_type: Optional[str] = None
+    weekly_tips_opt_in: bool = False
 
 class AuditLead(BaseModel):
     model_config = ConfigDict(extra="ignore")
@@ -155,6 +157,8 @@ class AuditLead(BaseModel):
     source_industry: Optional[str] = None
     situation: Optional[str] = None
     contact_preference: Optional[str] = "call"
+    assessment_type: Optional[str] = None
+    weekly_tips_opt_in: bool = False
     created_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     status: str = "new"
     # Unguessable, single-use secret returned ONLY in the create_lead response - required by
@@ -250,6 +254,8 @@ Phone: {lead.phone}
 Email: {lead.email}
 Source: {source}
 Contact Preference: {lead.contact_preference or 'Call'}
+Assessment: {lead.assessment_type or 'N/A'}
+Weekly Cybersecurity Tips Opt-In: {'YES' if lead.weekly_tips_opt_in else 'No'}
 Situation: {lead.situation or 'Not provided'}
 Submitted: {lead.created_at}
 """
@@ -465,7 +471,7 @@ async def get_lead_count(api_key: str = Depends(verify_admin_api_key)) -> dict:
 async def get_assessments_completed_count() -> dict:
     """Public, PII-free count of completed Business Technology Assessments, used for
     an on-site social proof indicator. Safe to expose - returns only an integer."""
-    count = await db.leads.count_documents({"source_page": "ai-business-assessment"})
+    count = await db.leads.count_documents({"source_page": {"$in": ["ai-business-assessment", "business-technology-assessment", "ai-readiness-assessment"]}})
     return {"count": count}
 
 # Blog posts

@@ -15,14 +15,14 @@ export default function BTAHero() {
         </div>
         <p className="overline text-[#0077B3] mb-4">The Central Authority Page</p>
         <h1 data-testid="bta-headline" className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white mb-6" style={{ fontFamily: "Outfit" }}>
-          How Mature Is Your Organization’s Technology, Cybersecurity, Compliance, and AI Strategy?
+          How Mature Is Your Technology, Cybersecurity, and Compliance?
         </h1>
         <p data-testid="bta-subhead" className="text-base md:text-lg text-[#94a8be] leading-relaxed max-w-3xl mx-auto mb-10">
-          Receive a comprehensive assessment evaluating technology maturity, cybersecurity posture, compliance readiness, AI readiness, operational efficiency, automation opportunities, and business risk.
+          Ten questions on infrastructure, cybersecurity, compliance, and continuity. About 3 minutes, results on screen immediately, no sales call required to see your score. Looking for AI instead? The AI Readiness Assessment is the other door.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button data-testid="bta-primary-cta" onClick={() => document.getElementById("audit")?.scrollIntoView({ behavior: "smooth" })} className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12">
-            Start Your Free Assessment
+            Start the Technology Assessment
           </Button>
           {completed && (
             <a href="tel:9529417333" data-testid="bta-secondary-cta" className="flex items-center justify-center gap-2 border border-white/25 hover:border-white/50 rounded-sm px-6 h-12 text-white text-sm font-semibold transition-all">

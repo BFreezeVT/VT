@@ -35,7 +35,7 @@ export default function MaximizingAI() {
       extraSchemas={[buildBookSchema("Maximizing Business Potential With AI", "Proven strategies, practical tools, and real-world success stories to harness AI in your business.", "maximizing-ai", ["Todd Friesen", "Sandra Johnson"])]}
       cta={{
         title: "AI Is Not Just the Future. It Is Your Competitive Edge Today.",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "AI returns depend on readiness. The AI Readiness Assessment scores 10 areas in about 3 minutes, results on screen immediately.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >

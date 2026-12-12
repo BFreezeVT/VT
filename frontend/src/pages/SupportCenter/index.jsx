@@ -5,6 +5,8 @@ import { Headphones, Phone, HelpCircle, Play, Award, ArrowRight, ChevronLeft, Ar
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
+import SiteHeader from "../../components/SiteHeader";
+import SiteFooter from "../../components/SiteFooter";
 
 const SUPPORT_OPTIONS = [
   {
@@ -42,7 +44,7 @@ const SUPPORT_OPTIONS = [
 ];
 
 export default function SupportCenter() {
-  // The "Book a Free Discovery Call" button only renders after the visitor
+  // The "Book a Discovery Call" button only renders after the visitor
   // has completed an assessment or submitted a form.
   const completed = useAssessmentCompleted();
   useEffect(() => {
@@ -103,21 +105,7 @@ export default function SupportCenter() {
         ],
       }) }} />
 
-      <nav className="bg-[#003B71]/95 backdrop-blur-md border-b border-white/10 sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link to="/" className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "Outfit, sans-serif" }}>
-            VERACITY<span className="text-[#0077B3]"> TECHNOLOGIES</span>
-          </Link>
-          <div className="hidden md:flex items-center gap-6">
-            <Link to="/" data-testid="support-nav-home" className="text-[#94a8be] hover:text-white text-sm transition-colors flex items-center gap-1">
-              <ChevronLeft className="w-3 h-3" /> Home
-            </Link>
-            <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white text-sm">
-              <Phone className="w-4 h-4" /> (952) 941-7333
-            </a>
-          </div>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <main role="main">
         <section className="py-24 lg:py-32" aria-label="Support center overview">
@@ -186,7 +174,7 @@ export default function SupportCenter() {
               </Button>
               {completed && (
                 <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
-                  <Link to="/discovery-call">Book a Free Discovery Call</Link>
+                  <Link to="/discovery-call">Book a Discovery Call</Link>
                 </Button>
               )}
             </div>
@@ -195,19 +183,7 @@ export default function SupportCenter() {
         </section>
       </main>
 
-      <footer className="bg-[#003B71] border-t border-[#00325f] py-8">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-[#94a8be]/60 text-xs">
-            &copy; {new Date().getFullYear()} Veracity Technologies. All rights reserved.
-          </p>
-          <div className="flex items-center gap-6 text-sm text-[#94a8be]">
-            <a href="tel:9529417333" className="hover:text-white transition-colors flex items-center gap-1">
-              <Phone className="w-3 h-3" /> (952) 941-7333
-            </a>
-            <Link to="/" className="hover:text-white transition-colors">Home</Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

@@ -12,7 +12,7 @@ export default function ITBuyersGuide() {
       testId="it-buyers-guide-page"
       cta={{
         title: "Still Comparing IT Providers?",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "Before comparing vendors, know your starting point. The Business Technology Assessment takes about 3 minutes and shows results on screen immediately.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >

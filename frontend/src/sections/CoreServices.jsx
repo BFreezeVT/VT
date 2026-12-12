@@ -1,4 +1,4 @@
-import { Monitor, Shield, RefreshCw, Lightbulb, FileCheck, ArrowRight, HardHat, CreditCard, Server, HeartPulse } from "lucide-react";
+import { Monitor, Shield, RefreshCw, Lightbulb, FileCheck, Brain, ArrowRight, HardHat, CreditCard, Server, HeartPulse } from "lucide-react";
 import { Link } from "react-router-dom";
 
 
@@ -37,6 +37,13 @@ const services = [
     outcome: "Reducing exposure while supporting growth.",
     features: ["SOC 2", "CMMC / NIST 800-171", "HIPAA / PCI-DSS", "Audit preparation and evidence", "Continuous compliance monitoring"],
     link: "/services/compliance-services",
+  },
+  {
+    icon: Brain,
+    title: "AI as a Service",
+    outcome: "AI readiness, governance, Copilot, and automation, done safely.",
+    features: ["AI Readiness Assessment", "AI governance and policy", "Microsoft Copilot readiness", "Workflow automation and adoption"],
+    link: "/ai-readiness-assessment",
   },
 ];
 
@@ -95,8 +102,8 @@ export default function CoreServices() {
             </Link>
           ))}
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto mb-12">
-          {services.slice(3).map((svc, i) => (
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
+          {services.slice(3, 6).map((svc, i) => (
             <Link
               key={svc.title}
               to={svc.link}

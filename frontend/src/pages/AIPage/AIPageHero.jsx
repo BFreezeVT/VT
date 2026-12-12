@@ -20,7 +20,7 @@ export default function AIPageHero({ page }) {
             <p data-testid="ai-page-subhead" className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-8 max-w-2xl">
               {page.subhead}
             </p>
-            <Link to="/business-technology-assessment" data-testid="ai-page-hero-cta">
+            <Link to={page.slug.includes("assessment") || page.slug.includes("readiness") ? "/ai-readiness-assessment" : "/business-technology-assessment"} data-testid="ai-page-hero-cta">
               <Button className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12">
                 {page.ctaText} <ArrowRight className="w-4 h-4 ml-1" />
               </Button>

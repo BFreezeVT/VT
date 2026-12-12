@@ -15,7 +15,7 @@ export default function BusinessTechAssessment() {
   useEffect(() => {
     document.title = "Business Technology Assessment | Veracity Technologies";
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Free Business Technology Assessment scoring your IT infrastructure, cybersecurity, compliance, and AI readiness for Minneapolis-St. Paul businesses.");
+    if (metaDesc) metaDesc.setAttribute("content", "Business Technology Assessment: 10 questions on IT infrastructure, cybersecurity, compliance, and continuity for Minneapolis-St. Paul businesses. Results on screen immediately.");
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/business-technology-assessment");
     return () => {
@@ -48,7 +48,7 @@ export default function BusinessTechAssessment() {
 
         {/* Embedded assessment tool */}
         <div className="bg-[#1c2f4a]">
-          <FreeAuditOffer />
+          <FreeAuditOffer track="technology" />
         </div>
 
         <BTARelatedLinks />

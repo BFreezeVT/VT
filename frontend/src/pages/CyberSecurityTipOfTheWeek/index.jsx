@@ -17,22 +17,22 @@ const SAMPLE_TIPS = [
 
 const TESTIMONIALS = [
   {
-    title: "Veracity Technologies is Our Top Choice",
-    quote: "Partnering with Veracity Technologies has been incredibly rewarding, providing peace of mind by handling all our IT issues so we can focus on generating revenue. Their quick response time, exceptional service, and unmatched expertise make them the top choice for any business seeking an IT partner.",
-    name: "Leah Swartzbaugh",
-    role: "Vice President, AMI-Imaging",
+    title: "Productivity Has Soared",
+    quote: "Since partnering with Veracity Technologies, our productivity has soared thanks to their exceptional responsiveness and efficient handling of IT issues.",
+    name: "Mike Schultz",
+    role: "Owner, Surface Solutions",
   },
   {
-    title: "Our Go-To MSP: Veracity Technologies",
-    quote: "Partnering with Veracity as our IT MSP has been an excellent decision. Their responsiveness and seamless network maintenance allow us to focus on core business objectives and software development. Veracity's holistic approach, commitment to our growth, and tailored service without unnecessary upselling truly set them apart.",
-    name: "Joel Prest",
-    role: "Director of IT, Atticus Administration",
+    title: "Quick Response, Efficient Problem-Solving",
+    quote: "Quick response time, efficient problem-solving, and seamless understanding of technology complexities have saved us time and headaches.",
+    name: "Kaitie Firm",
+    role: "Operations & Special Project Manager, Juut SalonSpa",
   },
   {
-    title: "Transform Your IT Experience with Veracity Technologies",
-    quote: "Teaming up with Veracity Technologies has given us a dedicated point of contact, enabling us to scale operations and minimize IT expenses. Their genuine investment in our success and unwavering commitment to cybersecurity set them apart.",
-    name: "Jeff Lehman",
-    role: "President, Building Material Supply, Inc.",
+    title: "Peace of Mind",
+    quote: "The single biggest benefit has been their proactive approach, which gives us peace of mind and helps us avoid any potential downtime.",
+    name: "Matthew Pince",
+    role: "Operations, Pulse Products",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function CyberSecurityTipOfTheWeek() {
       testId="cyber-security-tip-of-the-week-page"
       cta={{
         title: "Want More Than Tips?",
-        text: "Start with a free Business Technology Assessment to see exactly where your organization stands, and where the biggest opportunities are.",
+        text: "Tips help weekly. A Business Technology Assessment shows the whole picture in about 3 minutes, with results on screen immediately.",
         buttonText: "Start Your Business Technology Assessment",
       }}
     >

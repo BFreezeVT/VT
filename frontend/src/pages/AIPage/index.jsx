@@ -12,6 +12,7 @@ import AIPageFAQ from "./AIPageFAQ";
 import AIPageCTA from "./AIPageCTA";
 import AIPageRelated from "./AIPageRelated";
 import AIPageFooter from "./AIPageFooter";
+import FreeAuditOffer from "../../sections/FreeAuditOffer";
 
 export default function AIPage() {
   const { aiSlug } = useParams();
@@ -70,7 +71,8 @@ export default function AIPage() {
     return <NotFound />;
   }
 
-  const otherPages = aiPagesData.filter((p) => p.slug !== page.slug).slice(0, 3);
+  const AI_OFFERINGS = ["ai-readiness-assessment", "ai-governance", "microsoft-copilot-readiness", "ai-automation-consulting"];
+  const otherPages = aiPagesData.filter((p) => AI_OFFERINGS.includes(p.slug) && p.slug !== page.slug);
 
   return (
     <div className="min-h-screen bg-[#1c2f4a]" data-testid={`ai-page-${page.slug}`}>
@@ -84,6 +86,7 @@ export default function AIPage() {
         <AIPageHero page={page} />
         <AIPageAnswerBox page={page} />
         <AIPageFramework page={page} />
+        {page.slug === "ai-readiness-assessment" && <FreeAuditOffer track="ai" />}
         <AIPageFAQ page={page} />
         <AIPageCTA page={page} />
         <AIPageRelated otherPages={otherPages} />

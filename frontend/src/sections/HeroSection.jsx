@@ -90,7 +90,14 @@ export default function HeroSection() {
               to="/business-technology-assessment"
               className="bg-[#0077B3] text-white hover:bg-[#005f8f] rounded-sm font-bold text-base px-8 h-12 animate-pulse-glow inline-flex items-center justify-center"
             >
-              Take the Business Technology Assessment
+              Business Technology Assessment
+            </Link>
+            <Link
+              data-testid="hero-cta-ai-assessment"
+              to="/ai-readiness-assessment"
+              className="bg-white text-[#0077B3] border-2 border-[#0077B3] hover:bg-[#eef4fa] rounded-sm font-bold text-base px-8 h-12 inline-flex items-center justify-center"
+            >
+              AI Readiness Assessment
             </Link>
             {completed && (
               <a

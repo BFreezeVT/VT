@@ -11,7 +11,7 @@ export default function ClientSuccessCTA() {
           See what a partnership with Veracity could look like for your business
         </h2>
         <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">
-          Start with a free Business Technology Assessment to see exactly where your organization stands - and where the biggest opportunities are.
+          Client results start with a clear baseline. Take the Business Technology Assessment and see your score on screen immediately.
         </p>
         <Link to="/business-technology-assessment" data-testid="client-success-bottom-cta">
           <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-sm font-semibold px-8 h-12">

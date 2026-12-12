@@ -5,11 +5,13 @@ import { Phone, ArrowRight, ChevronLeft } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import coreServicesData from "../../data/coreServicesData";
+import SiteHeader from "../../components/SiteHeader";
+import SiteFooter from "../../components/SiteFooter";
 
 export default function ServicesHub() {
   useEffect(() => {
     const title = "Our Services | Veracity Technologies";
-    const desc = "Managed IT services, cybersecurity, disaster recovery, IT consulting and vCIO, and compliance services from Veracity Technologies in Minnetonka, MN.";
+    const desc = "Managed IT services, cybersecurity, disaster recovery, IT consulting and vCIO, compliance services, and AI as a Service from Veracity Technologies in Minnetonka, MN.";
     const url = "https://www.veracitytechmn.com/services";
     document.title = title;
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -52,7 +54,7 @@ export default function ServicesHub() {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         name: "Our Services - Veracity Technologies",
-        description: "Managed IT services, cybersecurity, disaster recovery, IT consulting and vCIO, and compliance services from Veracity Technologies in Minnetonka, MN.",
+        description: "Managed IT services, cybersecurity, disaster recovery, IT consulting and vCIO, compliance services, and AI as a Service from Veracity Technologies in Minnetonka, MN.",
         url: "https://www.veracitytechmn.com/services",
         publisher: { "@type": "Organization", name: "Veracity Technologies" },
       }) }} />
@@ -65,21 +67,7 @@ export default function ServicesHub() {
         ],
       }) }} />
 
-      <nav className="bg-[#003B71]/95 backdrop-blur-md border-b border-white/10 sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link to="/" className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "Outfit, sans-serif" }}>
-            VERACITY<span className="text-[#0077B3]"> TECHNOLOGIES</span>
-          </Link>
-          <div className="hidden md:flex items-center gap-6">
-            <Link to="/" data-testid="services-nav-home" className="text-[#94a8be] hover:text-white text-sm transition-colors flex items-center gap-1">
-              <ChevronLeft className="w-3 h-3" /> Home
-            </Link>
-            <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white text-sm">
-              <Phone className="w-4 h-4" /> (952) 941-7333
-            </a>
-          </div>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <main role="main">
         <section className="py-24 lg:py-32" aria-label="Services overview">
@@ -92,7 +80,7 @@ export default function ServicesHub() {
               Managed IT and Cybersecurity, Built for Your Business
             </h1>
             <p className="text-base md:text-lg text-[#94a8be] leading-relaxed max-w-3xl mx-auto text-center">
-              Five service areas, one team that knows your environment. From day-to-day IT support to cybersecurity, disaster recovery, strategic consulting, and compliance, we keep Twin Cities businesses secure, compliant, and running.
+              Six service areas, one team that knows your environment. Managed IT, cybersecurity, disaster recovery, strategic consulting, compliance, and AI as a Service keep Twin Cities businesses secure, compliant, and running.
             </p>
           </div>
         </section>
@@ -119,6 +107,22 @@ export default function ServicesHub() {
                   </div>
                 </Link>
               ))}
+              <Link
+                to="/ai-readiness-assessment"
+                data-testid="service-card-ai-as-a-service"
+                className="grid-border-card p-6 group hover:border-[#0077B3] transition-colors block"
+              >
+                <p className="overline text-[#0077B3] text-[10px] mb-3">Veracity Services</p>
+                <h2 className="text-white font-bold text-lg mb-2 group-hover:text-[#0077B3] transition-colors" style={{ fontFamily: "Outfit, sans-serif" }}>
+                  AI as a Service
+                </h2>
+                <p className="text-[#94a8be] text-sm leading-relaxed mb-4 line-clamp-3">
+                  Four clear offerings: AI Readiness Assessment, AI governance and policy, Microsoft Copilot readiness, and AI automation and adoption.
+                </p>
+                <div className="flex items-center gap-1 text-[#0077B3] text-sm font-medium group-hover:text-white transition-colors">
+                  Start with the AI Readiness Assessment <ArrowRight className="w-3 h-3" />
+                </div>
+              </Link>
             </div>
           </div>
         </section>
@@ -127,33 +131,21 @@ export default function ServicesHub() {
           <div className="max-w-5xl mx-auto px-6 text-center">
             <h2 className="text-3xl font-bold text-white mb-4" style={{ fontFamily: "Outfit, sans-serif" }}>Not Sure Where to Start?</h2>
             <p className="text-[#94a8be] leading-relaxed max-w-2xl mx-auto mb-8">
-              Take the free business technology assessment. In a few minutes you will see where your technology stands and which services would make the biggest difference.
+              Take an assessment. In a few minutes you will see where you stand and which services would make the biggest difference. Results appear on screen immediately, with no sales call required.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
-                <Link to="/business-technology-assessment">Free Business Technology Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
+                <Link to="/business-technology-assessment">Business Technology Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
-              <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
-                <Link to="/contact">Contact Us</Link>
+              <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
+                <Link to="/ai-readiness-assessment">AI Readiness Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
             </div>
           </div>
         </section>
       </main>
 
-      <footer className="bg-[#003B71] border-t border-[#00325f] py-8">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-[#94a8be]/60 text-xs">
-            &copy; {new Date().getFullYear()} Veracity Technologies. All rights reserved.
-          </p>
-          <div className="flex items-center gap-6 text-sm text-[#94a8be]">
-            <a href="tel:9529417333" className="hover:text-white transition-colors flex items-center gap-1">
-              <Phone className="w-3 h-3" /> (952) 941-7333
-            </a>
-            <Link to="/" className="hover:text-white transition-colors">Home</Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

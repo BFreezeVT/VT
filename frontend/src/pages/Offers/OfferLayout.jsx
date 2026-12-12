@@ -4,6 +4,8 @@ import { Phone, ChevronLeft, CheckCircle2 } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import { stringifyJsonLd } from "@/lib/jsonLd";
 import { buildBreadcrumbSchema, buildWebPageSchema } from "./offerSchemas";
+import SiteHeader from "../../components/SiteHeader";
+import SiteFooter from "../../components/SiteFooter";
 
 const HOME_TITLE = "Veracity Technologies | AI-Powered Cybersecurity & Managed IT";
 const HOME_DESC = "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant, CMMC registered. Free assessment available.";
@@ -11,40 +13,13 @@ const HOME_CANONICAL = "https://www.veracitytechmn.com/";
 
 function OfferNav() {
   return (
-    <nav className="bg-[#003B71]/95 backdrop-blur-md border-b border-white/10 sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-        <Link to="/" className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "Outfit" }}>
-          VERACITY<span className="text-[#0077B3]"> TECHNOLOGIES</span>
-        </Link>
-        <div className="hidden md:flex items-center gap-6">
-          <Link to="/" className="text-[#94a8be] hover:text-white text-sm flex items-center gap-1">
-            <ChevronLeft className="w-3 h-3" /> Home
-          </Link>
-          <a href="tel:9529417333" className="flex items-center gap-2 text-[#94a8be] hover:text-white text-sm">
-            <Phone className="w-4 h-4" /> (952) 941-7333
-          </a>
-          <Link to="/business-technology-assessment">
-            <Button className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-semibold text-sm px-5">
-              Get Your Free Assessment
-            </Button>
-          </Link>
-        </div>
-      </div>
-    </nav>
+      <SiteHeader />
   );
 }
 
 function OfferFooter() {
   return (
-    <footer className="bg-[#003B71] border-t border-[#00325f] py-8">
-      <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p className="text-[#94a8be]/60 text-xs">&copy; {new Date().getFullYear()} Veracity Technologies. All rights reserved.</p>
-        <div className="flex items-center gap-6 text-sm text-[#94a8be]">
-          <a href="tel:9529417333" className="hover:text-white flex items-center gap-1"><Phone className="w-3 h-3" /> (952) 941-7333</a>
-          <Link to="/" className="hover:text-white">Home</Link>
-        </div>
-      </div>
-    </footer>
+      <SiteFooter />
   );
 }
 

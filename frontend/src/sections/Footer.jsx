@@ -7,9 +7,6 @@ export default function Footer() {
   // The "Book a Discovery Call" link only renders after the visitor has
   // completed an assessment or submitted a form.
   const completed = useAssessmentCompleted();
-  const scrollTo = (id) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
 
   return (
     <footer
@@ -80,56 +77,37 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Services */}
+          {/* Services: the six service delivery areas */}
           <div>
             <p className="overline text-[#94a8be] mb-4">Services</p>
             <div className="space-y-2">
               <Link data-testid="footer-link-service-managed-it" to="/services/managed-it-services" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Managed IT Services</Link>
               <Link data-testid="footer-link-service-cybersecurity" to="/services/cybersecurity-services" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Cybersecurity Services</Link>
-              <Link data-testid="footer-link-service-disaster-recovery" to="/services/disaster-recovery-business-continuity" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Disaster Recovery</Link>
-              <Link data-testid="footer-link-service-vcio" to="/services/it-consulting-vcio" className="block text-[#94a8be] hover:text-white text-sm transition-colors">IT Consulting & vCIO</Link>
+              <Link data-testid="footer-link-service-disaster-recovery" to="/services/disaster-recovery-business-continuity" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Disaster Recovery &amp; Continuity</Link>
+              <Link data-testid="footer-link-service-vcio" to="/services/it-consulting-vcio" className="block text-[#94a8be] hover:text-white text-sm transition-colors">IT Consulting &amp; vCIO</Link>
               <Link data-testid="footer-link-service-compliance" to="/services/compliance-services" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Compliance Services</Link>
-              <Link data-testid="footer-link-human-risk-simulation" to="/human-risk-simulation" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Human Risk Simulation</Link>
-              <Link data-testid="footer-link-client-success" to="/client-success" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Client Success Stories</Link>
+              <Link data-testid="footer-link-service-ai" to="/#ai-service" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI as a Service</Link>
             </div>
           </div>
 
-          {/* AI Services */}
+          {/* AI as a Service: four clear offerings, one assessment door */}
           <div>
-            <p className="overline text-[#94a8be] mb-4">AI Services</p>
+            <p className="overline text-[#94a8be] mb-4">AI as a Service</p>
             <div className="space-y-2">
               <Link data-testid="footer-link-ai-readiness-assessment" to="/ai-readiness-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Readiness Assessment</Link>
-              <Link data-testid="footer-link-ai-governance" to="/ai-governance" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Governance</Link>
-              <Link data-testid="footer-link-ai-risk-assessment" to="/ai-risk-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Risk Assessment</Link>
-              <Link data-testid="footer-link-ai-security-assessment" to="/ai-security-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Security Assessment</Link>
+              <Link data-testid="footer-link-ai-governance" to="/ai-governance" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Governance &amp; Policy</Link>
               <Link data-testid="footer-link-microsoft-copilot-readiness" to="/microsoft-copilot-readiness" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Microsoft Copilot Readiness</Link>
-              <Link data-testid="footer-link-ai-policy-development" to="/ai-policy-development" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Policy Development</Link>
-              <Link data-testid="footer-link-ai-data-governance" to="/ai-data-governance" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Data Governance</Link>
-              <Link data-testid="footer-link-shadow-ai-risk-assessment" to="/shadow-ai-risk-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Shadow AI Risk Assessment</Link>
-              <Link data-testid="footer-link-ai-automation-consulting" to="/ai-automation-consulting" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Automation Consulting</Link>
-              <Link data-testid="footer-link-ai-adoption-strategy" to="/ai-adoption-strategy" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Adoption Strategy</Link>
-              <Link data-testid="footer-link-responsible-ai-consulting" to="/responsible-ai-consulting" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Responsible AI Consulting</Link>
+              <Link data-testid="footer-link-ai-automation" to="/ai-automation-consulting" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Automation &amp; Adoption</Link>
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* Navigate: essentials only */}
           <div>
             <p className="overline text-[#94a8be] mb-4">Navigate</p>
             <div className="space-y-2">
-              <button data-testid="footer-link-why" onClick={() => scrollTo("case-study")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Why Veracity</button>
-              <button data-testid="footer-link-approach" onClick={() => scrollTo("how-it-works")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">How It Works</button>
-              <button data-testid="footer-link-industries" onClick={() => scrollTo("industries")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Industries</button>
-              <button data-testid="footer-link-ai" onClick={() => scrollTo("ai-service")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI as a Service</button>
-              <button data-testid="footer-link-compliance" onClick={() => scrollTo("compliance")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">Compliance</button>
-              <button data-testid="footer-link-faq" onClick={() => scrollTo("faq")} className="block text-[#94a8be] hover:text-white text-sm transition-colors">FAQ</button>
               <Link data-testid="footer-link-bta" to="/business-technology-assessment" className="block text-[#0077B3] hover:text-white text-sm transition-colors font-medium">Business Technology Assessment</Link>
-              <Link data-testid="footer-link-free-network-assessment" to="/free-network-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Free Network Assessment</Link>
-              <Link data-testid="footer-link-2-free-hours" to="/2-free-hours" className="block text-[#94a8be] hover:text-white text-sm transition-colors">2 Free Hours of Support</Link>
-              <Link data-testid="footer-link-it-buyers-guide" to="/it-buyers-guide" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Free IT Buyers Guide</Link>
-              <Link data-testid="footer-link-mastering-ai" to="/mastering-ai" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Mastering AI (Free Book)</Link>
-              <Link data-testid="footer-link-maximizing-ai" to="/maximizing-ai" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Maximizing AI (Free Book)</Link>
-              <Link data-testid="footer-link-roi-calculator" to="/ai-roi-preview" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI ROI Calculator</Link>
-              <Link data-testid="footer-link-areas" to="/service-areas" className="block text-[#94a8be] hover:text-white text-sm transition-colors mt-1">Service Areas</Link>
+              <Link data-testid="footer-link-industries" to="/industries" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Industries</Link>
+              <Link data-testid="footer-link-areas" to="/service-areas" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Service Areas</Link>
               <Link data-testid="footer-link-resources" to="/resources" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Resources</Link>
               <Link data-testid="footer-link-about" to="/about" className="block text-[#94a8be] hover:text-white text-sm transition-colors">About Us</Link>
               <Link data-testid="footer-link-testimonials" to="/testimonials" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Testimonials</Link>
@@ -174,19 +152,14 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Affiliations */}
+          {/* Credentials: only verified, plain wording. Unverified CMMC, ISO,
+              CompTIA, and affiliation claims removed Dec 2026 pending proof. */}
           <div>
             <p className="overline text-[#94a8be] mb-4">Credentials</p>
             <div className="space-y-2 text-sm text-[#94a8be]">
-              <p data-testid="footer-credential-0">CMMC Registered Provider</p>
-              <p data-testid="footer-credential-1">ISO 27001 Aligned</p>
-              <p data-testid="footer-credential-2">CompTIA Security+ Certified</p>
-            </div>
-            <Separator className="my-4 bg-[#1e6bb8]" />
-            <p className="overline text-[#94a8be] mb-2">Affiliations</p>
-            <div className="space-y-1 text-sm text-[#94a8be]">
-              <p data-testid="footer-affiliation-agc">AGC of America</p>
-              <p data-testid="footer-affiliation-abc">ABC (Associated Builders and Contractors)</p>
+              <p data-testid="footer-credential-soc2">SOC 2</p>
+              <p>Compliance support for CMMC, HIPAA, and SOC 2</p>
+              <p>Serving the Twin Cities metro</p>
             </div>
           </div>
         </div>
@@ -195,7 +168,7 @@ export default function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <p data-testid="footer-copyright" className="text-[#94a8be]/60 text-xs">
-            &copy; {new Date().getFullYear()} Veracity Technologies. All rights reserved. &middot; Last updated December 2025
+            &copy; {new Date().getFullYear()} Veracity Technologies. All rights reserved. &middot; Last updated {new Date().toLocaleString("en-US", { month: "long", year: "numeric" })}
           </p>
           <div className="flex items-center gap-4 text-xs text-[#94a8be]/60">
             <Link data-testid="footer-privacy" to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
