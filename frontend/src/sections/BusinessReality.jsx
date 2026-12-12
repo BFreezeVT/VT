@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { Shield, Eye, Zap, ExternalLink, ArrowRight, Phone } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Button } from "../components/ui/button";
 import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
@@ -76,7 +77,6 @@ const columns = [
     stats: [
       { stat: 10.22, prefix: "$", suffix: "M", label: "Average Cost of a U.S. Data Breach", description: "The average cost of a U.S. data breach reached $10.22 million.", sourceOrg: "IBM", source: "Cost of a Data Breach Report", sourceYear: "2025", sourceUrl: "https://www.ibm.com/reports/data-breach" },
       { stat: 78, suffix: "%", label: "Of Breaches Involve Unauthorized Access", description: "Most breaches occur because someone gains access they should not have.", sourceOrg: "Flashpoint", source: "Global Threat Report", sourceYear: "2025", sourceUrl: "https://www.csoonline.com/article/4032035/ransomware-up-179-credential-theft-up-800-2025s-cyber-onslaught-intensifies.html" },
-      { stat: "1.8B", label: "Credentials Stolen in First Half of 2025", description: "Identity has become the primary attack surface for modern organizations.", sourceOrg: "Flashpoint", source: "Midyear Threat Report", sourceYear: "2025", sourceUrl: "https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/august/flashpoint-midyear-report-2025/" },
     ],
   },
   {
@@ -85,7 +85,6 @@ const columns = [
     color: "#f59e0b",
     stats: [
       { stat: 81, suffix: "%", label: "Of Employees Use Unapproved AI Tools", description: "AI adoption is occurring faster than governance.", sourceOrg: "UpGuard", source: "State of Shadow AI Report", sourceYear: "2025", sourceUrl: "https://www.upguard.com/resources/the-state-of-shadow-ai" },
-      { stat: 68, suffix: "%", label: "Of Employees Use Personal AI Accounts at Work", description: "Many organizations have little visibility into how AI is being used internally.", sourceOrg: "Menlo Security", source: "2025 AI Report", sourceYear: "2025", sourceUrl: "https://www.menlosecurity.com/press-releases/menlo-securitys-2025-report-uncovers-68-surge-in-shadow-generative-ai-usage-in-the-modern-enterprise" },
       { stat: 670, prefix: "$", suffix: "K", label: "Additional Cost from Shadow AI Incidents", description: "Unmanaged AI usage increases both security and compliance exposure.", sourceOrg: "IBM", source: "Cost of a Data Breach Research", sourceYear: "2025", sourceUrl: "https://deepstrike.io/blog/compromised-credential-statistics-2025" },
     ],
   },
@@ -96,7 +95,6 @@ const columns = [
     stats: [
       { stat: 74, suffix: "%", label: "Of Employees Say Automation Helps Them Work Faster", description: "Automation is quickly becoming a competitive necessity.", sourceOrg: "Vena Solutions", source: "Automation Statistics", sourceYear: "2025", sourceUrl: "https://www.venasolutions.com/blog/automation-statistics" },
       { stat: 77, suffix: "%", label: "Reduction in Workflow Cycle Times", description: "Automated workflows significantly accelerate business operations.", sourceOrg: "PS Global Consulting", source: "Workflow Automation Trends", sourceYear: "2025", sourceUrl: "https://psglobalconsulting.com/blog/2025-workflow-automation-trends-key-statistics-and-insights-for-success" },
-      { stat: "60-95%", label: "Reduction in Repetitive Administrative Tasks", description: "Automation allows teams to focus on higher-value work.", sourceOrg: "PS Global Consulting", source: "Workflow Automation Trends", sourceYear: "2025", sourceUrl: "https://psglobalconsulting.com/blog/2025-workflow-automation-trends-key-statistics-and-insights-for-success" },
     ],
   },
 ];
@@ -173,13 +171,13 @@ export default function BusinessReality() {
             Assess your organization’s technology maturity, cybersecurity posture, operational efficiency, and AI readiness.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
+            <Link
               data-testid="reality-cta-assess"
-              onClick={() => scrollTo("audit")}
-              className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12"
+              to="/business-technology-assessment"
+              className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12 inline-flex items-center justify-center"
             >
               Start Your Business Technology Assessment <ArrowRight className="w-4 h-4 ml-1" />
-            </Button>
+            </Link>
             {completed && (
               <a href="tel:9529417333">
                 <Button

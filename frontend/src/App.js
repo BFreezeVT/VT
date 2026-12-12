@@ -50,21 +50,13 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 // above stay eager so the first viewport renders from the main chunk. Each section
 // gets its own Suspense boundary (fallback null) so sections reveal independently as
 // their chunk arrives instead of one slow chunk holding up the whole page.
-const FreeAuditOffer = lazy(() => import("./sections/FreeAuditOffer"));
 const CoreServices = lazy(() => import("./sections/CoreServices"));
-const OurApproach = lazy(() => import("./sections/OurApproach"));
 const AIService = lazy(() => import("./sections/AIService"));
 const Industries = lazy(() => import("./sections/Industries"));
-const IntroStats = lazy(() => import("./sections/IntroStats"));
 const BusinessReality = lazy(() => import("./sections/BusinessReality"));
 const FreeTools = lazy(() => import("./sections/FreeTools"));
-const WhySpecializedIT = lazy(() => import("./sections/WhySpecializedIT"));
-const Compliance = lazy(() => import("./sections/Compliance"));
 const HowItWorks = lazy(() => import("./sections/HowItWorks"));
 const CaseStudy = lazy(() => import("./sections/CaseStudy"));
-const Credentials = lazy(() => import("./sections/Credentials"));
-const ProudPartners = lazy(() => import("./sections/ProudPartners"));
-const CyberGame = lazy(() => import("./sections/CyberGame"));
 const RiskReversal = lazy(() => import("./sections/RiskReversal"));
 const FAQSection = lazy(() => import("./sections/FAQSection"));
 const Footer = lazy(() => import("./sections/Footer"));
@@ -146,22 +138,14 @@ function HomePage() {
       <Navigation />
       <main role="main">
         <HeroSection />
+        <TrustIndicators />
         <LazySection><BusinessReality /></LazySection>
         <LazySection><FreeTools /></LazySection>
-        <TrustIndicators />
-        <LazySection><FreeAuditOffer /></LazySection>
         <LazySection><CoreServices /></LazySection>
-        <LazySection><OurApproach /></LazySection>
         <LazySection><AIService /></LazySection>
         <LazySection><Industries /></LazySection>
-        <LazySection><IntroStats /></LazySection>
-        <LazySection><WhySpecializedIT /></LazySection>
-        <LazySection><Compliance /></LazySection>
-        <LazySection><HowItWorks /></LazySection>
         <LazySection><CaseStudy /></LazySection>
-        <LazySection><Credentials /></LazySection>
-        <LazySection><ProudPartners /></LazySection>
-        <LazySection><CyberGame /></LazySection>
+        <LazySection><HowItWorks /></LazySection>
         <LazySection><RiskReversal /></LazySection>
         <LazySection><FAQSection /></LazySection>
       </main>

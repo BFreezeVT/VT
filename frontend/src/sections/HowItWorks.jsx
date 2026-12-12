@@ -1,33 +1,34 @@
-import { Calendar, Search, Rocket } from "lucide-react";
-import { Button } from "../components/ui/button";
+import { Link } from "react-router-dom";
 import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 const steps = [
   {
     num: "1",
-    icon: Calendar,
+    img: "/images/step-schedule.webp",
+    imgAlt: "Business owner on a discovery call from his office, calendar open",
     title: "Schedule",
-    desc: "Book a free discovery call to discuss your current IT setup, challenges, and goals. No pressure, no commitment.",
+    desc: "Book a discovery call to discuss your current IT setup, challenges, and goals. No pressure, no commitment.",
   },
   {
     num: "2",
-    icon: Search,
+    img: "/images/step-assess.webp",
+    imgAlt: "Consultant walking a business owner through assessment findings and security score",
     title: "Assess",
-    desc: "We perform a comprehensive assessment of your systems, security, and operations - uncovering hidden risks and inefficiencies.",
+    desc: "We perform a comprehensive assessment of your systems, security, and operations, uncovering hidden risks and inefficiencies.",
   },
   {
     num: "3",
-    icon: Rocket,
+    img: "/images/step-implement.webp",
+    imgAlt: "Veracity team rolling out the new setup while the owner watches with relief",
     title: "Implement",
-    desc: "Receive a customized technology blueprint aligned to your business objectives. We handle the transition - you focus on growth.",
+    desc: "Receive a customized technology blueprint aligned to your business objectives. We handle the transition, you focus on growth.",
   },
 ];
 
 export default function HowItWorks() {
-  // The "Book Your Free Discovery Call" button only renders after the
-  // visitor has completed an assessment or submitted a form.
+  // The discovery call button only renders after the visitor has
+  // completed an assessment or submitted a form.
   const completed = useAssessmentCompleted();
-  const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
   return (
     <section
@@ -51,31 +52,39 @@ export default function HowItWorks() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+        <div className="relative grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+          {/* Connecting path behind the step cards on desktop */}
+          <div className="hidden md:block absolute top-24 left-[18%] right-[18%] border-t-2 border-dashed border-[#0077B3]/40" aria-hidden="true" />
           {steps.map((step, i) => (
             <div
               key={step.num}
               data-testid={`step-${i}`}
-              className="text-center group"
+              className="relative text-center group bg-white/[0.04] border border-white/10 rounded-lg overflow-hidden"
             >
-              <div className="w-16 h-16 mx-auto mb-4 rounded-full border-2 border-[#0077B3]/30 bg-[#0077B3]/5 flex items-center justify-center group-hover:border-[#0077B3] group-hover:bg-[#0077B3]/10 transition-all">
-                <span className="stat-number text-2xl text-[#0077B3]">{step.num}</span>
+              <div className="relative">
+                <img src={step.img} alt={step.imgAlt} loading="lazy" width={800} height={600} className="w-full h-44 object-cover" />
+                <span className="stat-number absolute -bottom-5 left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-[#0077B3] text-white text-lg flex items-center justify-center border-2 border-[#16283f]">{step.num}</span>
               </div>
-              <h3 className="text-white font-bold text-lg mb-2" style={{ fontFamily: "Outfit" }}>{step.title}</h3>
-              <p className="text-[#94a8be] text-sm leading-relaxed">{step.desc}</p>
+              <div className="px-6 pt-9 pb-6">
+                <h3 className="text-white font-bold text-lg mb-2" style={{ fontFamily: "Outfit" }}>{step.title}</h3>
+                <p className="text-[#94a8be] text-sm leading-relaxed">{step.desc}</p>
+              </div>
             </div>
           ))}
         </div>
 
         <div className="text-center">
           {completed && (
-            <Button
-              data-testid="how-it-works-cta"
-              onClick={() => scrollTo("audit")}
-              className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12"
-            >
-              Book Your Free Discovery Call
-            </Button>
+            <>
+              <p className="text-white font-semibold text-base mb-4">Wish to learn more?</p>
+              <Link
+                data-testid="how-it-works-cta"
+                to="/discovery-call"
+                className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12 inline-flex items-center justify-center"
+              >
+                Book a Discovery Call
+              </Link>
+            </>
           )}
           <p className="text-[#94a8be]/60 text-xs mt-3">Or call (952) 941-7333</p>
         </div>

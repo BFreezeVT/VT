@@ -1,4 +1,4 @@
-import { Monitor, Shield, RefreshCw, Lightbulb, FileCheck, ArrowRight } from "lucide-react";
+import { Monitor, Shield, RefreshCw, Lightbulb, FileCheck, ArrowRight, HardHat, CreditCard, Server, HeartPulse } from "lucide-react";
 import { Link } from "react-router-dom";
 
 
@@ -95,7 +95,7 @@ export default function CoreServices() {
             </Link>
           ))}
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto mb-12">
           {services.slice(3).map((svc, i) => (
             <Link
               key={svc.title}
@@ -119,6 +119,38 @@ export default function CoreServices() {
               </span>
             </Link>
           ))}
+        </div>
+
+        {/* Compliance strip - folded in from the former standalone Compliance section */}
+        <div id="compliance" data-testid="compliance-strip" className="border-t border-[#1c2f4a]/10 pt-10">
+          <h3 className="text-center text-[#1c2f4a] font-bold text-xl mb-2" style={{ fontFamily: "Outfit" }}>
+            Compliance that supports growth, not just audits.
+          </h3>
+          <p className="text-center text-[#3a5068] text-sm max-w-2xl mx-auto mb-8">
+            From CMMC to HIPAA to SOC 2, we build compliance into your systems so you are always audit-ready, reducing exposure while keeping your business moving forward.
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
+            {[
+              { icon: Shield, title: "CMMC", link: "/resources/cmmc-compliance-guide-defense-contractors" },
+              { icon: FileCheck, title: "ISO 27001", link: "/resources/what-is-iso-27001" },
+              { icon: HeartPulse, title: "HIPAA", link: "/resources/hipaa-compliance-small-healthcare-practices" },
+              { icon: HardHat, title: "OSHA", link: "/resources/what-is-osha-digital-recordkeeping-compliance" },
+              { icon: CreditCard, title: "Payment Fraud Prevention" },
+              { icon: Server, title: "BMS/IACS Security" },
+            ].map((item) => {
+              const inner = (
+                <>
+                  <item.icon className="w-6 h-6 text-[#0077B3] mx-auto mb-2" />
+                  <p className="text-[#1c2f4a] font-semibold text-sm">{item.title}</p>
+                </>
+              );
+              return item.link ? (
+                <Link key={item.title} to={item.link} className="group hover:-translate-y-0.5 transition-transform">{inner}</Link>
+              ) : (
+                <div key={item.title}>{inner}</div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

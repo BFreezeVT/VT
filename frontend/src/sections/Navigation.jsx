@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Phone, Menu, X, ClipboardCheck } from "lucide-react";
 import { Button } from "../components/ui/button";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
 export default function Navigation() {
@@ -9,6 +9,7 @@ export default function Navigation() {
   // The mobile "Book a Discovery Call" link only renders after the visitor
   // has completed an assessment or submitted a form.
   const completed = useAssessmentCompleted();
+  const navigate = useNavigate();
 
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
@@ -46,7 +47,7 @@ export default function Navigation() {
           </a>
           <Button
             data-testid="nav-cta"
-            onClick={() => scrollTo("audit")}
+            onClick={() => navigate("/business-technology-assessment")}
             className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-sm px-5"
           >
             Get Free Assessment
@@ -66,7 +67,6 @@ export default function Navigation() {
       <div className="hidden lg:block border-t border-[#e8f0f8]">
         <div className="max-w-7xl mx-auto px-6 h-11 flex items-center gap-5">
           <button data-testid="nav-ai" onClick={() => scrollTo("core-services")} className={sectionLink}>Services</button>
-          <button data-testid="nav-approach" onClick={() => scrollTo("approach")} className={sectionLink}>Approach</button>
           <button data-testid="nav-industries" onClick={() => scrollTo("industries")} className={sectionLink}>Industries</button>
           <button data-testid="nav-compliance" onClick={() => scrollTo("compliance")} className={sectionLink}>Compliance</button>
           <button data-testid="nav-faq" onClick={() => scrollTo("faq")} className={sectionLink}>FAQ</button>
@@ -87,10 +87,9 @@ export default function Navigation() {
       {/* Mobile menu */}
       {mobileOpen && (
         <div data-testid="mobile-menu" className="lg:hidden bg-white border-t border-[#e8f0f8] px-6 py-6 space-y-4 max-h-[calc(100vh-4rem)] overflow-y-auto">
-          <button data-testid="mobile-nav-why" onClick={() => scrollTo("why-it")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Why Us</button>
-          <button data-testid="mobile-nav-approach" onClick={() => scrollTo("approach")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Approach</button>
+          <button data-testid="mobile-nav-why" onClick={() => scrollTo("case-study")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Why Us</button>
           <button data-testid="mobile-nav-industries" onClick={() => scrollTo("industries")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Industries</button>
-          <button data-testid="mobile-nav-ai" onClick={() => scrollTo("ai-service")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Services</button>
+          <button data-testid="mobile-nav-ai" onClick={() => scrollTo("core-services")} className="block text-[#33475e] hover:text-[#0077B3] text-sm font-semibold">Services</button>
           <p className="text-[#0a1220] font-bold text-sm pt-2">AI Services</p>
           <div className="space-y-2 pl-3">
             <Link to="/ai-readiness-assessment" data-testid="mobile-nav-ai-readiness-assessment" className="block text-[#33475e] hover:text-[#0077B3] text-sm">AI Readiness Assessment</Link>
@@ -125,7 +124,7 @@ export default function Navigation() {
           </a>
           <Button
             data-testid="mobile-nav-cta"
-            onClick={() => scrollTo("audit")}
+            onClick={() => { setMobileOpen(false); navigate("/business-technology-assessment"); }}
             className="w-full bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold"
           >
             Get Free Assessment
