@@ -2,10 +2,10 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Input } from "../components/ui/input";
 import { Button } from "../components/ui/button";
-import { CheckCircle, ChevronRight, ChevronLeft, ClipboardCheck, Brain, AlertTriangle, Download, Mail } from "lucide-react";
+import { CheckCircle, ChevronRight, ChevronLeft, ClipboardCheck, Brain, AlertTriangle, Download, Mail, PiggyBank, ShieldAlert } from "lucide-react";
 import { useLeadSubmit } from "../hooks/useLeadSubmit";
 import { markAssessmentComplete } from "../lib/assessmentCompletion";
-import { ASSESSMENT_TRACKS, INTAKE_QUESTIONS, GAP_GUIDANCE } from "../lib/assessmentTracks";
+import { ASSESSMENT_TRACKS, INTAKE_QUESTIONS, GAP_GUIDANCE, AREA_FIX_GUIDANCE, getSeverityBand, estimateDowntimeSavings, estimateAutomationSavings } from "../lib/assessmentTracks";
 import { generateAssessmentPDF, getAssessmentPDFBase64 } from "../lib/generateAssessmentPDF";
 import { emailReport } from "../lib/emailReport";
 
@@ -15,10 +15,10 @@ import { emailReport } from "../lib/emailReport";
 // after email submission, with an unchecked weekly-tips opt-in. Completing
 // either assessment sets the completion flag that unlocks schedule buttons.
 function getScoreLabel(pct) {
-  if (pct >= 80) return { label: "Strong", color: "#10b981" };
-  if (pct >= 50) return { label: "Developing", color: "#eab308" };
-  return { label: "Needs Attention", color: "#ef4444" };
+  return getSeverityBand(pct);
 }
+
+const money = (n) => "$" + Math.round(n).toLocaleString("en-US");
 
 function ScoreRing({ score, size = 160 }) {
   const s = getScoreLabel(score);
@@ -54,6 +54,7 @@ export default function FreeAuditOffer({ track = "technology" }) {
   const [weeklyTips, setWeeklyTips] = useState(false);
   const [emailingReport, setEmailingReport] = useState(false);
   const [reportEmailStatus, setReportEmailStatus] = useState(null);
+  const [savingsInputs, setSavingsInputs] = useState({ hourlyCost: "", hoursPerYear: "", hoursPerWeek: "", hourlyRate: "" });
 
   useEffect(() => {
     if (stage === "results") markAssessmentComplete();
@@ -78,6 +79,9 @@ export default function FreeAuditOffer({ track = "technology" }) {
   }));
   const overallScore = Math.round(areaScores.reduce((sum, a) => sum + a.score, 0) / areaScores.length);
   const topGaps = [...areaScores].sort((a, b) => a.score - b.score).slice(0, 3);
+  const seriousRisks = areaScores.filter((a) => a.score < 50).sort((a, b) => a.score - b.score);
+  const riskList = (seriousRisks.length ? seriousRisks : topGaps).slice(0, 4);
+  const savings = track === "ai" ? estimateAutomationSavings(savingsInputs) : estimateDowntimeSavings(savingsInputs);
 
   const selectAnswer = (id, option) => {
     const value = typeof option === "string" ? { text: option } : option;
@@ -117,7 +121,7 @@ export default function FreeAuditOffer({ track = "technology" }) {
     overallScore,
     scoreLabel: getScoreLabel(overallScore).label,
     subScores: areaScores.map(({ area, score }) => ({ label: area, score })),
-    topGaps: topGaps.map((g) => ({ label: g.area, score: g.score, desc: g.guidance, opportunity: g.guidance })),
+    topGaps: topGaps.map((g) => { const f = AREA_FIX_GUIDANCE[g.area]; return { label: g.area, score: g.score, desc: f ? `${f.risk} Fix path: ${f.steps.join(" ")} Veracity service: ${f.serviceName}.` : g.guidance, opportunity: g.guidance }; }),
     topOpportunities: topGaps.map((g) => ({ label: g.area, score: g.score, opportunity: g.guidance })),
     roi: null,
   });
@@ -260,6 +264,18 @@ export default function FreeAuditOffer({ track = "technology" }) {
               <Input name="name" placeholder="Your name" required className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
               <Input name="phone" type="tel" placeholder="Phone" required className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
               <Input name="email" type="email" placeholder="Email" required className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+              {track === "ai" ? (
+                <div className="grid grid-cols-2 gap-3">
+                  <Input name="manual_hours" type="number" min="0" placeholder="Manual hours/week (optional)" value={savingsInputs.hoursPerWeek} onChange={(e) => setSavingsInputs((v) => ({ ...v, hoursPerWeek: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                  <Input name="hourly_rate" type="number" min="0" placeholder="Loaded $/hour (optional)" value={savingsInputs.hourlyRate} onChange={(e) => setSavingsInputs((v) => ({ ...v, hourlyRate: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                </div>
+              ) : (
+                <div className="grid grid-cols-2 gap-3">
+                  <Input name="downtime_cost" type="number" min="0" placeholder="Downtime $/hour (optional)" value={savingsInputs.hourlyCost} onChange={(e) => setSavingsInputs((v) => ({ ...v, hourlyCost: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                  <Input name="downtime_hours" type="number" min="0" placeholder="Downtime hrs/year (optional)" value={savingsInputs.hoursPerYear} onChange={(e) => setSavingsInputs((v) => ({ ...v, hoursPerYear: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                </div>
+              )}
+              <p className="text-[#c0cfe0]/50 text-xs">Optional numbers power a savings estimate on your results. Leave blank and results still show.</p>
               <label className="flex items-start gap-3 cursor-pointer">
                 <input
                   type="checkbox"
@@ -328,29 +344,80 @@ export default function FreeAuditOffer({ track = "technology" }) {
               {areaScores.map((item) => {
                 const s = getScoreLabel(item.score);
                 return (
-                  <div key={item.area} className="bg-white/[0.03] border border-white/10 rounded-md p-4 text-center">
+                  <div key={item.area} className="bg-white/[0.03] rounded-md p-4 text-center" style={{ border: `1px solid ${s.color}55` }}>
                     <p className="stat-number text-2xl text-white">{item.score}</p>
                     <p className="text-[#c0cfe0] text-xs mt-1">{item.area}</p>
-                    <p className="text-[10px] mt-0.5" style={{ color: s.color }}>{s.label}</p>
+                    <span className="inline-block text-[10px] font-bold uppercase tracking-wide mt-1.5 px-2 py-0.5 rounded-full" style={{ color: s.color, background: `${s.color}1a` }}>{s.label}</span>
                   </div>
                 );
               })}
             </div>
 
             <div className="mb-12">
-              <h3 className="text-white font-bold text-lg mb-4 flex items-center gap-2" style={{ fontFamily: "Outfit" }}>
-                <AlertTriangle className="w-5 h-5 text-[#ef4444]" /> Top Gaps To Close First
+              <h3 className="text-white font-bold text-lg mb-1 flex items-center gap-2" style={{ fontFamily: "Outfit" }}>
+                <ShieldAlert className="w-5 h-5 text-[#ef4444]" /> {seriousRisks.length ? "Serious Risks To Fix First" : "Top Gaps To Close First"}
               </h3>
+              <p className="text-[#c0cfe0] text-xs mb-4">Bands: 80 to 100 Strong, 50 to 79 Watch, below 50 Serious risk. Guidance first, with the Veracity service that maps to each fix.</p>
               <div className="space-y-3">
-                {topGaps.map((gap) => (
-                  <div key={gap.area} className="p-4 rounded-md bg-[#ef4444]/5 border border-[#ef4444]/10">
-                    <div className="flex items-center justify-between mb-1">
-                      <p className="text-white text-sm font-medium">{gap.area}</p>
-                      <span className="text-xs font-semibold" style={{ color: getScoreLabel(gap.score).color }}>{gap.score}/100</span>
+                {riskList.map((gap) => {
+                  const f = AREA_FIX_GUIDANCE[gap.area];
+                  const band = getScoreLabel(gap.score);
+                  return (
+                    <div key={gap.area} className="p-4 rounded-md bg-white/[0.03]" style={{ border: `1px solid ${band.color}44` }}>
+                      <div className="flex items-center justify-between mb-1">
+                        <p className="text-white text-sm font-medium">{gap.area}</p>
+                        <span className="text-xs font-bold" style={{ color: band.color }}>{gap.score}/100 {band.label}</span>
+                      </div>
+                      <p className="text-[#c0cfe0] text-xs leading-relaxed mb-2">{f ? f.risk : gap.guidance}</p>
+                      {f && (
+                        <>
+                          <p className="text-white text-xs font-semibold mb-1">How to navigate the fix:</p>
+                          <ul className="list-disc list-inside text-[#c0cfe0] text-xs leading-relaxed mb-2">
+                            {f.steps.map((step) => <li key={step}>{step}</li>)}
+                          </ul>
+                          <p className="text-xs text-[#c0cfe0]">
+                            Veracity path: <Link to={f.servicePath} className="text-[#0077B3] font-semibold hover:underline">{f.serviceName}</Link>
+                          </p>
+                        </>
+                      )}
                     </div>
-                    <p className="text-[#c0cfe0] text-xs leading-relaxed">{gap.guidance}</p>
-                  </div>
-                ))}
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="mb-12 p-5 rounded-md bg-[#0077B3]/5 border border-[#0077B3]/20">
+              <h3 className="text-white font-bold text-lg mb-2 flex items-center gap-2" style={{ fontFamily: "Outfit" }}>
+                <PiggyBank className="w-5 h-5 text-[#0077B3]" /> Potential Cost Savings From Fixing This
+              </h3>
+              {savings ? (
+                <>
+                  <p className="text-white text-2xl font-extrabold mb-1">{money(savings.low)} to {money(savings.high)} <span className="text-sm font-medium text-[#c0cfe0]">per year, estimated</span></p>
+                  {track === "ai" ? (
+                    <p className="text-[#c0cfe0] text-xs leading-relaxed">Math: {savingsInputs.hoursPerWeek} manual hours per week is {savings.annualHours.toLocaleString("en-US")} hours per year at {money(Number(savingsInputs.hourlyRate))} per hour. {savings.assumptions}</p>
+                  ) : (
+                    <p className="text-[#c0cfe0] text-xs leading-relaxed">Math: {savingsInputs.hoursPerYear} downtime hours per year at {money(Number(savingsInputs.hourlyCost))} per hour is {money(savings.annualExposure)} of annual exposure. {savings.assumptions}</p>
+                  )}
+                </>
+              ) : (
+                <p className="text-[#c0cfe0] text-xs leading-relaxed mb-3">
+                  {track === "ai"
+                    ? "Add two numbers to estimate automation savings: hours per week spent on repetitive manual work, and a loaded hourly rate. No numbers, no invented claim."
+                    : "Add two numbers to estimate downtime savings: what one hour of downtime costs, and roughly how many downtime hours happen in a year. No numbers, no invented claim."}
+                </p>
+              )}
+              <div className="grid grid-cols-2 gap-3 mt-3">
+                {track === "ai" ? (
+                  <>
+                    <Input type="number" min="0" placeholder="Manual hours/week" value={savingsInputs.hoursPerWeek} onChange={(e) => setSavingsInputs((v) => ({ ...v, hoursPerWeek: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                    <Input type="number" min="0" placeholder="Loaded $/hour" value={savingsInputs.hourlyRate} onChange={(e) => setSavingsInputs((v) => ({ ...v, hourlyRate: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                  </>
+                ) : (
+                  <>
+                    <Input type="number" min="0" placeholder="Downtime $/hour" value={savingsInputs.hourlyCost} onChange={(e) => setSavingsInputs((v) => ({ ...v, hourlyCost: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                    <Input type="number" min="0" placeholder="Downtime hrs/year" value={savingsInputs.hoursPerYear} onChange={(e) => setSavingsInputs((v) => ({ ...v, hoursPerYear: e.target.value }))} className="bg-white/5 border-white/10 text-white placeholder:text-[#c0cfe0]/40 rounded-md h-11" />
+                  </>
+                )}
               </div>
             </div>
 

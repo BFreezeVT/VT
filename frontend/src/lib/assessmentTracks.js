@@ -170,3 +170,111 @@ export const GAP_GUIDANCE = {
   "AI Usage": "Informal AI use is the risky middle. Employees get the productivity, the business gets the exposure.",
   "Data Readiness": "Scattered data limits every AI and reporting effort. Centralizing with role-based access unlocks both.",
 };
+
+// Severity bands shared by overall and per-area scores.
+export function getSeverityBand(score) {
+  if (score >= 80) return { label: "Strong", color: "#10b981" };
+  if (score >= 50) return { label: "Watch", color: "#eab308" };
+  return { label: "Serious risk", color: "#ef4444" };
+}
+
+// Per-area fix guidance: the risk in plain business language, concrete
+// steps to navigate the fix, and the Veracity service area that maps to it.
+// Links point to existing service pages only.
+const fix = (risk, steps, serviceName, servicePath) => ({ risk, steps, serviceName, servicePath });
+
+export const AREA_FIX_GUIDANCE = {
+  "Technology Infrastructure": fix(
+    "Aging or inconsistent core technology causes slow days, surprise failures, and staff workarounds that quietly cost capacity.",
+    ["Inventory network, server, and workstation age and warranty status.", "Standardize replacements on a rolling schedule instead of emergency buys.", "Confirm the network supports current head count and cloud tools."],
+    "Technology Implementation", "/services/managed-it-services"),
+  "Managed IT Maturity": fix(
+    "Break-fix support means problems set the agenda and small issues become outages before anyone owns them.",
+    ["Name one owner for day-to-day IT, internal or managed.", "Move patching, monitoring, and backups to a proactive schedule.", "Track repeat issues so root causes get fixed, not just symptoms."],
+    "Proactive Technology Management", "/services/managed-it-services"),
+  "Cybersecurity Readiness": fix(
+    "Basic protection leaves the most common attack paths, phishing and ransomware, open to a single bad click.",
+    ["Layer endpoint protection, email filtering, and monitoring.", "Test staff with phishing simulations and short training.", "Review cyber insurance requirements against current controls."],
+    "Security, Continuity, and Infrastructure Services", "/services/cybersecurity-services"),
+  "Compliance Readiness": fix(
+    "Documentation gaps are where audit findings and lost deals come from, especially when clients ask for proof.",
+    ["List the frameworks that apply, such as SOC 2, HIPAA, or CMMC.", "Document policies and evidence in one place, kept current.", "Close the highest-risk gaps before an auditor or client asks."],
+    "Security, Continuity, and Infrastructure Services", "/services/compliance-services"),
+  "Business Continuity": fix(
+    "Recovery speed decides whether an outage is an inconvenience or a revenue event with payroll still running.",
+    ["Define how long the business can be down before it hurts.", "Put a written recovery plan in place with owners and order of restore.", "Test the plan at least once a year."],
+    "Security, Continuity, and Infrastructure Services", "/services/disaster-recovery-business-continuity"),
+  "Strategic Technology Planning": fix(
+    "Reactive purchasing costs more over time and leaves leadership surprised by replacements and renewals.",
+    ["Build a 12 to 24 month technology roadmap tied to business goals.", "Budget replacements and renewals before they become emergencies.", "Review the roadmap with leadership quarterly."],
+    "Strategic Technology and vCIO Services", "/services/it-consulting-vcio"),
+  "Backup and Recovery": fix(
+    "Untested backups are a hope, not a plan. The first real test should not be the day of a ransomware event.",
+    ["Confirm backups cover servers, cloud data, and email.", "Run and document a restore test within the next 90 days.", "Keep one copy isolated from the main network."],
+    "Security, Continuity, and Infrastructure Services", "/services/disaster-recovery-business-continuity"),
+  "Access Security": fix(
+    "Missing MFA and lingering former-employee or vendor accounts are the easiest doors for attackers, and the cheapest to close.",
+    ["Enforce MFA on email, remote access, and admin accounts first.", "Remove or disable accounts the same day someone leaves.", "Review vendor access quarterly and cut what is not needed."],
+    "Security, Continuity, and Infrastructure Services", "/services/cybersecurity-services"),
+  "AI Readiness": fix(
+    "Uneven foundations mean AI spending lands on scattered data and unclear ownership, so results disappoint.",
+    ["Pick one or two use cases tied to a measurable business outcome.", "Confirm data quality and access for those use cases first.", "Name an owner for AI adoption and results."],
+    "AI as a Service", "/ai-readiness-assessment"),
+  "AI Governance": fix(
+    "Informal guidelines rarely hold when someone pastes client data into a chatbot. One leak can become a compliance event.",
+    ["Publish a written AI acceptable use policy.", "Maintain an approved tools list with data handling rules.", "Train staff on what data never goes into AI tools."],
+    "AI as a Service", "/ai-governance"),
+  "AI Security": fix(
+    "Uncontrolled AI tools leak data quietly, often through well-meaning employees trying to move faster.",
+    ["Standardize on approved tools with data controls enforced.", "Block or monitor unapproved AI services on the network.", "Review what data each approved tool can access."],
+    "AI as a Service", "/ai-security-assessment"),
+  "AI Risk Management": fix(
+    "Uninventoried AI risk becomes compliance and accuracy risk, discovered by a client or auditor instead of leadership.",
+    ["Inventory where AI is used across the business.", "Rate each use by data sensitivity and client exposure.", "Assign owners and review the inventory quarterly."],
+    "AI as a Service", "/ai-risk-assessment"),
+  "Microsoft Copilot Readiness": fix(
+    "Copilot surfaces whatever permissions allow. Loose SharePoint and OneDrive access can expose files people should not see.",
+    ["Audit SharePoint and OneDrive permissions before rollout.", "Apply least-privilege access by role and department.", "Pilot Copilot with one group, then expand."],
+    "AI as a Service", "/microsoft-copilot-readiness"),
+  "Workflow Automation": fix(
+    "Manual repetition is a hidden tax on capacity. Skilled staff spend hours on work software can do in minutes.",
+    ["Measure the highest-volume repetitive workflow first.", "Automate that one workflow and track hours returned.", "Use the win to fund the next automation."],
+    "AI as a Service", "/ai-automation-consulting"),
+  "AI Usage": fix(
+    "Informal AI use is the risky middle: employees get the productivity, the business carries the exposure.",
+    ["Survey which AI tools employees already use.", "Bring the useful ones under approved, governed accounts.", "Set clear rules for client and company data."],
+    "AI as a Service", "/shadow-ai-risk-assessment"),
+  "Data Readiness": fix(
+    "Scattered data limits every AI and reporting effort, and makes access control nearly impossible to prove.",
+    ["Centralize company data into managed locations.", "Set role-based access and remove broad sharing links.", "Clean up duplicates and stale files before AI rollout."],
+    "AI as a Service", "/ai-data-governance"),
+};
+
+// Savings estimates: transparent ranges from numbers the visitor provides.
+// No default dollar claims. Returns null when inputs are missing so the UI
+// can ask for the input instead of fabricating a figure.
+export function estimateDowntimeSavings({ hourlyCost, hoursPerYear } = {}) {
+  const cost = Number(hourlyCost);
+  const hours = Number(hoursPerYear);
+  if (!Number.isFinite(cost) || cost <= 0 || !Number.isFinite(hours) || hours <= 0) return null;
+  const annualExposure = cost * hours;
+  return {
+    annualExposure,
+    low: Math.round(annualExposure * 0.25),
+    high: Math.round(annualExposure * 0.5),
+    assumptions: "Assumes stronger continuity, backups, and proactive management avoid 25 to 50 percent of current downtime hours. Estimate only, based on the hourly cost and downtime hours provided.",
+  };
+}
+
+export function estimateAutomationSavings({ hoursPerWeek, hourlyRate } = {}) {
+  const hours = Number(hoursPerWeek);
+  const rate = Number(hourlyRate);
+  if (!Number.isFinite(hours) || hours <= 0 || !Number.isFinite(rate) || rate <= 0) return null;
+  const annualHours = hours * 52;
+  return {
+    annualHours,
+    low: Math.round(annualHours * rate * 0.3),
+    high: Math.round(annualHours * rate * 0.6),
+    assumptions: "Assumes automation captures 30 to 60 percent of the repetitive hours provided, across 52 weeks, at the loaded hourly rate provided. Estimate only.",
+  };
+}
