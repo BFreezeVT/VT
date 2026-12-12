@@ -231,7 +231,7 @@ export const AREA_FIX_GUIDANCE = {
   "AI Security": fix(
     "Uncontrolled AI tools leak data quietly, often through well-meaning employees trying to move faster.",
     ["Standardize on approved tools with data controls enforced.", "Block or monitor unapproved AI services on the network.", "Review what data each approved tool can access."],
-    "AI as a Service", "/ai-security-assessment"),
+    "AI as a Service", "/ai-governance"),
   "AI Risk Management": fix(
     "Uninventoried AI risk becomes compliance and accuracy risk, discovered by a client or auditor instead of leadership.",
     ["Inventory where AI is used across the business.", "Rate each use by data sensitivity and client exposure.", "Assign owners and review the inventory quarterly."],
@@ -247,7 +247,7 @@ export const AREA_FIX_GUIDANCE = {
   "AI Usage": fix(
     "Informal AI use is the risky middle: employees get the productivity, the business carries the exposure.",
     ["Survey which AI tools employees already use.", "Bring the useful ones under approved, governed accounts.", "Set clear rules for client and company data."],
-    "AI as a Service", "/shadow-ai-risk-assessment"),
+    "AI as a Service", "/ai-governance"),
   "Vendor AI Risk": fix(
     "CRM, email, and project tools keep adding AI features that process company data, often without clear disclosure or retention limits.",
     ["Inventory vendor tools with embedded AI features.", "Review each vendor data handling, retention, and training terms.", "Turn off or contractually control features that touch sensitive data."],
@@ -255,7 +255,7 @@ export const AREA_FIX_GUIDANCE = {
   "Data Exposure": fix(
     "A single employee pasting client data into a public chatbot can create a compliance violation no traditional audit catches.",
     ["Standardize on approved AI tools with data controls enforced.", "Block or monitor public AI services for sensitive data.", "Train staff on what data never goes into AI tools."],
-    "AI as a Service", "/ai-security-assessment"),
+    "AI as a Service", "/ai-governance"),
   "AI Compliance": fix(
     "AI usage that conflicts with SOC 2, HIPAA, or CMMC obligations becomes an audit finding or a lost client questionnaire.",
     ["Map AI use cases against the frameworks that apply.", "Document approved tools, data rules, and owners.", "Keep evidence current so client questions get fast answers."],
@@ -263,11 +263,11 @@ export const AREA_FIX_GUIDANCE = {
   "AI Accuracy and Oversight": fix(
     "Over-reliance on unmonitored automation fails silently or sends inaccurate output to clients and decisions.",
     ["Add a human review step to every client-facing AI workflow.", "Spot-check AI output quality on a schedule.", "Assign an owner for each automated process."],
-    "AI as a Service", "/responsible-ai-consulting"),
+    "AI as a Service", "/ai-governance"),
   "Data Readiness": fix(
     "Scattered data limits every AI and reporting effort, and makes access control nearly impossible to prove.",
     ["Centralize company data into managed locations.", "Set role-based access and remove broad sharing links.", "Clean up duplicates and stale files before AI rollout."],
-    "AI as a Service", "/ai-data-governance"),
+    "AI as a Service", "/ai-governance"),
 };
 
 // Savings estimates: transparent ranges from numbers the visitor provides.

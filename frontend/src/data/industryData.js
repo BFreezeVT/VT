@@ -78,7 +78,7 @@ const industryData = [
     testimonialIndices: [0, 1, 4],
     aiLinks: [
       { slug: "ai-automation-consulting", label: "AI Automation for Contractors" },
-      { slug: "ai-adoption-strategy", label: "AI Readiness for Construction Companies" },
+      { slug: "ai-automation-consulting", label: "AI Automation & Adoption for Construction Companies" },
     ],
     ctaText: "Get Your Free Construction IT Audit",
     metaTitle: "Construction IT & Cybersecurity | Veracity Technologies",
@@ -119,8 +119,8 @@ const industryData = [
     ],
     testimonialIndices: [4, 9, 7],
     aiLinks: [
-      { slug: "ai-security-assessment", label: "AI Security for Manufacturing" },
-      { slug: "shadow-ai-risk-assessment", label: "Shadow AI Risk for Manufacturers" },
+      { slug: "ai-governance", label: "AI Governance & Policy for Manufacturing" },
+      { slug: "ai-readiness-assessment", label: "AI Readiness Assessment for Manufacturers" },
     ],
     ctaText: "Get Your Free Manufacturing Security Audit",
     metaTitle: "Manufacturing IT & OT Security | Veracity Technologies",
@@ -162,7 +162,7 @@ const industryData = [
     testimonialIndices: [8, 3, 6],
     aiLinks: [
       { slug: "ai-readiness-assessment", label: "AI Readiness and Risk Assessment for Regulated Firms" },
-      { slug: "responsible-ai-consulting", label: "Responsible AI for High-Compliance Orgs" },
+      { slug: "ai-governance", label: "AI Governance & Policy for High-Compliance Orgs" },
     ],
     ctaText: "Get Your Free Compliance Security Audit",
     metaTitle: "High-Compliance IT & Cybersecurity | Veracity Technologies",
