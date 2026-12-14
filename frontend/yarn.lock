@@ -2454,18 +2454,18 @@
     "@radix-ui/react-compose-refs" "1.1.7"
     "@radix-ui/utils" "0.0.5"
 
-"@radix-ui/react-switch@^1.2.2":
-  version "1.2.6"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-switch/-/react-switch-1.2.6.tgz#ff79acb831f0d5ea9216cfcc5b939912571358e3"
-  integrity sha512-bByzr1+ep1zk4VubeEVViV592vu2lHE2BZY5OnzehZqOOgogN80+mNtCqPkhn2gklJqOpxWgPoYTSnhBCqpOXQ==
+"@radix-ui/react-switch@^1.4.4":
+  version "1.4.4"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-switch/-/react-switch-1.4.4.tgz#b403d2372bbb5356807f30a06530faa9092847e0"
+  integrity sha512-KreHbPu1hSLCgtyOPtOz5ZncgNxFMpc7UqUcFtnSM2Jnh1PvauTzPUH6QBXRJO+gsQcYExrcEib42PNt/jl1fA==
   dependencies:
-    "@radix-ui/primitive" "1.1.3"
-    "@radix-ui/react-compose-refs" "1.1.2"
-    "@radix-ui/react-context" "1.1.2"
-    "@radix-ui/react-primitive" "2.1.3"
-    "@radix-ui/react-use-controllable-state" "1.2.2"
-    "@radix-ui/react-use-previous" "1.1.1"
-    "@radix-ui/react-use-size" "1.1.1"
+    "@radix-ui/react-compose-refs" "1.1.7"
+    "@radix-ui/react-context" "1.3.2"
+    "@radix-ui/react-primitive" "2.2.3"
+    "@radix-ui/react-use-controllable-state" "1.3.3"
+    "@radix-ui/react-use-is-hydrated" "0.1.5"
+    "@radix-ui/react-use-size" "1.1.7"
+    "@radix-ui/utils" "0.0.5"
 
 "@radix-ui/react-tabs@^1.2.1":
   version "1.2.1"
@@ -2634,6 +2634,11 @@
   version "0.1.3"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-use-is-hydrated/-/react-use-is-hydrated-0.1.3.tgz#f0ffa47394726046ba6c6d0b7c97239f48c8df45"
   integrity sha512-umO/aJ+82CpOnhDZUTbILCQf7kU/g0iv+oGs/Q8jw7IkhWBzaEP4sA268PhFAJTFetbwp3ICc6ktpI4TqtxcIw==
+
+"@radix-ui/react-use-is-hydrated@0.1.5":
+  version "0.1.5"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-use-is-hydrated/-/react-use-is-hydrated-0.1.5.tgz#bd5e90100f4bc92f07c39947d663f2c1df22a3b0"
+  integrity sha512-SWifunAVx+RtHiFet4LMu37B6JTH4nAFxOLsw0P7ne/o/O0Xm17jFxjnnjjKxt8Fw9K2Sc55jSyxux/aVzRPXQ==
 
 "@radix-ui/react-use-layout-effect@1.1.1":
   version "1.1.1"
