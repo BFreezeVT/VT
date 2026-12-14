@@ -34,8 +34,8 @@ const WHY_VERACITY = [
   },
   {
     icon: Award,
-    title: "Recognized as a Great Place to Work",
-    text: "Veracity has been named one of the Best Places to Work in IT by Computerworld, and has earned the MSP 501 Award as a top managed service provider for eight consecutive years.",
+    title: "A Team That Invests in People",
+    text: "Join a SOC 2 certified team that invests in training, certification, and career growth while doing work that matters to Minnesota businesses.",
   },
   {
     icon: HeartHandshake,
@@ -53,7 +53,7 @@ export default function Careers() {
     if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/careers");
     return () => {
       document.title = "Veracity Technologies | AI-Powered Cybersecurity & Managed IT";
-      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant, CMMC registered. Free assessment available.");
+      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant. Free assessment available.");
       if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/");
     };
   }, []);

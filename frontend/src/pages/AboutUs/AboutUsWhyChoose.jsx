@@ -28,8 +28,8 @@ const REASONS = [
   },
   {
     icon: Award,
-    title: "Proven Expertise, Recognized Nationally",
-    body: "With more than 35 years in business, Veracity has been named an MSP 501 Award recipient for eight consecutive years, a CRN Tech Elite 250 and CRN Security 100 provider, and a Channel Futures Top 501 Managed Services Provider.",
+    title: "Proven Expertise, Built Over Decades",
+    body: "With more than 35 years in business, Veracity brings deep managed IT, cybersecurity, and compliance experience to Twin Cities businesses, backed by SOC 2 controls.",
   },
 ];
 
