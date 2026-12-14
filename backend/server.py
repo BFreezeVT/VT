@@ -851,7 +851,7 @@ A C3PAO (Certified Third-Party Assessment Organization) conducts your official a
 
 **Ignoring subcontractor flow-down.** If your subs handle CUI, they need CMMC too. Your certification depends on your entire supply chain.
 
-*Veracity Technologies is a CMMC Registered Provider. We build compliant environments from the ground up - contact us for a free gap assessment.*"""
+*Veracity Technologies helps Minnesota businesses build compliant environments from the ground up. Contact us for a free gap assessment.*"""
     },
     {
         "slug": "mfa-implementation-guide-business",

@@ -148,14 +148,14 @@ export default function SupportCenter() {
           </div>
         </section>
 
-        <section className="pb-24" aria-label="Awards and recognition">
+        <section className="pb-24" aria-label="Support recognition">
           <div className="max-w-5xl mx-auto px-6">
             <div className="grid-border-card p-8 flex flex-col sm:flex-row items-start gap-6">
               <Award className="w-8 h-8 text-[#0077B3] flex-shrink-0" />
               <div>
-                <h2 className="text-white font-bold text-xl mb-2" style={{ fontFamily: "Outfit, sans-serif" }}>Recognized Support, Recognized Results</h2>
+                <h2 className="text-white font-bold text-xl mb-2" style={{ fontFamily: "Outfit, sans-serif" }}>Support Clients Can Count On</h2>
                 <p className="text-[#94a8be] text-sm leading-relaxed">
-                  Veracity Technologies was named to the CRN MSP 500 in 2026 and earned the MSP 501 award as a top managed service provider. Our support team is part of why clients stay with us for years.
+                  Our SOC 2 certified support team is part of why clients stay with us for years, with fast response times and people who know your environment.
                 </p>
               </div>
             </div>

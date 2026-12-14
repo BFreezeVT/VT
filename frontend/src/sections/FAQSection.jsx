@@ -14,7 +14,7 @@ const faqCategories = [
       },
       {
         q: "Is our data kept confidential?",
-        a: "Yes. NDAs signed before any engagement. Data handling follows ISO 27001 protocols. Your records, IP, and infrastructure details stay private.",
+        a: "Yes. NDAs signed before any engagement. Data handling follows SOC 2 controls. Your records, IP, and infrastructure details stay private.",
       },
       {
         q: "How is pricing structured?",
@@ -39,7 +39,7 @@ const faqCategories = [
       },
       {
         q: "What is CMMC?",
-        a: "Cybersecurity Maturity Model Certification. Required by the DoD for contractors handling Controlled Unclassified Information. If you bid on defense contracts, you need CMMC 2.0. Veracity is a Registered Provider.",
+        a: "Cybersecurity Maturity Model Certification. Required by the DoD for contractors handling Controlled Unclassified Information. If you bid on defense contracts, you need CMMC 2.0. Veracity helps contractors build the controls and evidence CMMC requires.",
       },
       {
         q: "How do you handle ransomware risk?",

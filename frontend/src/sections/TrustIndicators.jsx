@@ -53,7 +53,7 @@ export default function TrustIndicators() {
           {credentials.map((item, i) => <IndicatorItem key={item.value} item={item} index={i} testidPrefix="trust-credential" />)}
         </div>
         <p className="text-center text-[#4a5e78] text-xs font-semibold mb-4">
-          CRN MSP 500 2026 <span className="text-[#c9d9ea] mx-1">|</span> Authors of <em>Mastering AI for Business Success</em> and <em>Maximizing AI</em>
+          Authors of <em>Mastering AI for Business Success</em> and <em>Maximizing AI</em>
         </p>
         <p className="text-center text-[#7a8ea6] text-[10px] uppercase tracking-[0.15em] mb-3">Proud to Partner With</p>
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
