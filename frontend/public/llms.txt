@@ -41,6 +41,7 @@ Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI p
 - [AI Automation and Adoption](https://www.veracitytechmn.com/ai-automation-consulting): Workflow automation and AI adoption strategy, grouped as one offering.
 
 ## Resources
+- [Your Firewall Has a Front Door Problem: Cisco VPN Flaw Exploited Since November, Federal Fix Deadline December 19](https://www.veracitytechmn.com/resources/cisco-firewall-vpn-flaw-exploited-december-2026-minnesota): Cisco ASA and FTD VPN flaw exploited since November 2026, December 19 federal deadline, plus Fortinet and Veeam checks before Christmas.
 - [No New AI Law? FINRA and the SEC Already Wrote the Rules, and Colorado's Deadline Is January 1](https://www.veracitytechmn.com/resources/ai-governance-for-financial-firms-minnesota): AI governance for Twin Cities financial firms, FINRA and SEC expectations, and Colorado's January 1, 2027 deadline.
 - [You Patched Tuesday. Microsoft Just Shipped an Emergency Fix Anyway](https://www.veracitytechmn.com/resources/microsoft-emergency-iis-patch-december-2026-cve-2026-105519): Microsoft emergency December 10, 2026 IIS patch for CVE-2026-105519, the Fortinet FortiManager flaw, and the weekend checklist before the December 13 CISA deadline.
 - [2,261 IIS Servers Hit in One Day: The Flaw You Patched Yesterday Is Already Being Exploited](https://www.veracitytechmn.com/resources/nemesiis-iis-exploitation-december-2026): NemesIIS mass exploitation of IIS servers, the December 8 patch, and the compromise check Minnesota firms should run today.
@@ -50,6 +51,5 @@ Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI p
 - [The Breach Did Not Start at LifeStance. It Started With a Marketing Vendor](https://www.veracitytechmn.com/resources/lifestance-breach-vendor-access-minnesota): LifeStance breach through a third-party marketing vendor and the vendor check Minnesota firms should run this week.
 - [AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive](https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours): AI-driven attacks and the basics that decide survival.
 - [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
-- [Polaris Privacy Penalties Over Opt-Out Failures](https://www.veracitytechmn.com/resources/minnesota-consumer-data-privacy-act-fines-polaris): Minnesota and California privacy penalties for ignoring website opt-outs.
 
-Last updated: December 14, 2026
+Last updated: December 16, 2026
