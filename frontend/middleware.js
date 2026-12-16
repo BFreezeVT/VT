@@ -237,6 +237,7 @@ const BLOG_SLUGS = new Set([
   "chatgpt-vs-microsoft-copilot-vs-private-ai-which-is-right-for-your-minneapolis-business",
   "chatgpt-vs.microsoft-copilot-vs.private-ai-which-is-right-for-your-minneapolis-business",
   "cisa-patch-deadline-december-7-three-exploited-flaws",
+  "cisco-firewall-vpn-flaw-exploited-december-2026-minnesota",
   "cmmc-compliance-guide-defense-contractors",
   "cmmc-phase-2-suspended-what-minnesota-defense-contractors-still-owe",
   "co-managed-it-vs-fully-managed-it",
