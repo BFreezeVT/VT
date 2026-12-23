@@ -41,6 +41,7 @@ Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI p
 - [AI Automation and Adoption](https://www.veracitytechmn.com/ai-automation-consulting): Workflow automation and AI adoption strategy, grouped as one offering.
 
 ## Resources
+- [A Court Voided Part of Minnesota Paid Leave. Your January 1 Payroll Tax Still Starts.](https://www.veracitytechmn.com/resources/minnesota-paid-leave-payroll-tax-january-1-2027): Minnesota Paid Leave payroll tax starts January 1, 2027 for Medical Leave payments, 50 percent for large employers and 33 percent for small employers, while the December 15 court ruling is stayed through January 29, 2027.
 - [Your Firewall Has a Front Door Problem: Cisco VPN Flaw Exploited Since November, Federal Fix Deadline December 19](https://www.veracitytechmn.com/resources/cisco-firewall-vpn-flaw-exploited-december-2026-minnesota): Cisco ASA and FTD VPN flaw exploited since November 2026, December 19 federal deadline, plus Fortinet and Veeam checks before Christmas.
 - [No New AI Law? FINRA and the SEC Already Wrote the Rules, and Colorado's Deadline Is January 1](https://www.veracitytechmn.com/resources/ai-governance-for-financial-firms-minnesota): AI governance for Twin Cities financial firms, FINRA and SEC expectations, and Colorado's January 1, 2027 deadline.
 - [You Patched Tuesday. Microsoft Just Shipped an Emergency Fix Anyway](https://www.veracitytechmn.com/resources/microsoft-emergency-iis-patch-december-2026-cve-2026-105519): Microsoft emergency December 10, 2026 IIS patch for CVE-2026-105519, the Fortinet FortiManager flaw, and the weekend checklist before the December 13 CISA deadline.
@@ -50,6 +51,5 @@ Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI p
 - [CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure](https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws): Three actively exploited flaws added to the CISA KEV catalog December 4, 2026, with a December 7 patch deadline.
 - [The Breach Did Not Start at LifeStance. It Started With a Marketing Vendor](https://www.veracitytechmn.com/resources/lifestance-breach-vendor-access-minnesota): LifeStance breach through a third-party marketing vendor and the vendor check Minnesota firms should run this week.
 - [AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive](https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours): AI-driven attacks and the basics that decide survival.
-- [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
 
-Last updated: December 16, 2026
+Last updated: December 23, 2026

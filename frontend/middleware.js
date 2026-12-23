@@ -330,6 +330,7 @@ const BLOG_SLUGS = new Set([
   "microsoft-emergency-iis-patch-december-2026-cve-2026-105519",
   "midyear-reality-check-whats-changed-in-your-systems-since-january",
   "minnesota-consumer-data-privacy-act-fines-polaris",
+  "minnesota-paid-leave-payroll-tax-january-1-2027",
   "more-tools-wont-fix-your-weak-security",
   "msp-vs-break-fix-it-support",
   "national-clean-out-your-computer-day-declutter-your-computer-to-boost-productivity-and-security",
