@@ -223,7 +223,7 @@ export const AREA_FIX_GUIDANCE = {
   "AI Readiness": fix(
     "Uneven foundations mean AI spending lands on scattered data and unclear ownership, so results disappoint.",
     ["Pick one or two use cases tied to a measurable business outcome.", "Confirm data quality and access for those use cases first.", "Name an owner for AI adoption and results."],
-    "AI as a Service", "/ai-readiness-assessment"),
+    "AI as a Service", "/ai-readiness-assessment#start"),
   "AI Governance": fix(
     "Informal guidelines rarely hold when someone pastes client data into a chatbot. One leak can become a compliance event.",
     ["Publish a written AI acceptable use policy.", "Maintain an approved tools list with data handling rules.", "Train staff on what data never goes into AI tools."],
@@ -235,7 +235,7 @@ export const AREA_FIX_GUIDANCE = {
   "AI Risk Management": fix(
     "Uninventoried AI risk becomes compliance and accuracy risk, discovered by a client or auditor instead of leadership.",
     ["Inventory where AI is used across the business.", "Rate each use by data sensitivity and client exposure.", "Assign owners and review the inventory quarterly."],
-    "AI as a Service", "/ai-readiness-assessment"),
+    "AI as a Service", "/ai-readiness-assessment#start"),
   "Microsoft Copilot Readiness": fix(
     "Copilot surfaces whatever permissions allow. Loose SharePoint and OneDrive access can expose files people should not see.",
     ["Audit SharePoint and OneDrive permissions before rollout.", "Apply least-privilege access by role and department.", "Pilot Copilot with one group, then expand."],
@@ -251,7 +251,7 @@ export const AREA_FIX_GUIDANCE = {
   "Vendor AI Risk": fix(
     "CRM, email, and project tools keep adding AI features that process company data, often without clear disclosure or retention limits.",
     ["Inventory vendor tools with embedded AI features.", "Review each vendor data handling, retention, and training terms.", "Turn off or contractually control features that touch sensitive data."],
-    "AI as a Service", "/ai-readiness-assessment"),
+    "AI as a Service", "/ai-readiness-assessment#start"),
   "Data Exposure": fix(
     "A single employee pasting client data into a public chatbot can create a compliance violation no traditional audit catches.",
     ["Standardize on approved AI tools with data controls enforced.", "Block or monitor public AI services for sensitive data.", "Train staff on what data never goes into AI tools."],

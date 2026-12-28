@@ -51,7 +51,7 @@ function ScoreRing({ score, size = 160 }) {
 export default function FreeAuditOffer({ track = "technology" }) {
   const config = ASSESSMENT_TRACKS[track] || ASSESSMENT_TRACKS.technology;
   const otherTrack = track === "ai" ? ASSESSMENT_TRACKS.technology : ASSESSMENT_TRACKS.ai;
-  const otherPath = track === "ai" ? "/business-technology-assessment" : "/ai-readiness-assessment";
+  const otherPath = track === "ai" ? "/business-technology-assessment#start" : "/ai-readiness-assessment#start";
   const { submitting, error, leadId, reportToken, submitLead } = useLeadSubmit();
   const [stage, setStage] = useState("intro"); // intro, intake, assess, preview, results
   const [step, setStep] = useState(0);
