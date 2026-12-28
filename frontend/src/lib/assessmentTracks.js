@@ -36,7 +36,7 @@ export const ASSESSMENT_TRACKS = {
     shortName: "Technology Assessment",
     sourcePage: "business-technology-assessment",
     intro:
-      "Score your infrastructure, cybersecurity, compliance, and continuity across 10 questions in about 3 minutes. Results appear on screen immediately after submission.",
+      "Ten questions on infrastructure, cybersecurity, compliance, and continuity. Your score appears the moment you finish, and the full breakdown is yours to keep whether we ever talk or not.",
     questions: [
       q("infrastructure", "Technology Infrastructure", "How current and reliable is your core technology (network, servers, workstations)?", [
         ["Current, standardized, and reliable", 0],
@@ -96,7 +96,7 @@ export const ASSESSMENT_TRACKS = {
     shortName: "AI Readiness Assessment",
     sourcePage: "ai-readiness-assessment",
     intro:
-      "Score AI readiness and AI risk together: data, tools, vendors, policy, and people across 10 questions in about 3 minutes. Results appear on screen immediately after submission.",
+      "Ten questions on AI readiness and AI risk together: data, tools, vendors, policy, and people. Your score appears the moment you finish, and the full breakdown is yours to keep whether we ever talk or not.",
     questions: [
       q("ai_tools_in_use", "AI Usage", "Which AI tools are employees already using, approved or not?", [
         ["Known list, approved and governed", 0],
@@ -155,7 +155,7 @@ export const ASSESSMENT_TRACKS = {
 export const GAP_GUIDANCE = {
   "Technology Infrastructure": "Aging or inconsistent infrastructure quietly taxes every workday. Standardizing core equipment is usually the fastest reliability win.",
   "Managed IT Maturity": "Break-fix support means problems set the agenda. Proactive management flips that, issues get caught before staff notice them.",
-  "Cybersecurity Readiness": "Basic protection leaves the most common attack paths open. Layered, monitored security is the baseline insurers and auditors now expect.",
+  "Cybersecurity Readiness": "Basic protection leaves the most common attack paths open. Layered, monitored security closes the paths a single bad click can open.",
   "Compliance Readiness": "Documentation gaps are where audit findings come from. Closing them early turns an audit into a formality instead of a fire drill.",
   "Business Continuity": "Recovery speed decides whether an outage is an inconvenience or a revenue event. A tested plan is the difference.",
   "Strategic Technology Planning": "Reactive purchasing costs more over time. A roadmap ties spend to business goals and ends surprise replacements.",
@@ -171,15 +171,15 @@ export const GAP_GUIDANCE = {
   "Data Readiness": "Scattered data limits every AI and reporting effort. Centralizing with role-based access unlocks both.",
   "Vendor AI Risk": "Vendor-embedded AI quietly processes company data. Knowing which tools do it, and on what terms, prevents surprise exposure.",
   "Data Exposure": "One paste of client data into a public chatbot can become a compliance event. Controls beat intentions.",
-  "AI Compliance": "Auditors and clients increasingly ask how AI touches their data. Documented answers protect deals and audits.",
+  "AI Compliance": "When a client or auditor asks how AI touches their data, a documented answer is ready instead of improvised.",
   "AI Accuracy and Oversight": "Unreviewed AI output carries errors straight to clients. A human check keeps speed without the embarrassment.",
 };
 
 // Severity bands shared by overall and per-area scores.
 export function getSeverityBand(score) {
   if (score >= 80) return { label: "Strong", color: "#10b981" };
-  if (score >= 50) return { label: "Watch", color: "#eab308" };
-  return { label: "Serious risk", color: "#ef4444" };
+  if (score >= 50) return { label: "Needs attention", color: "#f59e0b" };
+  return { label: "Address first", color: "#dc2626" };
 }
 
 // Per-area fix guidance: the risk in plain business language, concrete
@@ -270,31 +270,28 @@ export const AREA_FIX_GUIDANCE = {
     "AI as a Service", "/ai-governance"),
 };
 
-// Savings estimates: transparent ranges from numbers the visitor provides.
-// No default dollar claims. Returns null when inputs are missing so the UI
-// can ask for the input instead of fabricating a figure.
-export function estimateDowntimeSavings({ hourlyCost, hoursPerYear } = {}) {
+// Exposure math: only arithmetic on numbers the visitor provides.
+// No savings percentages are claimed, because we cannot know them from
+// ten answers. Returns null when inputs are missing so the UI can ask
+// for the input instead of fabricating a figure.
+export function estimateDowntimeExposure({ hourlyCost, hoursPerYear } = {}) {
   const cost = Number(hourlyCost);
   const hours = Number(hoursPerYear);
   if (!Number.isFinite(cost) || cost <= 0 || !Number.isFinite(hours) || hours <= 0) return null;
-  const annualExposure = cost * hours;
   return {
-    annualExposure,
-    low: Math.round(annualExposure * 0.25),
-    high: Math.round(annualExposure * 0.5),
-    assumptions: "Assumes stronger continuity, backups, and proactive management avoid 25 to 50 percent of current downtime hours. Estimate only, based on the hourly cost and downtime hours provided.",
+    annualExposure: cost * hours,
+    assumptions: "That is exposure, not a savings claim. How much of it stronger continuity would avoid depends on what is causing the downtime, which is exactly what a closer look would pin down.",
   };
 }
 
-export function estimateAutomationSavings({ hoursPerWeek, hourlyRate } = {}) {
+export function estimateAutomationHours({ hoursPerWeek, hourlyRate } = {}) {
   const hours = Number(hoursPerWeek);
   const rate = Number(hourlyRate);
   if (!Number.isFinite(hours) || hours <= 0 || !Number.isFinite(rate) || rate <= 0) return null;
   const annualHours = hours * 52;
   return {
     annualHours,
-    low: Math.round(annualHours * rate * 0.3),
-    high: Math.round(annualHours * rate * 0.6),
-    assumptions: "Assumes automation captures 30 to 60 percent of the repetitive hours provided, across 52 weeks, at the loaded hourly rate provided. Estimate only.",
+    annualCost: Math.round(annualHours * rate),
+    assumptions: "That is the size of the repetitive workload, not a savings claim. How much of it automation can responsibly take on depends on the workflow, which is exactly what a closer look would pin down.",
   };
 }
