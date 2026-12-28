@@ -1,6 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 import { markAssessmentComplete } from "../lib/assessmentCompletion";
+import { withHubSpotAttribution, identifyHubSpotLead } from "../lib/hubspot";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
@@ -15,7 +16,9 @@ export function useLeadSubmit() {
     setSubmitting(true);
     setError(false);
     try {
-      const res = await axios.post(`${API}/leads`, data);
+      const payload = withHubSpotAttribution(data);
+      const res = await axios.post(`${API}/leads`, payload);
+      identifyHubSpotLead(payload);
       setLeadId(res.data?.id || null);
       setReportToken(res.data?.report_token || null);
       setSubmitted(true);

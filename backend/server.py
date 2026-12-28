@@ -143,6 +143,14 @@ class AuditLeadCreate(BaseModel):
     contact_preference: Optional[str] = "call"
     assessment_type: Optional[str] = None
     weekly_tips_opt_in: bool = False
+    hubspot_utk: Optional[str] = None
+    page_uri: Optional[str] = None
+    page_name: Optional[str] = None
+    utm_source: Optional[str] = None
+    utm_medium: Optional[str] = None
+    utm_campaign: Optional[str] = None
+    utm_term: Optional[str] = None
+    utm_content: Optional[str] = None
 
 class AuditLead(BaseModel):
     model_config = ConfigDict(extra="ignore")
@@ -159,6 +167,14 @@ class AuditLead(BaseModel):
     contact_preference: Optional[str] = "call"
     assessment_type: Optional[str] = None
     weekly_tips_opt_in: bool = False
+    hubspot_utk: Optional[str] = None
+    page_uri: Optional[str] = None
+    page_name: Optional[str] = None
+    utm_source: Optional[str] = None
+    utm_medium: Optional[str] = None
+    utm_campaign: Optional[str] = None
+    utm_term: Optional[str] = None
+    utm_content: Optional[str] = None
     created_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     status: str = "new"
     # Unguessable, single-use secret returned ONLY in the create_lead response - required by

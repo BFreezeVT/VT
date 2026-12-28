@@ -7,6 +7,7 @@ import TrustIndicators from "./sections/TrustIndicators";
 import { Component, useEffect, useRef, useCallback, lazy, Suspense } from "react";
 import DiscoveryCall from "./pages/DiscoveryCall";
 import { useLocation } from "react-router-dom";
+import { trackHubSpotPageView } from "./lib/hubspot";
 
 // Route-level code splitting - each non-homepage page (and its dependencies like recharts/jspdf)
 // ships in its own chunk instead of bloating the initial homepage bundle every visitor downloads.
@@ -87,6 +88,18 @@ function lerpColor(stops, t) {
   const upper = Math.min(lower + 1, stops.length - 1);
   const frac = idx - lower;
   return `rgb(${Math.round(stops[lower][0] + (stops[upper][0] - stops[lower][0]) * frac)},${Math.round(stops[lower][1] + (stops[upper][1] - stops[lower][1]) * frac)},${Math.round(stops[lower][2] + (stops[upper][2] - stops[lower][2]) * frac)})`;
+}
+
+function HubSpotPageView() {
+  const { pathname } = useLocation();
+  const firstRender = useRef(true);
+  useEffect(() => {
+    // The tracking script records the initial page view itself. Report
+    // client-side route changes so SPA navigation keeps attribution intact.
+    if (firstRender.current) { firstRender.current = false; return; }
+    trackHubSpotPageView(pathname);
+  }, [pathname]);
+  return null;
 }
 
 function ScrollToTop() {
@@ -221,6 +234,7 @@ function App() {
     <BrowserRouter>
       <PasswordGate>
         <ScrollToTop />
+        <HubSpotPageView />
         <RouteErrorBoundary>
         <Suspense fallback={<RouteFallback />}>
           <Routes>

@@ -5,10 +5,10 @@ import { Phone, ChevronLeft } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import HubSpotForm from "../../components/HubSpotForm";
+import { HUBSPOT_DISCOVERY_FORM_ID } from "../../lib/hubspot";
 import SiteHeader from "../../components/SiteHeader";
 import SiteFooter from "../../components/SiteFooter";
 
-const DISCOVERY_FORM_ID = "8ec4ccdb-2282-4bde-a039-5fac32ca2ef7";
 const PAGE_URL = "https://www.veracitytechmn.com/discovery-call";
 const PAGE_TITLE = "Book a Discovery Call | Veracity Technologies";
 const PAGE_DESC =
@@ -90,7 +90,7 @@ export default function DiscoveryCall() {
         <section className="pb-20">
           <div className="max-w-3xl mx-auto px-6">
             <div className="bg-white rounded-lg p-6 sm:p-8">
-              <HubSpotForm formId={DISCOVERY_FORM_ID} testId="discovery-call-hubspot-form" />
+              <HubSpotForm formId={HUBSPOT_DISCOVERY_FORM_ID} testId="discovery-call-hubspot-form" />
             </div>
             <p className="text-center text-[#94a8be] text-sm mt-6">
               Prefer to talk now? Call us at{" "}
