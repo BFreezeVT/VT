@@ -19,8 +19,8 @@ const CORE_LINKS = [
 ];
 
 const TOOL_LINKS = [
-  { to: "/business-technology-assessment", label: "Technology Assessment", testid: "nav-bta" },
-  { to: "/ai-readiness-assessment", label: "AI Readiness Assessment", testid: "nav-ai-assessment" },
+  { to: "/business-technology-assessment#start", label: "Technology Assessment", testid: "nav-bta" },
+  { to: "/ai-readiness-assessment#start", label: "AI Readiness Assessment", testid: "nav-ai-assessment" },
   { to: "/cyber-risk-scorecard", label: "Risk Score", testid: "nav-scorecard" },
   { to: "/human-risk-simulation", label: "Human Risk", testid: "nav-human-risk-simulation" },
   { to: "/ai-roi-preview", label: "ROI Calculator", testid: "nav-roi-calculator" },
@@ -30,7 +30,7 @@ const TOOL_LINKS = [
 // content pages stay live for search but are grouped under these in
 // presentation instead of listed as separate services.
 const AI_LINKS = [
-  { to: "/ai-readiness-assessment", label: "AI Readiness Assessment" },
+  { to: "/ai-readiness-assessment#start", label: "AI Readiness Assessment" },
   { to: "/ai-governance", label: "AI Governance & Policy" },
   { to: "/microsoft-copilot-readiness", label: "Microsoft Copilot Readiness" },
   { to: "/ai-automation-consulting", label: "AI Automation & Adoption" },
@@ -76,7 +76,7 @@ export default function SiteHeader() {
             </a>
             <Button
               data-testid="nav-cta"
-              onClick={() => navigate("/business-technology-assessment")}
+              onClick={() => navigate("/business-technology-assessment#start")}
               className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-sm px-5"
             >
               Start an Assessment
@@ -135,7 +135,7 @@ export default function SiteHeader() {
             </a>
             <Button
               data-testid="mobile-nav-cta"
-              onClick={() => { setMobileOpen(false); navigate("/business-technology-assessment"); }}
+              onClick={() => { setMobileOpen(false); navigate("/business-technology-assessment#start"); }}
               className="w-full bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold"
             >
               Start an Assessment

@@ -105,19 +105,34 @@ function HubSpotPageView() {
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
   useEffect(() => {
-    if (hash) {
-      const id = hash.replace("#", "");
-      requestAnimationFrame(() => {
-        const el = document.getElementById(id);
-        if (el) {
-          el.scrollIntoView({ behavior: "smooth" });
-        } else {
-          window.scrollTo(0, 0);
-        }
-      });
-    } else {
+    if (!hash) {
       window.scrollTo(0, 0);
+      return undefined;
     }
+    const id = hash.replace("#", "");
+    // Route chunks are lazy, so the target may not exist on the first frame.
+    // Retry briefly instead of giving up and dumping the visitor at the top.
+    // Assessment deep links (#start) jump instantly: the click already said
+    // "start", a long smooth scroll halfway down the page is the friction
+    // this removes.
+    let attempts = 0;
+    let timer;
+    const tryScroll = () => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView({ behavior: id === "start" ? "auto" : "smooth" });
+      } else if (attempts < 40) {
+        attempts += 1;
+        timer = setTimeout(tryScroll, 50);
+      } else {
+        window.scrollTo(0, 0);
+      }
+    };
+    const frame = requestAnimationFrame(tryScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      clearTimeout(timer);
+    };
   }, [pathname, hash]);
   return null;
 }

@@ -173,7 +173,7 @@ export default function BusinessReality() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               data-testid="reality-cta-assess"
-              to="/business-technology-assessment"
+              to="/business-technology-assessment#start"
               className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12 inline-flex items-center justify-center"
             >
               Start Your Business Technology Assessment <ArrowRight className="w-4 h-4 ml-1" />

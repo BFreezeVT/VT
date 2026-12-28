@@ -108,7 +108,7 @@ export default function ServicesHub() {
                 </Link>
               ))}
               <Link
-                to="/ai-readiness-assessment"
+                to="/ai-readiness-assessment#start"
                 data-testid="service-card-ai-as-a-service"
                 className="grid-border-card p-6 group hover:border-[#0077B3] transition-colors block"
               >
@@ -135,10 +135,10 @@ export default function ServicesHub() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
-                <Link to="/business-technology-assessment">Business Technology Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
+                <Link to="/business-technology-assessment#start">Business Technology Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
-                <Link to="/ai-readiness-assessment">AI Readiness Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
+                <Link to="/ai-readiness-assessment#start">AI Readiness Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
             </div>
           </div>

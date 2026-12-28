@@ -7,7 +7,7 @@ export default function AIPageHero({ page }) {
   return (
     <section data-testid="ai-page-hero" aria-label={page.headline} className="py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6">
-        <Breadcrumbs items={[{ label: "Business Technology Assessment", to: "/business-technology-assessment" }, { label: page.name }]} />
+        <Breadcrumbs items={[{ label: "Business Technology Assessment", to: "/business-technology-assessment#start" }, { label: page.name }]} />
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
@@ -20,7 +20,7 @@ export default function AIPageHero({ page }) {
             <p data-testid="ai-page-subhead" className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-8 max-w-2xl">
               {page.subhead}
             </p>
-            <Link to={page.slug.includes("assessment") || page.slug.includes("readiness") ? "/ai-readiness-assessment" : "/business-technology-assessment"} data-testid="ai-page-hero-cta">
+            <Link to={page.slug.includes("assessment") || page.slug.includes("readiness") ? "/ai-readiness-assessment#start" : "/business-technology-assessment#start"} data-testid="ai-page-hero-cta">
               <Button className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12">
                 {page.ctaText} <ArrowRight className="w-4 h-4 ml-1" />
               </Button>

@@ -13,7 +13,7 @@ export default function AIPageCTA({ page }) {
         <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">
           One 10-question AI Readiness Assessment scores AI readiness and AI risk together: shadow AI, vendor AI, data exposure, compliance, and automation, with results on screen immediately.
         </p>
-        <Link to="/ai-readiness-assessment" data-testid="ai-page-bottom-cta">
+        <Link to="/ai-readiness-assessment#start" data-testid="ai-page-bottom-cta">
           <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-sm font-semibold px-8 h-12">
             Start the AI Readiness Assessment
           </Button>
