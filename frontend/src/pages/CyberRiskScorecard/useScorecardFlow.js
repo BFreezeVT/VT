@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
+import { withHubSpotAttribution, identifyHubSpotLead } from "../../lib/hubspot";
 import { questions } from "../../data/cyberRiskScorecardData";
 import { calculateScorecardROI } from "../../lib/scorecardRoiCalculator";
 import { INDUSTRY_HOURLY_RATES, DEFAULT_HOURLY_LABOR_COST } from "../../lib/roiCalculator";
@@ -101,7 +102,7 @@ export function useScorecardFlow() {
     const fd = new FormData(e.target);
     setFollowUpError(false);
     try {
-      await axios.post(`${API}/leads`, {
+      await axios.post(`${API}/leads`, withHubSpotAttribution({
         company: fd.get("company") || "",
         name: fd.get("name"),
         email: fd.get("email"),
@@ -109,7 +110,8 @@ export function useScorecardFlow() {
         source_page: "cyber-risk-scorecard-followup",
         situation: `Requested follow-up after Cyber Risk Scorecard. Industry: ${industryLabel || "Not specified"}. Risk score: ${riskLevel} (${totalScore}/${maxScore}).`,
         contact_preference: "call",
-      });
+      }));
+      identifyHubSpotLead({ email: fd.get("email"), name: fd.get("name"), company: fd.get("company") || "", phone: fd.get("phone") || "", contact_preference: "call" });
       setFollowUpSubmitted(true);
       if (window.gtag) window.gtag("event", "scorecard_followup_submit", { event_category: "cyber_risk_scorecard" });
     } catch (e2) {
@@ -126,7 +128,7 @@ export function useScorecardFlow() {
     const company = fd.get("company") || "";
     setEmailError(false);
     try {
-      const leadRes = await axios.post(`${API}/leads`, {
+      const leadRes = await axios.post(`${API}/leads`, withHubSpotAttribution({
         company,
         name,
         email,
@@ -134,8 +136,9 @@ export function useScorecardFlow() {
         source_page: "cyber-risk-scorecard",
         situation: `Requested email report. Industry: ${industryLabel || "Not specified"}. Risk score: ${riskLevel} (${totalScore}/${maxScore}).`,
         contact_preference: "email",
-      });
+      }));
 
+      identifyHubSpotLead({ email, name, company, contact_preference: "email" });
       // Actually generate and send the real PDF report - default assumptions (20-person team,
       // 8 manual hrs/week/person) since the ROI sliders above live in a separate section; the
       // user can always get their live-adjusted numbers via the Download button up there.

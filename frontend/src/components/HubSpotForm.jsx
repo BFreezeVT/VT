@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-const HUBSPOT_PORTAL_ID = "51886993";
-const HUBSPOT_SCRIPT_SRC = "https://js.hsforms.net/forms/embed/51886993.js";
+import { HUBSPOT_PORTAL_ID, HUBSPOT_REGION, HUBSPOT_FORM_SCRIPT_SRC } from "../lib/hubspot";
 
 /**
  * Renders a HubSpot form using the exact embed code supplied by the Veracity
@@ -24,9 +23,9 @@ export default function HubSpotForm({ formId, testId }) {
     return () => observer.disconnect();
   }, []);
   useEffect(() => {
-    if (!document.querySelector(`script[src="${HUBSPOT_SCRIPT_SRC}"]`)) {
+    if (!document.querySelector(`script[src="${HUBSPOT_FORM_SCRIPT_SRC}"]`)) {
       const script = document.createElement("script");
-      script.src = HUBSPOT_SCRIPT_SRC;
+      script.src = HUBSPOT_FORM_SCRIPT_SRC;
       script.defer = true;
       script.onerror = () => setScriptFailed(true);
       document.body.appendChild(script);
@@ -40,7 +39,7 @@ export default function HubSpotForm({ formId, testId }) {
       <div
         ref={frameRef}
         className="hs-form-frame"
-        data-region="na1"
+        data-region={HUBSPOT_REGION}
         data-form-id={formId}
         data-portal-id={HUBSPOT_PORTAL_ID}
         data-testid={testId}
