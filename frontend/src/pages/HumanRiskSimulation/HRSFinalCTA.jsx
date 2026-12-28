@@ -18,7 +18,7 @@ export default function HRSFinalCTA() {
           The Business Technology Assessment scores your organization's full technology maturity - cybersecurity, compliance, AI readiness, and automation - and shows exactly where to focus next.
         </p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <Link to="/business-technology-assessment" data-testid="hrs-final-cta-assessment">
+          <Link to="/business-technology-assessment#start" data-testid="hrs-final-cta-assessment">
             <Button className="bg-[#0077B3] hover:bg-[#0077B3]/90 text-white rounded-sm font-semibold px-8 h-12">
               Start Your Business Technology Assessment
             </Button>

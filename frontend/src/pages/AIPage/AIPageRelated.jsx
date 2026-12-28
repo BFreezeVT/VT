@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import industryData from "../../data/industryData";
+import { aiPagePath } from "../../lib/assessmentLinks";
 
 export default function AIPageRelated({ otherPages }) {
   return (
@@ -8,7 +9,7 @@ export default function AIPageRelated({ otherPages }) {
         <p className="text-[#94a8be] text-sm mb-4 text-center">Related AI solutions:</p>
         <div className="flex justify-center gap-3 flex-wrap mb-10">
           {otherPages.map((p) => (
-            <Link key={p.slug} to={`/${p.slug}`} data-testid={`related-ai-${p.slug}`} className="text-sm text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-5 py-2.5 transition-colors">
+            <Link key={p.slug} to={aiPagePath(p.slug)} data-testid={`related-ai-${p.slug}`} className="text-sm text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-5 py-2.5 transition-colors">
               {p.name}
             </Link>
           ))}

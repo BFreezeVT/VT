@@ -32,7 +32,7 @@ function OfferCTA({ title, text, buttonText }) {
           {title}
         </h2>
         <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">{text}</p>
-        <Link to="/business-technology-assessment">
+        <Link to="/business-technology-assessment#start">
           <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-sm font-semibold px-8 h-12">
             {buttonText}
           </Button>

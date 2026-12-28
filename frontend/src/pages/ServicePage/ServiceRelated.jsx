@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import coreServicesData from "../../data/coreServicesData";
 import aiPagesData from "../../data/aiPagesData";
+import { aiPagePath } from "../../lib/assessmentLinks";
 
 export default function ServiceRelated({ svc }) {
   const otherServices = coreServicesData.filter((s) => svc.relatedServiceSlugs.includes(s.slug));
@@ -17,7 +18,7 @@ export default function ServiceRelated({ svc }) {
             </Link>
           ))}
           {relatedAi && (
-            <Link key={relatedAi.slug} to={`/${relatedAi.slug}`} data-testid={`related-service-ai-${relatedAi.slug}`} className="text-sm text-[#0077B3] border border-[#d0dcea] hover:border-[#0077B3] px-5 py-2.5 transition-colors">
+            <Link key={relatedAi.slug} to={aiPagePath(relatedAi.slug)} data-testid={`related-service-ai-${relatedAi.slug}`} className="text-sm text-[#0077B3] border border-[#d0dcea] hover:border-[#0077B3] px-5 py-2.5 transition-colors">
               {relatedAi.name}
             </Link>
           )}

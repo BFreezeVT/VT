@@ -86,7 +86,7 @@ export default function Footer() {
               <Link data-testid="footer-link-service-disaster-recovery" to="/services/disaster-recovery-business-continuity" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Disaster Recovery &amp; Continuity</Link>
               <Link data-testid="footer-link-service-vcio" to="/services/it-consulting-vcio" className="block text-[#94a8be] hover:text-white text-sm transition-colors">IT Consulting &amp; vCIO</Link>
               <Link data-testid="footer-link-service-compliance" to="/services/compliance-services" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Compliance Services</Link>
-              <Link data-testid="footer-link-service-ai" to="/#ai-service" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI as a Service</Link>
+              <Link data-testid="footer-link-service-ai" to="/services" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI as a Service</Link>
             </div>
           </div>
 
@@ -94,7 +94,7 @@ export default function Footer() {
           <div>
             <p className="overline text-[#94a8be] mb-4">AI as a Service</p>
             <div className="space-y-2">
-              <Link data-testid="footer-link-ai-readiness-assessment" to="/ai-readiness-assessment" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Readiness Assessment</Link>
+              <Link data-testid="footer-link-ai-readiness-assessment" to="/ai-readiness-assessment#start" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Readiness Assessment</Link>
               <Link data-testid="footer-link-ai-governance" to="/ai-governance" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Governance &amp; Policy</Link>
               <Link data-testid="footer-link-microsoft-copilot-readiness" to="/microsoft-copilot-readiness" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Microsoft Copilot Readiness</Link>
               <Link data-testid="footer-link-ai-automation" to="/ai-automation-consulting" className="block text-[#94a8be] hover:text-white text-sm transition-colors">AI Automation &amp; Adoption</Link>
@@ -105,7 +105,7 @@ export default function Footer() {
           <div>
             <p className="overline text-[#94a8be] mb-4">Navigate</p>
             <div className="space-y-2">
-              <Link data-testid="footer-link-bta" to="/business-technology-assessment" className="block text-[#0077B3] hover:text-white text-sm transition-colors font-medium">Business Technology Assessment</Link>
+              <Link data-testid="footer-link-bta" to="/business-technology-assessment#start" className="block text-[#0077B3] hover:text-white text-sm transition-colors font-medium">Business Technology Assessment</Link>
               <Link data-testid="footer-link-industries" to="/industries" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Industries</Link>
               <Link data-testid="footer-link-areas" to="/service-areas" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Service Areas</Link>
               <Link data-testid="footer-link-resources" to="/resources" className="block text-[#94a8be] hover:text-white text-sm transition-colors">Resources</Link>

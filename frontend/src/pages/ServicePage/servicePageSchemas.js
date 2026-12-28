@@ -17,7 +17,7 @@ export function buildBreadcrumbSchema(svc) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.veracitytechmn.com/" },
-      { "@type": "ListItem", position: 2, name: "Services", item: "https://www.veracitytechmn.com/#core-services" },
+      { "@type": "ListItem", position: 2, name: "Services", item: "https://www.veracitytechmn.com/services" },
       { "@type": "ListItem", position: 3, name: svc.name, item: `https://www.veracitytechmn.com/services/${svc.slug}` },
     ],
   };

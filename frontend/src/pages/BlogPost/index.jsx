@@ -192,7 +192,7 @@ export default function BlogPost() {
               <p className="text-[#94a8be] text-sm mb-6">
                 Schedule a free technology and cyber risk audit with our team.
               </p>
-              <Link to="/#audit">
+              <Link to="/business-technology-assessment#start">
                 <Button className="bg-[#0077B3] hover:bg-[#0077B3]/90 text-white rounded-sm font-semibold px-8 h-11">
                   Get Your Free Audit
                 </Button>
