@@ -36,7 +36,7 @@ export const ASSESSMENT_TRACKS = {
     shortName: "Technology Assessment",
     sourcePage: "business-technology-assessment",
     intro:
-      "Ten questions on infrastructure, cybersecurity, compliance, and continuity. Your score appears the moment you finish, and the full breakdown is yours to keep whether we ever talk or not.",
+      "Ten questions on infrastructure, cybersecurity, compliance, and continuity. This is a directional snapshot from your answers, not an audit of your actual systems. Your score appears the moment you finish, before any form, and the breakdown is yours to keep either way.",
     questions: [
       q("infrastructure", "Technology Infrastructure", "How current and reliable is your core technology (network, servers, workstations)?", [
         ["Current, standardized, and reliable", 0],
@@ -96,7 +96,7 @@ export const ASSESSMENT_TRACKS = {
     shortName: "AI Readiness Assessment",
     sourcePage: "ai-readiness-assessment",
     intro:
-      "Ten questions on AI readiness and AI risk together: data, tools, vendors, policy, and people. Your score appears the moment you finish, and the full breakdown is yours to keep whether we ever talk or not.",
+      "Ten questions on AI readiness and AI risk together: data, tools, vendors, policy, and people. This is a directional snapshot from your answers, not an audit of your actual tools and data. Your score appears the moment you finish, before any form, and the breakdown is yours to keep either way.",
     questions: [
       q("ai_tools_in_use", "AI Usage", "Which AI tools are employees already using, approved or not?", [
         ["Known list, approved and governed", 0],
@@ -270,17 +270,73 @@ export const AREA_FIX_GUIDANCE = {
     "AI as a Service", "/ai-governance"),
 };
 
-// Exposure math: only arithmetic on numbers the visitor provides.
-// No savings percentages are claimed, because we cannot know them from
-// ten answers. Returns null when inputs are missing so the UI can ask
+// What only an in-depth assessment can verify. The online score is built
+// from ten answers. It can rank likely gaps and name a first step, but it
+// cannot inspect actual systems, accounts, backups, permissions, or vendor
+// terms. Those unknowns are the honest reason to schedule the deeper look,
+// stated plainly instead of manufactured urgency.
+export const FTA_CHECKS = {
+  "Technology Infrastructure": ["Actual age, warranty, and health of network gear, servers, and workstations.", "Whether the network can carry current head count and cloud tools without slowdowns."],
+  "Managed IT Maturity": ["Who truly owns patching, monitoring, and backups today, and what is quietly not happening.", "Repeat issues hiding in tickets that point to one root cause."],
+  "Cybersecurity Readiness": ["Whether protection is layered and monitored, or antivirus and a firewall carrying the whole load.", "Whether staff can spot the phishing that starts most incidents."],
+  "Compliance Readiness": ["Which frameworks actually apply, and where evidence would fail an auditor or client questionnaire.", "Which gaps are paperwork and which are real exposure."],
+  "Business Continuity": ["How long the business can actually be down before payroll, clients, and revenue feel it.", "Whether the recovery plan works in order, with named owners, when tested."],
+  "Strategic Technology Planning": ["Upcoming replacements and renewals leadership has not budgeted for yet.", "Where spend is reactive and costing more than a planned roadmap would."],
+  "Backup and Recovery": ["Whether backups cover servers, cloud data, and email, with one copy isolated.", "Whether a restore actually completes, proven by a test, not assumed."],
+  "Access Security": ["Whether MFA is enforced on every account, including email, remote access, and admins.", "Whether former employee and vendor accounts are still active, and whether any credentials are already exposed."],
+  "AI Readiness": ["Which use cases tie to a measurable outcome, and whether the data can support them.", "Who owns AI adoption and results, by name."],
+  "AI Governance": ["What staff are actually pasting into AI tools today.", "Whether the approved tools list matches reality."],
+  "AI Security": ["Which unapproved AI services are reachable from the network.", "What data each approved tool can access."],
+  "AI Risk Management": ["Everywhere AI already touches the business, including inside vendor tools.", "Which uses carry client or compliance exposure."],
+  "Microsoft Copilot Readiness": ["What SharePoint and OneDrive permissions would surface on day one.", "Which files are shared far wider than leadership realizes."],
+  "Workflow Automation": ["The real volume and cost of the workflow automation would take on.", "Which parts still need a human check before output reaches clients."],
+  "AI Usage": ["Which AI tools employees already use, approved or not.", "What company or client data has likely gone into them."],
+  "Vendor AI Risk": ["Which vendor tools quietly process company data with embedded AI.", "Each vendor retention and training terms for that data."],
+  "Data Exposure": ["Whether sensitive data can reach public AI tools, and whether anything stops it.", "Which approved tools have data controls actually enforced."],
+  "AI Compliance": ["How AI use maps against SOC 2, HIPAA, or CMMC obligations.", "What evidence a client or auditor would ask for, and whether it exists."],
+  "AI Accuracy and Oversight": ["Where AI output reaches clients or decisions with no human check.", "Who owns quality for each automated process."],
+  "Data Readiness": ["Where company data actually lives, and who can access what.", "Broad sharing links and stale files that widen exposure."],
+};
+
+// Sources behind the planning ranges shown with results. Ranges are
+// labeled estimates with stated assumptions, never promises. The online
+// assessment cannot know a specific business outcome from ten answers;
+// the in-depth assessment is where the estimate gets validated or retired.
+export const ASSESSMENT_SOURCES = {
+  downtime: {
+    label: "IBM Cost of a Data Breach Report 2025",
+    url: "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
+    note: "Organizations using AI and automation extensively in security operations saved an average of $1.9 million in breach costs and shortened the breach lifecycle by an average of 80 days. The planning range below models only part of that kind of difference against your downtime exposure.",
+  },
+  automation: {
+    label: "McKinsey Global Institute, The economic potential of generative AI (2023)",
+    url: "https://www.mckinsey.com/mgi/media-center/ai-could-increase-corporate-profits-by-4-trillion-a-year-according-to-new-research",
+    note: "McKinsey estimates current generative AI and other technologies have the theoretical potential to automate work activities absorbing 60 to 70 percent of employee time. The planning range below uses a fraction of that ceiling, because suitability depends on the specific workflow.",
+  },
+  credentials: {
+    label: "Verizon 2025 Data Breach Investigations Report",
+    url: "https://www.verizon.com/about/news/2025-data-breach-investigations-report",
+    note: "Credential abuse was the leading initial access vector at 22 percent of breaches, and ransomware was present in 88 percent of breaches at small and medium-sized businesses.",
+  },
+};
+
+// Planning scenario math on numbers the visitor provides. Percentages are
+// stated assumptions anchored to the sources above, shown as ranges, and
+// labeled estimates. Returns null when inputs are missing so the UI asks
 // for the input instead of fabricating a figure.
 export function estimateDowntimeExposure({ hourlyCost, hoursPerYear } = {}) {
   const cost = Number(hourlyCost);
   const hours = Number(hoursPerYear);
   if (!Number.isFinite(cost) || cost <= 0 || !Number.isFinite(hours) || hours <= 0) return null;
+  const annualExposure = cost * hours;
   return {
-    annualExposure: cost * hours,
-    assumptions: "That is exposure, not a savings claim. How much of it stronger continuity would avoid depends on what is causing the downtime, which is exactly what a closer look would pin down.",
+    annualExposure,
+    scenarioLowPct: 25,
+    scenarioHighPct: 40,
+    scenarioLow: Math.round(annualExposure * 0.25),
+    scenarioHigh: Math.round(annualExposure * 0.4),
+    assumptions: "Estimate only, not a promise. It assumes stronger continuity and security could avoid 25 to 40 percent of the downtime exposure you entered. Whether that holds depends on what is causing the downtime, which is exactly what an in-depth assessment would pin down.",
+    source: ASSESSMENT_SOURCES.downtime,
   };
 }
 
@@ -289,9 +345,17 @@ export function estimateAutomationHours({ hoursPerWeek, hourlyRate } = {}) {
   const rate = Number(hourlyRate);
   if (!Number.isFinite(hours) || hours <= 0 || !Number.isFinite(rate) || rate <= 0) return null;
   const annualHours = hours * 52;
+  const annualCost = Math.round(annualHours * rate);
   return {
     annualHours,
-    annualCost: Math.round(annualHours * rate),
-    assumptions: "That is the size of the repetitive workload, not a savings claim. How much of it automation can responsibly take on depends on the workflow, which is exactly what a closer look would pin down.",
+    annualCost,
+    scenarioLowPct: 20,
+    scenarioHighPct: 40,
+    scenarioLowHours: Math.round(annualHours * 0.2),
+    scenarioHighHours: Math.round(annualHours * 0.4),
+    scenarioLow: Math.round(annualCost * 0.2),
+    scenarioHigh: Math.round(annualCost * 0.4),
+    assumptions: "Estimate only, not a promise. It assumes automation could responsibly return 20 to 40 percent of the repetitive hours you entered, well under the theoretical ceiling in the source below. Whether that holds depends on the workflow, which is exactly what an in-depth assessment would pin down.",
+    source: ASSESSMENT_SOURCES.automation,
   };
 }

@@ -18,7 +18,7 @@ export default function BTAHero() {
           How Mature Is Your Technology, Cybersecurity, and Compliance?
         </h1>
         <p data-testid="bta-subhead" className="text-base md:text-lg text-[#94a8be] leading-relaxed max-w-3xl mx-auto mb-10">
-          Ten questions on infrastructure, cybersecurity, compliance, and continuity. Your score appears the moment you finish, before any form, and the breakdown is yours to keep either way. Looking for AI instead? The AI Readiness Assessment is the other door.
+          Ten questions on infrastructure, cybersecurity, compliance, and continuity. A directional snapshot from your answers, not an audit of your actual systems. Your score appears the moment you finish, before any form, and the breakdown is yours to keep either way. Looking for AI instead? The AI Readiness Assessment is the other door.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button data-testid="bta-primary-cta" onClick={() => document.getElementById("audit")?.scrollIntoView({ behavior: "smooth" })} className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12">

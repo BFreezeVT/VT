@@ -5,7 +5,7 @@ import { Button } from "../components/ui/button";
 import { CheckCircle, ChevronRight, ChevronLeft, ClipboardCheck, Download, Mail, PiggyBank, ShieldAlert, Sprout } from "lucide-react";
 import { useLeadSubmit } from "../hooks/useLeadSubmit";
 import { markAssessmentComplete } from "../lib/assessmentCompletion";
-import { ASSESSMENT_TRACKS, INTAKE_QUESTIONS, GAP_GUIDANCE, AREA_FIX_GUIDANCE, getSeverityBand, estimateDowntimeExposure, estimateAutomationHours } from "../lib/assessmentTracks";
+import { ASSESSMENT_TRACKS, INTAKE_QUESTIONS, GAP_GUIDANCE, AREA_FIX_GUIDANCE, FTA_CHECKS, ASSESSMENT_SOURCES, getSeverityBand, estimateDowntimeExposure, estimateAutomationHours } from "../lib/assessmentTracks";
 import { generateAssessmentPDF, getAssessmentPDFBase64 } from "../lib/generateAssessmentPDF";
 import { emailReport } from "../lib/emailReport";
 
@@ -15,12 +15,15 @@ import { emailReport } from "../lib/emailReport";
 //
 // Trust-first flow (December 2026): the score and the single biggest gap
 // appear immediately after the last question, before any form. The contact
-// step only asks where to send the full breakdown, phone is optional, the
+// step only asks where to send the breakdown, phone is optional, the
 // visitor picks how (or whether) we follow up, and skipping straight to
-// the breakdown is always available. Urgency comes from the visitor's own
-// answers echoed back and a concrete first step per gap, never from
-// pressure, countdowns, or invented savings figures. Completing either
-// assessment sets the flag that unlocks schedule buttons.
+// the breakdown is always available. The online assessment is a snapshot
+// from ten answers: quality enough to trust, honest about what it cannot
+// see. Results rank gaps, echo the visitor own answers, give a first
+// step, and name the unknowns only the in-depth assessment can verify in
+// actual systems. Savings figures are labeled planning ranges anchored
+// to cited sources, never promises. No pressure, no countdowns.
+// Completing either assessment sets the flag that unlocks schedule buttons.
 const money = (n) => "$" + Math.round(n).toLocaleString("en-US");
 
 function ScoreRing({ score, size = 160 }) {
@@ -142,7 +145,7 @@ export default function FreeAuditOffer({ track = "technology" }) {
     overallScore,
     scoreLabel: getSeverityBand(overallScore).label,
     subScores: areaScores.map(({ area, score }) => ({ label: area, score })),
-    topGaps: topGaps.map((g) => { const f = AREA_FIX_GUIDANCE[g.area]; return { label: g.area, score: g.score, desc: f ? `${f.risk} Start here: ${f.steps[0]} Full fix path: ${f.steps.join(" ")}` : g.guidance, opportunity: g.guidance }; }),
+    topGaps: topGaps.map((g) => { const f = AREA_FIX_GUIDANCE[g.area]; const checks = FTA_CHECKS[g.area] || []; return { label: g.area, score: g.score, desc: f ? `${f.risk} Start here: ${f.steps[0]} What an in-depth assessment would verify: ${checks.join(" ")}` : g.guidance, opportunity: g.guidance }; }),
     topOpportunities: topGaps.map((g) => ({ label: g.area, score: g.score, opportunity: g.guidance })),
     roi: null,
   });
@@ -205,7 +208,7 @@ export default function FreeAuditOffer({ track = "technology" }) {
               Start Assessment <ChevronRight className="w-4 h-4 ml-1" />
             </Button>
             <p className="text-[#c0cfe0]/60 text-xs mt-4">
-              10 questions. Instant score. No sales pressure, and your results are yours either way. Prefer the other door?{" "}
+              10 questions. Instant score before any form. A snapshot, not an audit. No sales pressure, and your results are yours either way. Prefer the other door?{" "}
               <Link to={otherPath} className="text-[#0077B3] hover:underline">{otherTrack.name}</Link>
             </p>
           </div>
@@ -293,7 +296,7 @@ export default function FreeAuditOffer({ track = "technology" }) {
                 <p className="text-[#c0cfe0] text-sm mt-1">You told us: "{topGaps[0].worstAnswer}."</p>
               )}
               <p className="text-[#c0cfe0] text-xs mt-4">
-                The full breakdown ranks every area, names what is already working, and gives a concrete first step for each gap. Tell us where to send it, or skip and read it right here.
+                The breakdown ranks every area, names what is already working, and gives a concrete first step for each gap. It also names what ten answers cannot tell you. That part takes an in-depth look at your actual systems. Tell us where to send the breakdown, or skip and read it right here.
               </p>
             </div>
             <form onSubmit={handleContactSubmit} className="space-y-4">
@@ -397,7 +400,7 @@ export default function FreeAuditOffer({ track = "technology" }) {
               <h3 className="text-white font-bold text-lg mb-1 flex items-center gap-2" style={{ fontFamily: "Outfit" }}>
                 <ShieldAlert className="w-5 h-5 text-[#dc2626]" /> {addressFirst.length ? "Address These First" : "Top Gaps To Close First"}
               </h3>
-              <p className="text-[#c0cfe0] text-xs mb-4">Bands: 80 to 100 Strong, 50 to 79 Needs attention, below 50 Address first. In the order we would tackle them, with a first step you can take with or without us.</p>
+              <p className="text-[#c0cfe0] text-xs mb-4">Bands: 80 to 100 Strong, 50 to 79 Needs attention, below 50 Address first. In the order we would tackle them, with a first step you can take with or without us, and the unknowns an in-depth assessment would verify.</p>
               <div className="space-y-3">
                 {riskList.map((gap, idx) => {
                   const f = AREA_FIX_GUIDANCE[gap.area];
@@ -415,10 +418,14 @@ export default function FreeAuditOffer({ track = "technology" }) {
                       {f && (
                         <>
                           <p className="text-white text-xs font-semibold mb-1">Start here: <span className="font-normal text-[#c0cfe0]">{f.steps[0]}</span></p>
-                          <p className="text-white text-xs font-semibold mb-1 mt-2">Then:</p>
-                          <ul className="list-disc list-inside text-[#c0cfe0] text-xs leading-relaxed mb-2">
-                            {f.steps.slice(1).map((step) => <li key={step}>{step}</li>)}
-                          </ul>
+                          {(FTA_CHECKS[gap.area] || []).length > 0 && (
+                            <>
+                              <p className="text-white text-xs font-semibold mb-1 mt-2">What this snapshot cannot tell you:</p>
+                              <ul className="list-disc list-inside text-[#c0cfe0] text-xs leading-relaxed mb-2">
+                                {FTA_CHECKS[gap.area].map((check) => <li key={check}>{check}</li>)}
+                              </ul>
+                            </>
+                          )}
                           <p className="text-xs text-[#c0cfe0]">
                             If you want a hand with this one: <Link to={f.servicePath} className="text-[#0077B3] font-semibold hover:underline">{f.serviceName}</Link>
                           </p>
@@ -430,46 +437,44 @@ export default function FreeAuditOffer({ track = "technology" }) {
               </div>
             </div>
 
-            <div className="bg-white rounded-lg p-8 text-center mb-12">
-              <CheckCircle className="w-10 h-10 text-[#0077B3] mx-auto mb-4" />
-              <h3 className="text-[#003B71] font-bold text-xl mb-2" style={{ fontFamily: "Outfit" }}>
-                Wish to learn more? Book a discovery call.
+            <div className="mb-12 p-5 rounded-md bg-[#dc2626]/5 border border-[#dc2626]/25">
+              <h3 className="text-white font-bold text-lg mb-2 flex items-center gap-2" style={{ fontFamily: "Outfit" }}>
+                <ShieldAlert className="w-5 h-5 text-[#dc2626]" /> The Part No Calculator Captures
               </h3>
-              <p className="text-[#4a5e78] text-sm mb-4 max-w-md mx-auto">
-                Bring this score. We will walk through {topGaps[0].area} first, put the rest in a sensible order, and tell you plainly what can wait. If we are not the right fit, you still leave knowing the order of operations.
+              <p className="text-[#c0cfe0] text-sm leading-relaxed mb-2">
+                Cyber risk is not an enterprise problem that skips small business. Verizon found credential abuse was the leading way attackers got in, at 22 percent of breaches, and ransomware was present in 88 percent of breaches at small and medium-sized businesses.
               </p>
-              <p className="text-[#4a5e78] text-xs mb-6">No pitch deck. No obligation. Your results are yours either way.</p>
-              <Link to="/discovery-call">
-                <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-md font-semibold px-8 h-12">
-                  Book a Discovery Call
-                </Button>
-              </Link>
-              <p className="text-[#4a5e78] text-xs mt-3">
-                Prefer to talk it through first? Call (952) 941-7333.
+              <p className="text-[#c0cfe0] text-sm leading-relaxed mb-2">
+                Insurance may help repay covered money after an incident. It cannot un-steal credentials, restore client trust, or give back the weeks spent recovering. The full projected loss from one bad day is incalculable, which is why the work that matters happens before it. Protecting small and mid-sized businesses from exactly this is why Veracity exists.
+              </p>
+              <p className="text-[#c0cfe0]/70 text-xs leading-relaxed">
+                Source: <a href={ASSESSMENT_SOURCES.credentials.url} target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">{ASSESSMENT_SOURCES.credentials.label}</a>. {ASSESSMENT_SOURCES.credentials.note}
               </p>
             </div>
 
             <div className="mb-12 p-5 rounded-md bg-[#0077B3]/5 border border-[#0077B3]/20">
               <h3 className="text-white font-bold text-lg mb-2 flex items-center gap-2" style={{ fontFamily: "Outfit" }}>
-                <PiggyBank className="w-5 h-5 text-[#0077B3]" /> Your Numbers, Plainly
+                <PiggyBank className="w-5 h-5 text-[#0077B3]" /> What Stronger Could Be Worth, As A Range
               </h3>
               {exposure ? (
                 track === "ai" ? (
                   <>
-                    <p className="text-white text-2xl font-extrabold mb-1">{exposure.annualHours.toLocaleString("en-US")} hours a year <span className="text-sm font-medium text-[#c0cfe0]">of repetitive work, about {money(exposure.annualCost)} at your rate</span></p>
-                    <p className="text-[#c0cfe0] text-xs leading-relaxed">Math: {savingsInputs.hoursPerWeek} manual hours per week across 52 weeks at {money(Number(savingsInputs.hourlyRate))} per hour. {exposure.assumptions}</p>
+                    <p className="text-white text-2xl font-extrabold mb-1">{money(exposure.scenarioLow)} to {money(exposure.scenarioHigh)} <span className="text-sm font-medium text-[#c0cfe0]">a year in repetitive work that automation could potentially return, {exposure.scenarioLowHours.toLocaleString("en-US")} to {exposure.scenarioHighHours.toLocaleString("en-US")} hours</span></p>
+                    <p className="text-[#c0cfe0] text-xs leading-relaxed">Math: {savingsInputs.hoursPerWeek} manual hours per week across 52 weeks at {money(Number(savingsInputs.hourlyRate))} per hour is {exposure.annualHours.toLocaleString("en-US")} hours, about {money(exposure.annualCost)}. The range models {exposure.scenarioLowPct} to {exposure.scenarioHighPct} percent of that. {exposure.assumptions}</p>
+                    <p className="text-[#c0cfe0]/70 text-xs leading-relaxed mt-2">Source: <a href={exposure.source.url} target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">{exposure.source.label}</a>. {exposure.source.note}</p>
                   </>
                 ) : (
                   <>
-                    <p className="text-white text-2xl font-extrabold mb-1">{money(exposure.annualExposure)} <span className="text-sm font-medium text-[#c0cfe0]">of downtime exposure a year, at your numbers</span></p>
-                    <p className="text-[#c0cfe0] text-xs leading-relaxed">Math: {savingsInputs.hoursPerYear} downtime hours per year at {money(Number(savingsInputs.hourlyCost))} per hour. {exposure.assumptions}</p>
+                    <p className="text-white text-2xl font-extrabold mb-1">{money(exposure.scenarioLow)} to {money(exposure.scenarioHigh)} <span className="text-sm font-medium text-[#c0cfe0]">a year of downtime exposure that stronger continuity and security could potentially avoid</span></p>
+                    <p className="text-[#c0cfe0] text-xs leading-relaxed">Math: {savingsInputs.hoursPerYear} downtime hours per year at {money(Number(savingsInputs.hourlyCost))} per hour is {money(exposure.annualExposure)} of exposure. The range models {exposure.scenarioLowPct} to {exposure.scenarioHighPct} percent of that. {exposure.assumptions}</p>
+                    <p className="text-[#c0cfe0]/70 text-xs leading-relaxed mt-2">Source: <a href={exposure.source.url} target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">{exposure.source.label}</a>. {exposure.source.note}</p>
                   </>
                 )
               ) : (
                 <p className="text-[#c0cfe0] text-xs leading-relaxed mb-3">
                   {track === "ai"
-                    ? "Curious what repetitive work adds up to? Add hours per week and a loaded hourly rate. We will do the arithmetic and nothing more. No invented savings claim."
-                    : "Curious what downtime adds up to? Add what one hour costs and roughly how many hours a year it happens. We will do the arithmetic and nothing more. No invented savings claim."}
+                    ? "Curious what repetitive work adds up to? Add hours per week and a loaded hourly rate. We will show a sourced planning range, labeled as an estimate, with the assumptions in plain sight."
+                    : "Curious what downtime adds up to? Add what one hour costs and roughly how many hours a year it happens. We will show a sourced planning range, labeled as an estimate, with the assumptions in plain sight."}
                 </p>
               )}
               <div className="grid grid-cols-2 gap-3 mt-3">
@@ -485,6 +490,25 @@ export default function FreeAuditOffer({ track = "technology" }) {
                   </>
                 )}
               </div>
+            </div>
+
+            <div className="bg-white rounded-lg p-8 text-center mb-12">
+              <CheckCircle className="w-10 h-10 text-[#0077B3] mx-auto mb-4" />
+              <h3 className="text-[#003B71] font-bold text-xl mb-2" style={{ fontFamily: "Outfit" }}>
+                Wish to learn more? Book a discovery call.
+              </h3>
+              <p className="text-[#4a5e78] text-sm mb-4 max-w-md mx-auto">
+                This score is the snapshot. The in-depth assessment is where we verify the unknowns above in your actual systems, starting with {topGaps[0].area}, confirm whether the range holds, and put the fixes in a sensible order. We will tell you plainly what can wait.
+              </p>
+              <p className="text-[#4a5e78] text-xs mb-6">No pitch deck. No obligation. Your results are yours either way.</p>
+              <Link to="/discovery-call">
+                <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-md font-semibold px-8 h-12">
+                  Book a Discovery Call
+                </Button>
+              </Link>
+              <p className="text-[#4a5e78] text-xs mt-3">
+                Prefer to talk it through first? Call (952) 941-7333.
+              </p>
             </div>
 
             <div className="text-center">
