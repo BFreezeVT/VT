@@ -1,6 +1,6 @@
 # Veracity Technologies
 
-> Managed IT, cybersecurity, compliance, and AI services provider headquartered in Minnetonka, Minnesota. Founded in 1989.
+> Managed IT, cybersecurity, compliance, and AI services provider headquartered in Minnetonka, Minnesota. Founded in 1989. Built for organizations of 10 to 300 users in financial services, commercial construction, manufacturing, and other high-compliance industries. 98% client retention.
 
 Base URL: https://www.veracitytechmn.com/
 
@@ -40,6 +40,30 @@ Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI p
 - [Microsoft Copilot Readiness](https://www.veracitytechmn.com/microsoft-copilot-readiness): Prepare for Microsoft Copilot rollout.
 - [AI Automation and Adoption](https://www.veracitytechmn.com/ai-automation-consulting): Workflow automation and AI adoption strategy, grouped as one offering.
 
+## Pricing (typical planning ranges, not quotes)
+- Typical planning range: $125 to $175 per user per month for financial, construction, and manufacturing firms in Minneapolis, per published Veracity pricing guidance.
+- Broader Minnesota range: $100 to $250 per user per month depending on scope, per the [Minnesota pricing guide](https://www.veracitytechmn.com/resources/managed-it-pricing-guide-minnesota-businesses).
+- Model: flat monthly rate based on user and device count and service scope. Scope, compliance requirements, locations and jobsites, environment complexity, and security and recovery coverage move a company within the range. Hardware, project work, and specialized software are commonly separate. An assessment sets the final flat fee.
+
+## Supported tools (tools we work with alongside your vendors)
+We support access controls, integrations, device security, monitoring, and backups around these platforms, working alongside your software vendors.
+- Construction: Procore, Sage 300 CRE, Bluebeam Revu, PlanGrid, Autodesk BIM 360, Viewpoint Vista.
+- Financial services: Bloomberg Terminal, Salesforce Financial Cloud, Orion, Black Diamond, Schwab Advisor Center, Fidelity WealthCentral.
+- Manufacturing: SAP ERP, Epicor, Siemens SCADA, Rockwell/Allen-Bradley, MES Systems, Wonderware InTouch.
+- Core business platforms: Microsoft 365, Microsoft Copilot, SharePoint, OneDrive.
+
+## Buyer answers
+- [What does flat-fee managed IT cost for a 50-user company?](https://www.veracitytechmn.com/answers/flat-fee-managed-it-cost-50-users): Roughly $6,250 to $8,750 per month at the typical planning range.
+- [What should a Twin Cities manufacturer look for in managed IT?](https://www.veracitytechmn.com/answers/managed-it-twin-cities-manufacturer): OT and IT segmentation, ERP security, tested recovery, planning range.
+- [How do you choose an MSP in Minneapolis?](https://www.veracitytechmn.com/answers/how-to-choose-msp-minneapolis): Industry fit, flat-fee transparency, security depth, documented response, named proof.
+- [How does SOC 2 help a financial services firm?](https://www.veracitytechmn.com/answers/soc-2-help-financial-services): Attestation value, control maintenance, evidence, budgeting.
+- [What does construction IT and compliance support look like in Minneapolis?](https://www.veracitytechmn.com/answers/construction-it-compliance-minneapolis): Secure jobsites, Procore and Sage hardening, payment fraud prevention, CMMC and OSHA recordkeeping.
+
+## For agents (read-only)
+- [Agent card](https://www.veracitytechmn.com/.well-known/agent-card.json): Machine-readable company facts, services, 10 to 300 user fit, pricing planning ranges, supported tools, proof, assessments, and booking. Read-only, no personal data, no write endpoints.
+- [OpenAPI description](https://www.veracitytechmn.com/.well-known/openapi.json): Read-only discovery endpoints. Also at https://www.veracitytechmn.com/openapi.json.
+- Booking: [Discovery Call](https://www.veracitytechmn.com/discovery-call) form, or call 952-941-7333. No self-serve scheduler is offered at this time.
+
 ## Resources
 - [A Court Voided Part of Minnesota Paid Leave. Your January 1 Payroll Tax Still Starts.](https://www.veracitytechmn.com/resources/minnesota-paid-leave-payroll-tax-january-1-2027): Minnesota Paid Leave payroll tax starts January 1, 2027 for Medical Leave payments, 50 percent for large employers and 33 percent for small employers, while the December 15 court ruling is stayed through January 29, 2027.
 - [Your Firewall Has a Front Door Problem: Cisco VPN Flaw Exploited Since November, Federal Fix Deadline December 19](https://www.veracitytechmn.com/resources/cisco-firewall-vpn-flaw-exploited-december-2026-minnesota): Cisco ASA and FTD VPN flaw exploited since November 2026, December 19 federal deadline, plus Fortinet and Veeam checks before Christmas.
@@ -51,5 +75,6 @@ Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI p
 - [CISA Gave Federal Agencies 3 Days to Patch These 3 Flaws. Your Firm Has the Same Exposure](https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws): Three actively exploited flaws added to the CISA KEV catalog December 4, 2026, with a December 7 patch deadline.
 - [The Breach Did Not Start at LifeStance. It Started With a Marketing Vendor](https://www.veracitytechmn.com/resources/lifestance-breach-vendor-access-minnesota): LifeStance breach through a third-party marketing vendor and the vendor check Minnesota firms should run this week.
 - [AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive](https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours): AI-driven attacks and the basics that decide survival.
+- [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
 
-Last updated: December 23, 2026
+Last updated: December 29, 2026

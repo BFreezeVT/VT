@@ -438,9 +438,17 @@ const BLOG_SLUGS = new Set([
   "zero-trust-architecture-explained",
   "zero-trust-architecture-for-manufacturers",
 ]);
+
+const ANSWER_SLUGS = new Set([
+  "flat-fee-managed-it-cost-50-users",
+  "managed-it-twin-cities-manufacturer",
+  "how-to-choose-msp-minneapolis",
+  "soc-2-help-financial-services",
+  "construction-it-compliance-minneapolis",
+]);
 // END GENERATED SLUG SETS
 
-const DYNAMIC_PREFIXES = ["/service-areas/", "/industries/", "/services/", "/resources/"];
+const DYNAMIC_PREFIXES = ["/service-areas/", "/industries/", "/services/", "/resources/", "/answers/"];
 
 // The slug set that owns a dynamic prefix, or null when the prefix is unknown.
 function slugSetForPrefix(prefix) {
@@ -448,6 +456,7 @@ function slugSetForPrefix(prefix) {
   if (prefix === "/industries/") return INDUSTRY_SLUGS;
   if (prefix === "/services/") return SERVICE_SLUGS;
   if (prefix === "/resources/") return BLOG_SLUGS;
+  if (prefix === "/answers/") return ANSWER_SLUGS;
   return null;
 }
 
@@ -498,6 +507,18 @@ export default function middleware(request) {
     // Normalize a trailing slash (except the root) so /resources/ matches /resources.
     if (pathname.length > 1 && pathname.endsWith("/")) {
       pathname = pathname.slice(0, -1);
+    }
+    // Permanent redirects for legacy URLs from the previous site. These
+    // mirror the redirects in vercel.json; handling them here too keeps
+    // them working regardless of platform redirect ordering.
+    const LEGACY_REDIRECTS = {
+      "/discoverycall": "/discovery-call",
+      "/services/minneapolis-it-consulting": "/services/it-consulting-vcio",
+      "/services/ai-for-business-minneapolis": "/ai-automation-consulting",
+      "/contact-us": "/contact",
+    };
+    if (LEGACY_REDIRECTS[pathname]) {
+      return Response.redirect(new URL(LEGACY_REDIRECTS[pathname], url.origin), 308);
     }
     // Let the API, static assets, and every known route continue to the app.
     if (pathname.startsWith("/api/")) return next();
