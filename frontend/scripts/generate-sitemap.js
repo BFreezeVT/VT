@@ -122,6 +122,10 @@ async function main() {
     entries.push(urlEntry(`${DOMAIN}/${slug}`, { ...AI_META_DEFAULT, priority }));
   });
 
+  extractSlugs("answerPagesData.js").forEach((slug) => {
+    entries.push(urlEntry(`${DOMAIN}/answers/${slug}`, { lastmod: "2026-12-28", changefreq: "monthly", priority: "0.8" }));
+  });
+
   const posts = getBlogPostsFromRepo();
   posts.forEach((post) => {
     entries.push(urlEntry(`${DOMAIN}/resources/${post.slug}`, { ...BLOG_META, lastmod: post.published_date }));

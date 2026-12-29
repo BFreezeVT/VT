@@ -1,0 +1,188 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Veracity Technologies Agent Discovery API",
+    "version": "2026-12-28",
+    "description": "Read-only, public discovery endpoints for Veracity Technologies, a managed IT, cybersecurity, compliance, and AI services provider in Minnetonka, Minnesota, serving organizations of 10 to 300 users. No authentication, no personal data, and no write endpoints. To book, use the discovery call page or call 952-941-7333.",
+    "contact": {
+      "name": "Veracity Technologies",
+      "url": "https://www.veracitytechmn.com/contact",
+      "email": "info@veracitytechmn.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.veracitytechmn.com"
+    }
+  ],
+  "paths": {
+    "/.well-known/agent-card.json": {
+      "get": {
+        "summary": "Agent card",
+        "description": "Company facts for agents: services, 10 to 300 user fit, industries, typical planning price ranges, supported tools, proof, assessments, and booking.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/openapi.json": {
+      "get": {
+        "summary": "OpenAPI description",
+        "description": "This document.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "llms.txt summary",
+        "description": "Plain-text company summary for language models.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "summary": "Sitemap",
+        "description": "All indexable pages.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/xml": {}
+            }
+          }
+        }
+      }
+    },
+    "/discovery-call": {
+      "get": {
+        "summary": "Discovery call",
+        "description": "Human booking page. Submit the form or call 952-941-7333.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/business-technology-assessment": {
+      "get": {
+        "summary": "Business Technology Assessment",
+        "description": "10-question assessment with instant on-screen results.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/ai-readiness-assessment": {
+      "get": {
+        "summary": "AI Readiness Assessment",
+        "description": "10 questions scoring AI readiness and AI risk together.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/answers/flat-fee-managed-it-cost-50-users": {
+      "get": {
+        "summary": "Answer: flat-fee managed IT cost for 50 users",
+        "description": "Direct answer with planning ranges and proof.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/answers/managed-it-twin-cities-manufacturer": {
+      "get": {
+        "summary": "Answer: managed IT for Twin Cities manufacturers",
+        "description": "Direct answer with planning ranges and proof.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/answers/how-to-choose-msp-minneapolis": {
+      "get": {
+        "summary": "Answer: how to choose an MSP in Minneapolis",
+        "description": "Direct answer with selection checks and proof.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/answers/soc-2-help-financial-services": {
+      "get": {
+        "summary": "Answer: SOC 2 help for financial services",
+        "description": "Direct answer with control maintenance detail and proof.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/answers/construction-it-compliance-minneapolis": {
+      "get": {
+        "summary": "Answer: construction IT and compliance in Minneapolis",
+        "description": "Direct answer with tool and compliance detail and proof.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}
