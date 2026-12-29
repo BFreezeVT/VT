@@ -65,6 +65,7 @@ We support access controls, integrations, device security, monitoring, and backu
 - Booking: [Discovery Call](https://www.veracitytechmn.com/discovery-call) form, or call 952-941-7333. No self-serve scheduler is offered at this time.
 
 ## Resources
+- [A Court Voided Part of Minnesota Paid Leave. Your January 1 Payroll Tax Still Starts.](https://www.veracitytechmn.com/resources/minnesota-paid-leave-payroll-tax-january-1-2027): Minnesota Paid Leave payroll tax starts January 1, 2027 for Medical Leave payments, 50 percent for large employers and 33 percent for small employers, while the December 15 court ruling is stayed through January 29, 2027.
 - [Your Firewall Has a Front Door Problem: Cisco VPN Flaw Exploited Since November, Federal Fix Deadline December 19](https://www.veracitytechmn.com/resources/cisco-firewall-vpn-flaw-exploited-december-2026-minnesota): Cisco ASA and FTD VPN flaw exploited since November 2026, December 19 federal deadline, plus Fortinet and Veeam checks before Christmas.
 - [No New AI Law? FINRA and the SEC Already Wrote the Rules, and Colorado's Deadline Is January 1](https://www.veracitytechmn.com/resources/ai-governance-for-financial-firms-minnesota): AI governance for Twin Cities financial firms, FINRA and SEC expectations, and Colorado's January 1, 2027 deadline.
 - [You Patched Tuesday. Microsoft Just Shipped an Emergency Fix Anyway](https://www.veracitytechmn.com/resources/microsoft-emergency-iis-patch-december-2026-cve-2026-105519): Microsoft emergency December 10, 2026 IIS patch for CVE-2026-105519, the Fortinet FortiManager flaw, and the weekend checklist before the December 13 CISA deadline.
@@ -76,4 +77,4 @@ We support access controls, integrations, device security, monitoring, and backu
 - [AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive](https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours): AI-driven attacks and the basics that decide survival.
 - [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
