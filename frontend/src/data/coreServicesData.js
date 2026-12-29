@@ -32,7 +32,8 @@ const coreServicesData = [
       { industrySlug: "high-compliance-it-support", example: "Documented change management and ticket history that auditors can review without a scramble." },
     ],
     faqs: [
-      { q: "How is Managed IT priced?", a: "Most Veracity clients are on a flat monthly rate based on user/device count and service scope, so IT costs are predictable rather than reactive break-fix billing." },
+      { q: "How is Managed IT priced?", a: "Most Veracity clients are on a flat monthly rate based on user/device count and service scope, so IT costs are predictable rather than reactive break-fix billing. As a planning range, our published pricing guidance is $125 to $175 per user per month for financial, construction, and manufacturing firms in Minneapolis, within a broader Minnesota range of $100 to $250 per user per month depending on scope. An assessment sets the final flat fee." },
+      { q: "What size company is Veracity managed IT built for?", a: "Organizations of 10 to 300 users, especially in financial services, commercial construction, manufacturing, and other high-compliance industries." },
       { q: "What's the difference between Managed IT and break-fix support?", a: "Break-fix means you call when something breaks and pay per incident. Managed IT means continuous monitoring and maintenance that prevents most incidents from happening in the first place, for a flat monthly cost." },
       { q: "We already have an internal IT person - can we still use Managed IT services?", a: "Yes. Many clients use a co-managed model where Veracity handles 24/7 monitoring, help desk overflow, and specialized security/compliance work while their internal IT staff focuses on day-to-day, in-person needs." },
       { q: "How long does onboarding take?", a: "A typical onboarding runs 2-4 weeks, including a full environment audit, documentation, and monitoring deployment, with no disruption to your day-to-day operations." },

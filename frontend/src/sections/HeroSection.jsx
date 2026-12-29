@@ -81,7 +81,7 @@ export default function HeroSection() {
             data-testid="hero-subhead"
             className="text-base md:text-lg text-[#33475e] leading-relaxed mb-10 max-w-2xl animate-fade-in-up stagger-3"
           >
-            Helping organizations reduce risk, strengthen cybersecurity, and leverage AI responsibly.
+            Helping organizations of 10 to 300 users reduce risk, strengthen cybersecurity, and leverage AI responsibly, with deep expertise in financial services, commercial construction, manufacturing, and high-compliance industries.
           </p>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 animate-fade-in-up stagger-4">

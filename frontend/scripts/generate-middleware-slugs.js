@@ -53,6 +53,7 @@ function main() {
   const industries = extractSlugs("industryData.js");
   const services = extractSlugs("coreServicesData.js");
   const blog = getBlogSlugs();
+  const answers = extractSlugs("answerPagesData.js");
   const legacyCities = getLegacyRedirectSlugs("/service-areas/");
   const legacyBlog = getLegacyRedirectSlugs("/resources/");
 
@@ -72,6 +73,8 @@ function main() {
     setLiteral("SERVICE_SLUGS", services),
     "",
     setLiteral("BLOG_SLUGS", blogSlugs),
+    "",
+    setLiteral("ANSWER_SLUGS", answers),
     "// END GENERATED SLUG SETS",
   ].join("\n");
 
@@ -86,7 +89,7 @@ function main() {
   const updated = mw.slice(0, start) + block + mw.slice(endLine);
   fs.writeFileSync(mwPath, updated);
   console.log(
-    `middleware.js slug sets regenerated: ${citySlugs.length} city (${cities.length} current + ${legacyCities.length} legacy), ${industries.length} industry, ${services.length} service, ${blogSlugs.length} blog (${blog.length} current + ${legacyBlog.length} legacy).`
+    `middleware.js slug sets regenerated: ${citySlugs.length} city (${cities.length} current + ${legacyCities.length} legacy), ${industries.length} industry, ${services.length} service, ${blogSlugs.length} blog (${blog.length} current + ${legacyBlog.length} legacy), ${answers.length} answer.`
   );
 }
 

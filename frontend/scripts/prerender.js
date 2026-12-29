@@ -245,8 +245,9 @@ async function main() {
   const serviceSlugs = extractSlugs("coreServicesData.js").map((s) => `/services/${s}`);
   const aiSlugs = extractSlugs("aiPagesData.js").map((s) => `/${s}`);
   const blogSlugs = getBlogSlugsFromRepo().map((s) => `/resources/${s}`);
+  const answerSlugs = extractSlugs("answerPagesData.js").map((s) => `/answers/${s}`);
 
-  const allRoutes = [...staticRoutes, ...citySlugs, ...industrySlugs, ...serviceSlugs, ...aiSlugs, ...blogSlugs];
+  const allRoutes = [...staticRoutes, ...citySlugs, ...industrySlugs, ...serviceSlugs, ...aiSlugs, ...blogSlugs, ...answerSlugs];
   console.log(`Prerendering ${allRoutes.length} routes...`);
 
   // The bundle filenames are content-hashed and change on every build. public/index.html

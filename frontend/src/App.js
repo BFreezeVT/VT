@@ -1,7 +1,6 @@
 import "@/App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navigation from "./sections/Navigation";
-import PasswordGate from "./components/PasswordGate";
 import HeroSection from "./sections/HeroSection";
 import TrustIndicators from "./sections/TrustIndicators";
 import { Component, useEffect, useRef, useCallback, lazy, Suspense } from "react";
@@ -45,6 +44,7 @@ const ReferralProgram = lazy(() => import("./pages/ReferralProgram"));
 const ServicesHub = lazy(() => import("./pages/ServicesHub"));
 const IndustriesHub = lazy(() => import("./pages/IndustriesHub"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const AnswerPage = lazy(() => import("./pages/AnswerPage"));
 
 // Below-fold homepage sections - each ships in its own chunk instead of bloating the
 // initial bundle every visitor downloads. Navigation, HeroSection and TrustIndicators
@@ -232,7 +232,6 @@ class RouteErrorBoundary extends Component {
 function App() {
   return (
     <BrowserRouter>
-      <PasswordGate>
         <ScrollToTop />
         <HubSpotPageView />
         <RouteErrorBoundary>
@@ -272,12 +271,12 @@ function App() {
           <Route path="/referral-program" element={<ReferralProgram />} />
           <Route path="/services" element={<ServicesHub />} />
           <Route path="/industries" element={<IndustriesHub />} />
+          <Route path="/answers/:answerSlug" element={<AnswerPage />} />
           <Route path="/:aiSlug" element={<AIPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
         </RouteErrorBoundary>
-      </PasswordGate>
     </BrowserRouter>
   );
 }
