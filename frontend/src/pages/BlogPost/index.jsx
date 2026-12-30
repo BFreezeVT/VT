@@ -190,11 +190,11 @@ export default function BlogPost() {
                 Ready to strengthen your security posture?
               </h3>
               <p className="text-[#94a8be] text-sm mb-6">
-                Schedule a free technology and cyber risk audit with our team.
+                Start with the free Business Technology Assessment. See your score before any form.
               </p>
               <Link to="/business-technology-assessment#start">
                 <Button className="bg-[#0077B3] hover:bg-[#0077B3]/90 text-white rounded-sm font-semibold px-8 h-11">
-                  Get Your Free Audit
+                  Start Your Business Technology Assessment
                 </Button>
               </Link>
             </div>

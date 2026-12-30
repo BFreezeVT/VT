@@ -4,6 +4,7 @@ import { Phone, ChevronLeft, Shield, Landmark, HardHat, Factory, ShieldCheck } f
 import { Button } from "../../components/ui/button";
 import { useEffect, useMemo } from "react";
 import industryData from "../../data/industryData";
+import coreServicesData from "../../data/coreServicesData";
 import { allTestimonials } from "../../data/industryTestimonials";
 import { useLeadSubmit } from "../../hooks/useLeadSubmit";
 import { buildIndustryStructuredData } from "../../lib/industryStructuredData";
@@ -142,6 +143,14 @@ export default function IndustryPage() {
         {/* Other industries */}
         <section className="py-16 bg-[#1c2f4a]">
           <div className="max-w-7xl mx-auto px-6 text-center">
+            <p className="text-[#94a8be] text-sm mb-4">Related services and assessments:</p>
+            <div className="flex justify-center gap-4 flex-wrap mb-10">
+              {coreServicesData.map((svc) => (
+                <Link key={svc.slug} to={`/services/${svc.slug}`} data-testid={`industry-related-service-${svc.slug}`} className="text-sm text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-5 py-2.5 transition-colors">{svc.name}</Link>
+              ))}
+              <Link to="/business-technology-assessment#start" data-testid="industry-related-bta" className="text-sm text-white bg-[#0077B3] border border-[#0077B3] px-5 py-2.5 transition-colors">Business Technology Assessment</Link>
+              <Link to="/ai-readiness-assessment#start" data-testid="industry-related-ai-assessment" className="text-sm text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-5 py-2.5 transition-colors">AI Readiness Assessment</Link>
+            </div>
             <p className="text-[#94a8be] text-sm mb-4">We also specialize in:</p>
             <div className="flex justify-center gap-4 flex-wrap">
               {otherIndustries.map((ind) => (

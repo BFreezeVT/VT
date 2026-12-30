@@ -647,7 +647,7 @@ These five steps will significantly reduce your risk, but they're just the begin
 - Incident response planning
 - Regular penetration testing
 
-*Veracity Technologies specializes in construction cybersecurity. Schedule a free audit to see where your firm stands.*"""
+*Veracity Technologies specializes in construction cybersecurity. Start with the free Business Technology Assessment to see where your firm stands: https://www.veracitytechmn.com/business-technology-assessment#start*"""
     },
     {
         "slug": "manufacturing-ot-it-security-guide",

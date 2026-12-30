@@ -1,5 +1,6 @@
 import Breadcrumbs from "../../components/Breadcrumbs";
 import { Button } from "../../components/ui/button";
+import { Link } from "react-router-dom";
 
 export default function IndustryHero({ industry, Icon }) {
   return (
@@ -22,13 +23,11 @@ export default function IndustryHero({ industry, Icon }) {
             <p data-testid="industry-subhead" className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-8 max-w-2xl">
               {industry.subhead}
             </p>
-            <Button
-              data-testid="industry-hero-cta"
-              onClick={() => document.getElementById("industry-form")?.scrollIntoView({ behavior: "smooth" })}
-              className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12 whitespace-normal h-auto min-h-12 max-w-full text-center"
-            >
-              {industry.ctaText}
-            </Button>
+            <Link to="/business-technology-assessment#start" data-testid="industry-hero-cta">
+              <Button className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12 whitespace-normal h-auto min-h-12 max-w-full text-center">
+                {industry.ctaText}
+              </Button>
+            </Link>
           </div>
           <div className="grid-border-card p-8 text-center">
             <p className="stat-number text-5xl sm:text-6xl text-white mb-2">{industry.heroStat.value}</p>

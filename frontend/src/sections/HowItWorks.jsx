@@ -4,17 +4,17 @@ import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 const steps = [
   {
     num: "1",
-    img: "/images/step-schedule.webp",
-    imgAlt: "Business owner on a discovery call from his office, calendar open",
-    title: "Schedule",
-    desc: "Book a discovery call to discuss your current IT setup, challenges, and goals. No pressure, no commitment.",
-  },
-  {
-    num: "2",
     img: "/images/step-assess.webp",
     imgAlt: "Consultant walking a business owner through assessment findings and security score",
     title: "Assess",
-    desc: "We perform a comprehensive assessment of your systems, security, and operations, uncovering hidden risks and inefficiencies.",
+    desc: "Start with the 10-question Business Technology Assessment. See your score and biggest gap on screen before any form.",
+  },
+  {
+    num: "2",
+    img: "/images/step-schedule.webp",
+    imgAlt: "Business owner on a discovery call from his office, calendar open",
+    title: "Review",
+    desc: "Review the snapshot with our team. We verify what the online assessment cannot tell you and sequence what matters first.",
   },
   {
     num: "3",
@@ -74,6 +74,18 @@ export default function HowItWorks() {
         </div>
 
         <div className="text-center">
+          {!completed && (
+            <>
+              <p className="text-white font-semibold text-base mb-4">Start with your score.</p>
+              <Link
+                data-testid="how-it-works-assessment-cta"
+                to="/business-technology-assessment#start"
+                className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-md font-semibold px-8 h-12 inline-flex items-center justify-center"
+              >
+                Start Your Business Technology Assessment
+              </Link>
+            </>
+          )}
           {completed && (
             <>
               <p className="text-white font-semibold text-base mb-4">Wish to learn more?</p>

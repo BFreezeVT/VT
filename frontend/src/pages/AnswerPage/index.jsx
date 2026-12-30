@@ -109,7 +109,13 @@ export default function AnswerPage() {
             </section>
 
             <div className="bg-white/5 border border-white/10 rounded-lg p-6 sm:p-8 text-center">
-              <p className="text-lg text-white font-semibold mb-4">Wish to learn more? Book a discovery call.</p>
+              <p className="text-lg text-white font-semibold mb-4">Start with your score, then decide what deserves a conversation.</p>
+              <Link
+                to="/business-technology-assessment#start"
+                className="inline-flex items-center justify-center bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12 transition-colors mr-3 mb-3"
+              >
+                Start Your Business Technology Assessment
+              </Link>
               <Link
                 to="/discovery-call"
                 className="inline-flex items-center justify-center bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12 transition-colors"

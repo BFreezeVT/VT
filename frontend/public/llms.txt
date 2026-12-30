@@ -29,13 +29,13 @@ Service areas (65): Minnetonka, Minneapolis, Saint Paul, Bloomington, Brooklyn P
 - [High-Compliance IT Support](https://www.veracitytechmn.com/industries/high-compliance-it-support): IT services for defense contractors, healthcare, and government suppliers.
 
 ## Assessments
-- [Business Technology Assessment](https://www.veracitytechmn.com/business-technology-assessment): 10-question assessment of technology, cybersecurity, and compliance, with instant on-screen results.
-- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment): The single AI assessment, 10 questions scoring AI readiness and AI risk together, with instant on-screen results.
+- [Business Technology Assessment](https://www.veracitytechmn.com/business-technology-assessment#start): 10-question assessment of technology, cybersecurity, and compliance, with instant on-screen results.
+- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment#start): The single AI assessment, 10 questions scoring AI readiness and AI risk together, with instant on-screen results.
 - [Human Risk Simulation](https://www.veracitytechmn.com/human-risk-simulation): A free interactive tool testing employee decision-making against AI-driven phishing and social engineering.
 
 ## AI as a Service
 Four offerings. Supporting AI topic pages (AI risk, AI security, shadow AI, AI policy, AI data governance, AI adoption, responsible AI) are grouped under these offerings.
-- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment): Start here to score AI readiness and risk.
+- [AI Readiness Assessment](https://www.veracitytechmn.com/ai-readiness-assessment#start): Start here to score AI readiness and risk.
 - [AI Governance and Policy](https://www.veracitytechmn.com/ai-governance): AI governance, policy, data governance, security, shadow AI, and responsible AI, grouped as one offering.
 - [Microsoft Copilot Readiness](https://www.veracitytechmn.com/microsoft-copilot-readiness): Prepare for Microsoft Copilot rollout.
 - [AI Automation and Adoption](https://www.veracitytechmn.com/ai-automation-consulting): Workflow automation and AI adoption strategy, grouped as one offering.

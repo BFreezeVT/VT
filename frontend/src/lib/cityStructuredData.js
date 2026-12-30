@@ -69,10 +69,10 @@ export function buildCityStructuredData(city) {
   const cityFaq = Array.isArray(city.faq) && city.faq.length > 0
     ? city.faq
     : [
-        { q: `Does Veracity Technologies provide IT support in ${city.name}, Minnesota?`, a: `Yes. Veracity Technologies provides managed IT services, cybersecurity, AI security, and compliance management to businesses in ${city.name}, MN. We cover ${city.neighborhoods.join(", ")} and surrounding areas. Call (952) 941-7333 for a free audit.` },
+        { q: `Does Veracity Technologies provide IT support in ${city.name}, Minnesota?`, a: `Yes. Veracity Technologies provides managed IT services, cybersecurity, AI security, and compliance management to businesses in ${city.name}, MN. We cover ${city.neighborhoods.join(", ")} and surrounding areas. Start with the free Business Technology Assessment at veracitytechmn.com/business-technology-assessment#start or call (952) 941-7333.` },
         { q: `What industries does Veracity serve in ${city.name}?`, a: `In ${city.name}, we serve ${city.localIndustries.join(", ")}. Each engagement is tailored to the specific compliance requirements and operational needs of your industry.` },
         { q: `What is the biggest IT challenge for businesses in ${city.name}?`, a: city.localChallenge },
-        { q: `Does Veracity Technologies offer a Business Technology Assessment in ${city.name}?`, a: `Yes. Veracity Technologies offers a free Business Technology Assessment to ${city.name} businesses, scoring technology infrastructure, cybersecurity readiness, compliance readiness, AI readiness, and automation maturity. Call (952) 941-7333 or visit veracitytechmn.com/business-technology-assessment to get started.` },
+        { q: `Does Veracity Technologies offer a Business Technology Assessment in ${city.name}?`, a: `Yes. Veracity Technologies offers a free Business Technology Assessment to ${city.name} businesses, scoring technology infrastructure, cybersecurity readiness, compliance readiness, AI readiness, and automation maturity. Call (952) 941-7333 or visit veracitytechmn.com/business-technology-assessment#start to get started.` },
         { q: `What AI readiness services does Veracity provide in ${city.name}?`, a: `Veracity Technologies provides AI readiness assessments, AI governance frameworks, and Microsoft Copilot readiness reviews to ${city.name} organizations, helping them adopt AI safely without creating compliance or data exposure risk.` },
       ];
 

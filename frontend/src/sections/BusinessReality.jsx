@@ -1,47 +1,13 @@
-import { useState, useEffect, useRef } from "react";
+import { useRef } from "react";
 import { Shield, Eye, Zap, ExternalLink, ArrowRight, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "../components/ui/button";
 import { useAssessmentCompleted } from "../lib/assessmentCompletion";
 
-function useCountUp(target, duration = 2000, startOnView = true) {
-  const [count, setCount] = useState(0);
-  const [started, setStarted] = useState(false);
-  const ref = useRef(null);
-
-  useEffect(() => {
-    if (!startOnView) { setCount(target); return; }
-    const observer = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting && !started) setStarted(true); },
-      { threshold: 0.3 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [startOnView, started, target]);
-
-  useEffect(() => {
-    if (!started) return;
-    const isDecimal = String(target).includes(".");
-    const numTarget = parseFloat(String(target).replace(/[^0-9.]/g, ""));
-    if (isNaN(numTarget)) { setCount(target); return; }
-    const steps = 60;
-    const increment = numTarget / steps;
-    let current = 0;
-    let step = 0;
-    const timer = setInterval(() => {
-      step++;
-      current = Math.min(current + increment, numTarget);
-      setCount(isDecimal ? current.toFixed(2) : Math.round(current));
-      if (step >= steps) { setCount(isDecimal ? numTarget.toFixed(2) : numTarget); clearInterval(timer); }
-    }, duration / steps);
-    return () => clearInterval(timer);
-  }, [started, target, duration]);
-
-  return { count, ref };
-}
-
 function StatCard({ stat, prefix = "", suffix = "", label, description, source, sourceUrl, sourceOrg, sourceYear, delay = 0 }) {
-  const { count, ref } = useCountUp(stat, 2000);
+  // Final value is rendered as static text so crawlers, AI extractors, and
+  // prerendered snapshots never read a mid-animation zero.
+  const ref = useRef(null);
   return (
     <div
       ref={ref}
@@ -49,7 +15,7 @@ function StatCard({ stat, prefix = "", suffix = "", label, description, source, 
       style={{ animationDelay: `${delay}ms` }}
     >
       <p className="stat-number text-3xl sm:text-4xl text-[#0a1220] mb-2">
-        {prefix}{typeof stat === "number" ? count : stat}{suffix}
+        {prefix}{stat}{suffix}
       </p>
       <p className="text-[#0a1220] font-semibold text-sm mb-2">{label}</p>
       <p className="text-[#4a5e78] text-xs leading-relaxed mb-4">{description}</p>
