@@ -7,8 +7,8 @@ export default function IndustryHero({ industry, Icon }) {
     <section data-testid="industry-hero" aria-label={`${industry.name} IT and cybersecurity services`} className="py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6">
         <Breadcrumbs items={[{ label: "Industries", to: "/industries" }, { label: industry.name }]} />
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
-          <div className="lg:col-span-2">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <div className="order-2 lg:order-1 lg:col-span-7">
             <div className="flex items-center gap-3 mb-4">
               <Icon className="w-5 h-5 text-[#0077B3]" />
               <p className="overline text-[#0077B3]">{industry.name} IT &amp; Cybersecurity</p>
@@ -29,9 +29,17 @@ export default function IndustryHero({ industry, Icon }) {
               </Button>
             </Link>
           </div>
-          <div className="grid-border-card p-8 text-center">
-            <p className="stat-number text-5xl sm:text-6xl text-white mb-2">{industry.heroStat.value}</p>
-            <p className="text-sm text-[#94a8be]">{industry.heroStat.label}</p>
+          <div
+            data-testid="industry-hero-stat"
+            className="order-1 lg:order-2 lg:col-span-5 border-t-4 border-[#0077B3] lg:border-t-0 lg:border-l-4 pt-8 lg:pt-2 lg:pl-12"
+          >
+            <p
+              className="stat-number text-7xl sm:text-8xl font-extrabold tracking-tight leading-none text-white mb-4 break-words"
+              style={{ fontFamily: "Outfit" }}
+            >
+              {industry.heroStat.value}
+            </p>
+            <p className="text-base md:text-lg leading-relaxed text-[#94a8be] max-w-sm">{industry.heroStat.label}</p>
           </div>
         </div>
       </div>
