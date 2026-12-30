@@ -48,10 +48,10 @@ function extractSlugs(fileName) {
 // Fixed lastmod/changefreq/priority for non-blog routes (only bump a date here
 // when that page's real content changes - do not auto-set to "today" on every build).
 const STATIC_META = {
-  "/": { lastmod: "2025-12-01", changefreq: "weekly", priority: "1.0" },
-  "/service-areas": { lastmod: "2025-12-01", changefreq: "weekly", priority: "0.9" },
-  "/business-technology-assessment": { lastmod: "2026-02-01", changefreq: "weekly", priority: "1.0" },
-  "/resources": { lastmod: "2025-12-01", changefreq: "weekly", priority: "0.8" },
+  "/": { lastmod: "2026-12-29", changefreq: "weekly", priority: "1.0" },
+  "/service-areas": { lastmod: "2026-12-29", changefreq: "weekly", priority: "0.9" },
+  "/business-technology-assessment": { lastmod: "2026-12-29", changefreq: "weekly", priority: "1.0" },
+  "/resources": { lastmod: "2026-12-29", changefreq: "weekly", priority: "0.8" },
   "/cyber-risk-scorecard": { lastmod: "2025-12-01", changefreq: "monthly", priority: "0.9" },
   "/ai-roi-preview": { lastmod: "2026-02-01", changefreq: "monthly", priority: "0.9" },
   "/human-risk-simulation": { lastmod: "2026-02-05", changefreq: "monthly", priority: "0.9" },
@@ -62,8 +62,8 @@ const STATIC_META = {
   "/testimonials": { lastmod: "2026-11-26", changefreq: "monthly", priority: "0.8" },
   "/2-free-hours": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.8" },
   "/aspirin": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.8" },
-  "/free-network-assessment": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.9" },
-  "/initial-consultation": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.8" },
+  "/free-network-assessment": { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.9" },
+  "/initial-consultation": { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.8" },
   "/it-buyers-guide": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.8" },
   "/cyber-security-tip-of-the-week": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.7" },
   "/mastering-ai": { lastmod: "2026-11-25", changefreq: "monthly", priority: "0.8" },
@@ -76,13 +76,13 @@ const STATIC_META = {
   "/press-releases": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.8" },
   "/support-center": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.7" },
   "/referral-program": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.7" },
-  "/services": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.9" },
-  "/industries": { lastmod: "2026-11-29", changefreq: "monthly", priority: "0.9" },
+  "/services": { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.9" },
+  "/industries": { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.9" },
 };
 
-const INDUSTRY_META = { lastmod: "2025-12-01", changefreq: "monthly", priority: "0.9" };
-const SERVICE_META = { lastmod: "2026-02-05", changefreq: "monthly", priority: "0.9" };
-const CITY_META = { lastmod: "2025-12-01", changefreq: "monthly", priority: "0.8" };
+const INDUSTRY_META = { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.9" };
+const SERVICE_META = { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.9" };
+const CITY_META = { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.8" };
 const AI_PRIORITY_OVERRIDES = {
   "ai-readiness-assessment": "0.9",
   "ai-governance": "0.9",
@@ -91,7 +91,7 @@ const AI_PRIORITY_OVERRIDES = {
   "microsoft-copilot-readiness": "0.9",
   "ai-roi-preview": "0.9",
 };
-const AI_META_DEFAULT = { lastmod: "2026-02-01", changefreq: "monthly", priority: "0.8" };
+const AI_META_DEFAULT = { lastmod: "2026-12-29", changefreq: "monthly", priority: "0.8" };
 const BLOG_META = { changefreq: "monthly", priority: "0.7" };
 
 function urlEntry(loc, meta) {

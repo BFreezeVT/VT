@@ -50,8 +50,8 @@ export function buildIndustryStructuredData(industry) {
       },
       {
         "@type": "Question",
-        name: `Does Veracity Technologies offer a free cybersecurity audit for ${industry.name.toLowerCase()} firms?`,
-        acceptedAnswer: { "@type": "Answer", text: `Yes. Veracity offers a free, non-invasive Technology & Cyber Risk Audit tailored to ${industry.name.toLowerCase()} that includes AI readiness assessment, network vulnerability scan, compliance gap analysis, and disaster recovery plan evaluation. Call (952) 941-7333 to schedule.` },
+        name: `Does Veracity Technologies offer a free Business Technology Assessment for ${industry.name.toLowerCase()} firms?`,
+        acceptedAnswer: { "@type": "Answer", text: `Yes. Veracity offers a free, non-invasive Business Technology Assessment tailored to ${industry.name.toLowerCase()} that includes AI readiness assessment, network vulnerability scan, compliance gap analysis, and disaster recovery plan evaluation. Start at veracitytechmn.com/business-technology-assessment#start or call (952) 941-7333.` },
       },
       {
         "@type": "Question",

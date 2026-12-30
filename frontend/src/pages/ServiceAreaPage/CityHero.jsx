@@ -1,10 +1,11 @@
-import { Phone, MapPin } from "lucide-react";
+import { Phone, MapPin, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 export default function CityHero({ city }) {
-  // The "Schedule Your Free {City} IT Audit" button only renders after the
+  // The city form button only renders after the
   // visitor has completed an assessment or submitted a form.
   const completed = useAssessmentCompleted();
   return (
@@ -30,6 +31,11 @@ export default function CityHero({ city }) {
           {city.subhead}
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
+          <Link to="/business-technology-assessment#start" data-testid="city-hero-assessment-cta">
+            <Button className="bg-[#0077B3] hover:bg-[#005f8f] text-white rounded-sm font-bold text-base px-8 h-12 whitespace-normal h-auto min-h-12 max-w-full text-center">
+              Start Your Free {city.name} Business Technology Assessment <ArrowRight className="w-4 h-4 ml-1" />
+            </Button>
+          </Link>
           {completed && (
             <Button
               data-testid="city-hero-cta"

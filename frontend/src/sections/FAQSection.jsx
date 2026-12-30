@@ -1,4 +1,5 @@
 import { ChevronDown } from "lucide-react";
+import { stringifyJsonLd } from "../lib/jsonLd";
 
 const faqCategories = [
   {
@@ -116,7 +117,21 @@ const faqCategories = [
 ];
 
 export default function FAQSection() {
+  // Homepage-only FAQ schema. This used to live in the global HTML template,
+  // which copied all 23 generic questions into every prerendered page and
+  // diluted page-specific FAQs (including each city page custom FAQ set).
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqCategories.flatMap((group) => group.items.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    }))),
+  };
   return (
+    <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(faqSchema) }} />
     <section
       id="faq"
       data-testid="faq-section"
@@ -186,5 +201,6 @@ export default function FAQSection() {
         </div>
       </div>
     </section>
+    </>
   );
 }

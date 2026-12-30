@@ -48,7 +48,7 @@ const answerPagesData = [
     links: [
       { to: "/services/managed-it-services", label: "Managed IT Services" },
       { to: "/resources/managed-it-pricing-guide-minnesota-businesses", label: "Minnesota managed IT pricing guide" },
-      { to: "/business-technology-assessment", label: "Business Technology Assessment" },
+      { to: "/business-technology-assessment#start", label: "Business Technology Assessment" },
     ],
   },
   {
