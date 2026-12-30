@@ -325,6 +325,7 @@ const BLOG_SLUGS = new Set([
   "maximizing-workplace-productivity-with-a-year-end-tech-refresh",
   "mdr-vs-mssp-minneapolis-smb",
   "mfa-implementation-guide-business",
+  "microsoft-365-scanner-email-password-shutoff-january-2027",
   "microsoft-copilot-techniques-to-boost-business-productivity",
   "microsoft-copilot-vs-chatgpt-for-business",
   "microsoft-emergency-iis-patch-december-2026-cve-2026-105519",
