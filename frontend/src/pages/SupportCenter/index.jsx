@@ -155,7 +155,7 @@ export default function SupportCenter() {
               <div>
                 <h2 className="text-white font-bold text-xl mb-2" style={{ fontFamily: "Outfit, sans-serif" }}>Support Clients Can Count On</h2>
                 <p className="text-[#94a8be] text-sm leading-relaxed">
-                  Our SOC 2 certified support team is part of why clients stay with us for years, with fast response times and people who know your environment.
+                  Our support team works with SOC 2 controls and is part of why clients stay with us for years, with fast response times and people who know your environment. Veracity was named to the <a href="https://www.crn.com/rankings-and-lists/msp2026-details?c=384" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">CRN 2026 Managed Service Provider 500</a> and to <a href="https://themspsummit.com/article/2026-msp-501-from-301-to-400/" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">the 2026 MSP 501</a>.
                 </p>
               </div>
             </div>

@@ -35,7 +35,7 @@ const WHY_VERACITY = [
   {
     icon: Award,
     title: "A Team That Invests in People",
-    text: "Join a SOC 2 certified team that invests in training, certification, and career growth while doing work that matters to Minnesota businesses.",
+    text: "Join a team with SOC 2 controls that invests in training, certification, and career growth while doing work that matters to Minnesota businesses.",
   },
   {
     icon: HeartHandshake,
@@ -48,12 +48,12 @@ export default function Careers() {
   useEffect(() => {
     document.title = "Careers | Veracity Technologies";
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Build your career at Veracity Technologies, a SOC 2 certified MSP in Minnetonka, MN. Competitive compensation, career advancement, and an exceptional work atmosphere for Twin Cities technology professionals.");
+    if (metaDesc) metaDesc.setAttribute("content", "Build your career at Veracity Technologies, an MSP in Minnetonka, MN, with SOC 2 controls. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Competitive compensation, career advancement, and an exceptional work atmosphere for Twin Cities technology professionals.");
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/careers");
     return () => {
       document.title = "Veracity Technologies | AI-Powered Cybersecurity & Managed IT";
-      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant. Free assessment available.");
+      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Free assessment available.");
       if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/");
     };
   }, []);
@@ -76,7 +76,7 @@ export default function Careers() {
               We Are Looking for the Best and Brightest Technology Minds
             </h1>
             <p className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-10 max-w-2xl mx-auto">
-              Do you have what it takes to join the Veracity Technologies family? We are a SOC 2 certified managed IT and cybersecurity provider in Minnetonka, Minnesota, serving small and midsize businesses across the Twin Cities since 1989.
+              Do you have what it takes to join the Veracity Technologies family? We are a managed IT and cybersecurity provider in Minnetonka, Minnesota, with SOC 2 controls, named to the <a href="https://www.crn.com/rankings-and-lists/msp2026-details?c=384" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">CRN 2026 Managed Service Provider 500</a> and to <a href="https://themspsummit.com/article/2026-msp-501-from-301-to-400/" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">the 2026 MSP 501</a>, serving small and midsize businesses across the Twin Cities since 1989.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-0 border-t border-white/10 pt-8 max-w-2xl mx-auto">
               <div data-testid="careers-metric-0" className="text-center px-4">

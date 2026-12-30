@@ -127,6 +127,19 @@
     ]
   },
   "proof": {
+    "soc2": "SOC 2",
+    "recognition": [
+      {
+        "name": "CRN 2026 Managed Service Provider 500",
+        "listOnline": "2026-02-11",
+        "pressRelease": "2026-05-07",
+        "sourceUrl": "https://www.crn.com/rankings-and-lists/msp2026-details?c=384"
+      },
+      {
+        "name": "2026 MSP 501",
+        "sourceUrl": "https://themspsummit.com/article/2026-msp-501-from-301-to-400/"
+      }
+    ],
     "clientRetention": "98%",
     "testimonialsUrl": "https://www.veracitytechmn.com/testimonials",
     "namedTestimonials": [
@@ -207,5 +220,5 @@
     "personalData": false,
     "authentication": "none"
   },
-  "lastUpdated": "2026-12-28"
+  "lastUpdated": "2026-12-30"
 }

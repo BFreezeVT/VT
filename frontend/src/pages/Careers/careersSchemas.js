@@ -15,7 +15,7 @@ export function buildWebPageSchema() {
     "@type": "WebPage",
     name: "Careers | Veracity Technologies",
     description:
-      "Build your career at Veracity Technologies, a SOC 2 certified MSP in Minnetonka, MN. Competitive compensation, career advancement, and an exceptional work atmosphere for Twin Cities technology professionals.",
+      "Build your career at Veracity Technologies, an MSP in Minnetonka, MN, with SOC 2 controls. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Competitive compensation, career advancement, and an exceptional work atmosphere for Twin Cities technology professionals.",
     url: "https://www.veracitytechmn.com/careers",
   };
 }

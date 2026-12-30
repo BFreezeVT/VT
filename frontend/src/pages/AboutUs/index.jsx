@@ -15,12 +15,12 @@ export default function AboutUs() {
   useEffect(() => {
     document.title = "About Us | Veracity Technologies";
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Meet Veracity Technologies, a SOC 2 certified MSP in Minnetonka, MN. Since 1989, we have helped Twin Cities SMBs in financial services, construction, manufacturing, and high-compliance industries secure and simplify their technology.");
+    if (metaDesc) metaDesc.setAttribute("content", "Meet Veracity Technologies, an MSP in Minnetonka, MN, with SOC 2 controls. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Since 1989, we have helped Twin Cities SMBs in financial services, construction, manufacturing, and high-compliance industries secure and simplify their technology.");
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/about");
     return () => {
       document.title = "Veracity Technologies | AI-Powered Cybersecurity & Managed IT";
-      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant, CMMC registered. Free assessment available.");
+      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Free assessment available.");
       if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/");
     };
   }, []);

@@ -94,7 +94,7 @@ const faqCategories = [
       },
       {
         q: "What makes Veracity different?",
-        a: "We operate as a Managed Intelligence Provider, not a traditional MSP. We use AI and automation to proactively detect and resolve issues rather than reacting when things break. Clients get dedicated account managers, faster response times, and strategic technology guidance, not just a help desk.",
+        a: "Veracity was named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. We operate as a Managed Intelligence Provider, not a traditional MSP. We use AI and automation to proactively detect and resolve issues rather than reacting when things break. Clients get dedicated account managers, faster response times, and strategic technology guidance, not just a help desk.",
       },
       {
         q: "What areas do you serve?",

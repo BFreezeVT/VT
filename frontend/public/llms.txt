@@ -6,6 +6,8 @@ Base URL: https://www.veracitytechmn.com/
 
 ## Company
 - [About Veracity](https://www.veracitytechmn.com/about): Company history, leadership, location, and services.
+- [Press Releases](https://www.veracitytechmn.com/press-releases): Veracity Technologies was named to the CRN 2026 Managed Service Provider 500 (list online February 11, 2026; press release May 7, 2026) and the 2026 MSP 501. SOC 2 controls.
+- Recognition sources: [CRN 2026 Managed Service Provider 500 listing](https://www.crn.com/rankings-and-lists/msp2026-details?c=384), [2026 MSP 501](https://themspsummit.com/article/2026-msp-501-from-301-to-400/).
 - [Client Success](https://www.veracitytechmn.com/client-success): Testimonials and client results.
 - [Service Areas](https://www.veracitytechmn.com/service-areas): 65 service areas across the Minneapolis-St. Paul metro and Central Minnesota.
 - [Contact](https://www.veracitytechmn.com/contact): Contact Veracity Technologies.
@@ -77,4 +79,4 @@ We support access controls, integrations, device security, monitoring, and backu
 - [AI Hackers Now Break In in Under 3 Hours. The Basics Still Decide Whether You Survive](https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours): AI-driven attacks and the basics that decide survival.
 - [1Password Was Breached. Your Passwords Are Safe. What Minnesota Businesses Should Do This Week](https://www.veracitytechmn.com/resources/1password-breach-what-minnesota-businesses-should-do): What the 1Password breach means for Minnesota businesses.
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026

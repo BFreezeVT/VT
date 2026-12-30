@@ -152,12 +152,13 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Credentials: only verified, plain wording. Unverified CMMC, ISO,
-              CompTIA, and affiliation claims removed Dec 2026 pending proof. */}
+          {/* Credentials: verified recognition with source links, plain SOC 2 wording. */}
           <div>
             <p className="overline text-[#94a8be] mb-4">Credentials</p>
             <div className="space-y-2 text-sm text-[#94a8be]">
               <p data-testid="footer-credential-soc2">SOC 2</p>
+              <p><a data-testid="footer-credential-crn" href="https://www.crn.com/rankings-and-lists/msp2026-details?c=384" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">CRN 2026 Managed Service Provider 500</a></p>
+              <p><a data-testid="footer-credential-msp501" href="https://themspsummit.com/article/2026-msp-501-from-301-to-400/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">2026 MSP 501</a></p>
               <p>Compliance support for CMMC, HIPAA, and SOC 2</p>
               <p>Serving the Twin Cities metro</p>
             </div>
