@@ -22,6 +22,129 @@ const categoryColors = {
   "Business Continuity": "text-[#0077B3] border-[#0077B3]/30",
 };
 
+const personaShelves = [
+  {
+    id: "owners",
+    testId: "resources-shelf-owners",
+    heading: "For Owners",
+    patterns: [/\bowner/i, /\bbusiness/i],
+  },
+  {
+    id: "cfos",
+    testId: "resources-shelf-cfos",
+    heading: "For CFOs",
+    patterns: [/\bcfo/i, /\bbudget/i, /\bcost/i, /\broi\b/i],
+  },
+  {
+    id: "compliance",
+    testId: "resources-shelf-compliance",
+    heading: "For Compliance",
+    patterns: [/\bcompliance/i, /\baudit/i, /\bhipaa\b/i, /\bcmmc\b/i],
+  },
+];
+
+function getPostKey(post, fallback) {
+  return String(post?.slug || post?.title || fallback);
+}
+
+function parsePublishedDate(value) {
+  if (!value) return null;
+  const timestamp = Date.parse(String(value));
+  return Number.isFinite(timestamp) ? timestamp : null;
+}
+
+function sortDistinctPostsByRecency(posts) {
+  const sorted = posts
+    .map((post, index) => ({ post, index, timestamp: parsePublishedDate(post?.published_date) }))
+    .sort((a, b) => {
+      const aTime = a.timestamp === null ? -Infinity : a.timestamp;
+      const bTime = b.timestamp === null ? -Infinity : b.timestamp;
+      if (aTime !== bTime) return bTime - aTime;
+      return a.index - b.index;
+    });
+
+  const seen = new Set();
+  const distinct = [];
+  sorted.forEach(({ post, index }) => {
+    const key = getPostKey(post, index);
+    if (!seen.has(key)) {
+      seen.add(key);
+      distinct.push(post);
+    }
+  });
+  return distinct;
+}
+
+function postMatchesShelf(post, patterns) {
+  const haystack = [post?.category, post?.title, post?.excerpt].filter(Boolean).join(" ");
+  return patterns.some((pattern) => pattern.test(haystack));
+}
+
+function MagazineCard({ post }) {
+  return (
+    <Link
+      to={`/resources/${post.slug}`}
+      className="grid-border-card overflow-hidden group hover:border-[#0077B3] transition-colors block flex flex-col"
+    >
+      <img
+        src={getBlogCategoryImage(post.category)}
+        alt={`${post.category} illustration`}
+        className="w-full h-32 object-cover"
+        loading="lazy"
+        width={512}
+        height={512}
+      />
+      <div className="p-6 flex flex-col flex-1">
+        <div className="flex items-center gap-3 mb-4">
+          <span className={`text-[10px] uppercase tracking-wider border px-2 py-0.5 ${categoryColors[post.category] || "text-[#0077B3] border-white/10"}`}>
+            {post.category}
+          </span>
+          <span className="flex items-center gap-1 text-[#94a8be]/60 text-xs">
+            <Clock className="w-3 h-3" /> {post.read_time}
+          </span>
+        </div>
+        <h3
+          className="text-white font-bold text-lg mb-4 group-hover:text-[#0077B3] transition-colors leading-tight flex-1"
+          style={{ fontFamily: "Outfit" }}
+        >
+          {post.title}
+        </h3>
+        <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/10">
+          <span className="text-xs text-[#94a8be]/60">{post.published_date}</span>
+          <span className="text-[#0077B3] text-sm font-medium flex items-center gap-1 group-hover:text-white transition-colors">
+            Read <ArrowRight className="w-3 h-3" />
+          </span>
+        </div>
+      </div>
+    </Link>
+  );
+}
+
+function ShelfCard({ post }) {
+  return (
+    <Link
+      to={`/resources/${post.slug}`}
+      className="grid-border-card group hover:border-[#0077B3] transition-colors block p-5"
+    >
+      <div className="flex items-center gap-3 mb-3">
+        <span className={`text-[10px] uppercase tracking-wider border px-2 py-0.5 ${categoryColors[post.category] || "text-[#0077B3] border-white/10"}`}>
+          {post.category}
+        </span>
+        <span className="flex items-center gap-1 text-[#94a8be]/60 text-xs">
+          <Clock className="w-3 h-3" /> {post.read_time}
+        </span>
+      </div>
+      <h3
+        className="text-white font-bold text-base mb-3 group-hover:text-[#0077B3] transition-colors leading-tight"
+        style={{ fontFamily: "Outfit" }}
+      >
+        {post.title}
+      </h3>
+      <span className="text-xs text-[#94a8be]/60">{post.published_date}</span>
+    </Link>
+  );
+}
+
 export default function BlogIndex() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -86,6 +209,24 @@ export default function BlogIndex() {
       return matchesCategory && matchesSearch;
     });
   }, [posts, searchQuery, selectedCategory]);
+
+  const showMagazine = !loading && posts.length > 0 && !searchQuery.trim() && selectedCategory === "All";
+
+  const magazine = useMemo(() => {
+    const sortedDistinctPosts = sortDistinctPostsByRecency(posts);
+    return {
+      featuredPost: sortedDistinctPosts[0] || null,
+      startHerePosts: sortedDistinctPosts.slice(1, 4),
+      shelves: personaShelves
+        .map((shelf) => ({
+          ...shelf,
+          posts: sortedDistinctPosts
+            .filter((post) => postMatchesShelf(post, shelf.patterns))
+            .slice(0, 3),
+        }))
+        .filter((shelf) => shelf.posts.length > 0),
+    };
+  }, [posts]);
 
   return (
     <div className="min-h-screen bg-[#1c2f4a]" data-testid="blog-index">
@@ -180,6 +321,88 @@ export default function BlogIndex() {
                 {loading ? "Loading articles..." : `Showing ${filteredPosts.length} of ${posts.length} articles`}
               </p>
             </div>
+
+            {showMagazine && magazine.featuredPost && (
+              <>
+                <section data-testid="resources-featured" aria-label="Featured story" className="mb-14">
+                  <p className="overline text-[#FF5722] mb-4">Featured story</p>
+                  <Link
+                    to={`/resources/${magazine.featuredPost.slug}`}
+                    className="grid-border-card overflow-hidden group hover:border-[#0077B3] transition-colors grid md:grid-cols-2"
+                  >
+                    <img
+                      src={getBlogCategoryImage(magazine.featuredPost.category)}
+                      alt={`${magazine.featuredPost.category} illustration`}
+                      className="w-full h-64 md:h-full md:min-h-[360px] object-cover"
+                      loading="lazy"
+                      width={512}
+                      height={512}
+                    />
+                    <div className="p-8 lg:p-10 flex flex-col">
+                      <div className="flex flex-wrap items-center gap-3 mb-5">
+                        <span className={`text-[10px] uppercase tracking-wider border px-2 py-0.5 ${categoryColors[magazine.featuredPost.category] || "text-[#0077B3] border-white/10"}`}>
+                          {magazine.featuredPost.category}
+                        </span>
+                        <span className="flex items-center gap-1 text-[#94a8be]/60 text-xs">
+                          <Clock className="w-3 h-3" /> {magazine.featuredPost.read_time}
+                        </span>
+                        <span className="text-xs text-[#94a8be]/60">{magazine.featuredPost.published_date}</span>
+                      </div>
+                      <h2
+                        className="text-white font-extrabold text-3xl lg:text-4xl mb-4 group-hover:text-[#0077B3] transition-colors leading-tight"
+                        style={{ fontFamily: "Outfit" }}
+                      >
+                        {magazine.featuredPost.title}
+                      </h2>
+                      <p className="text-[#94a8be] text-base leading-relaxed mb-8 flex-1">
+                        {magazine.featuredPost.excerpt}
+                      </p>
+                      <span className="text-[#0077B3] text-sm font-semibold flex items-center gap-2 group-hover:text-white transition-colors">
+                        Read the featured story <ArrowRight className="w-4 h-4" />
+                      </span>
+                    </div>
+                  </Link>
+                </section>
+
+                <section data-testid="resources-start-here" aria-label="Start Here" className="mb-14">
+                  <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
+                    <h2 className="text-white font-extrabold text-2xl sm:text-3xl" style={{ fontFamily: "Outfit" }}>
+                      Start Here
+                    </h2>
+                    <p className="text-[#94a8be] text-sm">Three recent reads to get oriented.</p>
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    {magazine.startHerePosts.map((post, i) => (
+                      <MagazineCard key={getPostKey(post, i)} post={post} />
+                    ))}
+                  </div>
+                </section>
+
+                {magazine.shelves.map((shelf) => (
+                  <section
+                    key={shelf.id}
+                    data-testid={shelf.testId}
+                    aria-label={shelf.heading}
+                    className="mb-12"
+                  >
+                    <h2 className="text-white font-extrabold text-2xl sm:text-3xl mb-6" style={{ fontFamily: "Outfit" }}>
+                      {shelf.heading}
+                    </h2>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                      {shelf.posts.map((post, i) => (
+                        <ShelfCard key={getPostKey(post, i)} post={post} />
+                      ))}
+                    </div>
+                  </section>
+                ))}
+
+                <div className="border-t border-white/10 pt-10 mb-8">
+                  <h2 className="text-white font-extrabold text-2xl sm:text-3xl" style={{ fontFamily: "Outfit" }}>
+                    All articles
+                  </h2>
+                </div>
+              </>
+            )}
 
             {loading ? (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-hidden="true">
