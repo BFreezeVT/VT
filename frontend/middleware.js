@@ -330,6 +330,7 @@ const BLOG_SLUGS = new Set([
   "microsoft-emergency-iis-patch-december-2026-cve-2026-105519",
   "midyear-reality-check-whats-changed-in-your-systems-since-january",
   "minnesota-consumer-data-privacy-act-fines-polaris",
+  "minnesota-paid-leave-payroll-tax-january-1-2027",
   "more-tools-wont-fix-your-weak-security",
   "msp-vs-break-fix-it-support",
   "national-clean-out-your-computer-day-declutter-your-computer-to-boost-productivity-and-security",
@@ -437,9 +438,76 @@ const BLOG_SLUGS = new Set([
   "zero-trust-architecture-explained",
   "zero-trust-architecture-for-manufacturers",
 ]);
+
+const ANSWER_SLUGS = new Set([
+  "flat-fee-managed-it-cost-50-users",
+  "managed-it-twin-cities-manufacturer",
+  "how-to-choose-msp-minneapolis",
+  "soc-2-help-financial-services",
+  "construction-it-compliance-minneapolis",
+]);
+
+const LEGACY_REDIRECTS = {
+  "/contact-us": "/contact",
+  "/discoverycall": "/discovery-call",
+  "/resources/ai-tools-are-everywhere.heres-how-to-use-them-without-making-a-mess": "/resources/ai-tools-are-everywhere-heres-how-to-use-them-without-making-a-mess",
+  "/resources/chatgpt-vs.microsoft-copilot-vs.private-ai-which-is-right-for-your-minneapolis-business": "/resources/chatgpt-vs-microsoft-copilot-vs-private-ai-which-is-right-for-your-minneapolis-business",
+  "/resources/co-managed-vs.fully-managed-it-which-model-fits-your-business-best": "/resources/co-managed-vs-fully-managed-it-which-model-fits-your-business-best",
+  "/resources/cyber-incident-in-st.paul-prompts-statewide-emergency": "/resources/cyber-incident-in-st-paul-prompts-statewide-emergency",
+  "/resources/managed-ai-vs.diy-ai-why-letting-employees-figure-it-out-is-costing-you-more-than-you-think": "/resources/managed-ai-vs-diy-ai-why-letting-employees-figure-it-out-is-costing-you-more-than-you-think",
+  "/resources/managed-it-vs.it-compliance-services-whats-the-difference-and-do-you-need-both": "/resources/managed-it-vs-it-compliance-services-whats-the-difference-and-do-you-need-both",
+  "/resources/the-average-data-breach-now-costs-4.88-million-how-much-would-it-cost-you": "/resources/the-average-data-breach-now-costs-4-88-million-how-much-would-it-cost-you",
+  "/service-areas/albertville-mn-it-services-support": "/service-areas/albertville-mn",
+  "/service-areas/andover-mn-it-services-support": "/service-areas/andover-mn",
+  "/service-areas/anoka-mn-it-services-support": "/service-areas/anoka-mn",
+  "/service-areas/apple-valley-mn-it-services-support": "/service-areas/apple-valley-mn",
+  "/service-areas/blaine-mn-it-services-support": "/service-areas/blaine-mn",
+  "/service-areas/bloomington-mn-it-services-support": "/service-areas/bloomington-mn",
+  "/service-areas/brooklyn-park-mn-it-services-support": "/service-areas/brooklyn-park-mn",
+  "/service-areas/burnsville-mn-it-services-support": "/service-areas/burnsville-mn",
+  "/service-areas/champlin-mn-it-services-support": "/service-areas/champlin-mn",
+  "/service-areas/chanhassen-mn-it-services-support": "/service-areas/chanhassen-mn",
+  "/service-areas/chaska-mn-it-services-support": "/service-areas/chaska-mn",
+  "/service-areas/coon-rapids-mn-it-services-support": "/service-areas/coon-rapids-mn",
+  "/service-areas/eagan-mn-it-services-support": "/service-areas/eagan-mn",
+  "/service-areas/eden-prairie-mn-it-services-support": "/service-areas/eden-prairie-mn",
+  "/service-areas/edina-mn-it-services-support": "/service-areas/edina-mn",
+  "/service-areas/elk-river-mn-it-services-support": "/service-areas/elk-river-mn",
+  "/service-areas/excelsior-mn-it-services-support": "/service-areas/excelsior-mn",
+  "/service-areas/golden-valley-mn-it-services-support": "/service-areas/golden-valley-mn",
+  "/service-areas/hopkins-mn-it-services-support": "/service-areas/hopkins-mn",
+  "/service-areas/lakeville-mn-it-services-support": "/service-areas/lakeville-mn",
+  "/service-areas/maple-grove-mn-it-services-support": "/service-areas/maple-grove-mn",
+  "/service-areas/medina-mn-it-services-support": "/service-areas/medina-mn",
+  "/service-areas/minneapolis-it-services-support": "/service-areas/minneapolis-mn",
+  "/service-areas/minnetonka-it-services-support": "/service-areas/minnetonka-mn",
+  "/service-areas/minnetrista-mn-it-services-support": "/service-areas/minnetrista-mn",
+  "/service-areas/mound-mn-it-services-support": "/service-areas/mound-mn",
+  "/service-areas/orono-mn-it-services-support": "/service-areas/orono-mn",
+  "/service-areas/plymouth-mn-it-services-support": "/service-areas/plymouth-mn",
+  "/service-areas/prior-lake-mn-it-services-support": "/service-areas/prior-lake-mn",
+  "/service-areas/richfield-mn-it-services-support": "/service-areas/richfield-mn",
+  "/service-areas/rogers-mn-it-services-support": "/service-areas/rogers-mn",
+  "/service-areas/roseville-mn-it-services-support": "/service-areas/roseville-mn",
+  "/service-areas/savage-mn-it-services-support": "/service-areas/savage-mn",
+  "/service-areas/shakopee-mn-it-services-support": "/service-areas/shakopee-mn",
+  "/service-areas/st-cloud-mn-it-services-support": "/service-areas/st-cloud-mn",
+  "/service-areas/st-louis-park-it-services-support": "/service-areas/st-louis-park-mn",
+  "/service-areas/st-paul-it-services-support": "/service-areas/st-paul-mn",
+  "/service-areas/stillwater-mn-it-services-support": "/service-areas/stillwater-mn",
+  "/service-areas/twin-cities-it-services-support": "/service-areas/twin-cities-mn",
+  "/service-areas/vadnais-heights-mn-it-services-support": "/service-areas/vadnais-heights-mn",
+  "/service-areas/victoria-mn-it-services-support": "/service-areas/victoria-mn",
+  "/service-areas/waconia-mn-it-services-support": "/service-areas/waconia-mn",
+  "/service-areas/wayzata-mn-it-services-support": "/service-areas/wayzata-mn",
+  "/service-areas/white-bear-lake-mn-it-services-support": "/service-areas/white-bear-lake-mn",
+  "/service-areas/woodbury-mn-it-services-support": "/service-areas/woodbury-mn",
+  "/services/ai-for-business-minneapolis": "/ai-automation-consulting",
+  "/services/minneapolis-it-consulting": "/services/it-consulting-vcio",
+};
 // END GENERATED SLUG SETS
 
-const DYNAMIC_PREFIXES = ["/service-areas/", "/industries/", "/services/", "/resources/"];
+const DYNAMIC_PREFIXES = ["/service-areas/", "/industries/", "/services/", "/resources/", "/answers/"];
 
 // The slug set that owns a dynamic prefix, or null when the prefix is unknown.
 function slugSetForPrefix(prefix) {
@@ -447,6 +515,7 @@ function slugSetForPrefix(prefix) {
   if (prefix === "/industries/") return INDUSTRY_SLUGS;
   if (prefix === "/services/") return SERVICE_SLUGS;
   if (prefix === "/resources/") return BLOG_SLUGS;
+  if (prefix === "/answers/") return ANSWER_SLUGS;
   return null;
 }
 
@@ -497,6 +566,12 @@ export default function middleware(request) {
     // Normalize a trailing slash (except the root) so /resources/ matches /resources.
     if (pathname.length > 1 && pathname.endsWith("/")) {
       pathname = pathname.slice(0, -1);
+    }
+    // Permanent redirects for legacy URLs, generated from vercel.json into
+    // LEGACY_REDIRECTS above. Handling every alias here keeps canonical
+    // behavior independent of platform redirect ordering.
+    if (LEGACY_REDIRECTS[pathname]) {
+      return Response.redirect(new URL(LEGACY_REDIRECTS[pathname], url.origin), 308);
     }
     // Let the API, static assets, and every known route continue to the app.
     if (pathname.startsWith("/api/")) return next();

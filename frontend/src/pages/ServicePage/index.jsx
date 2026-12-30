@@ -14,6 +14,7 @@ import ServiceFAQ from "./ServiceFAQ";
 import ServiceCTA from "./ServiceCTA";
 import ServiceRelated from "./ServiceRelated";
 import ServiceFooter from "./ServiceFooter";
+import ServiceManagedExtras from "./ServiceManagedExtras";
 
 export default function ServicePage() {
   const { serviceSlug } = useParams();
@@ -88,6 +89,7 @@ export default function ServicePage() {
         <ServiceBenefits svc={svc} />
         <ServiceDetails svc={svc} />
         <ServiceIndustryExamples svc={svc} />
+        {svc.slug === "managed-it-services" ? <ServiceManagedExtras /> : null}
         <ServiceFAQ svc={svc} />
         <ServiceCTA svc={svc} />
         <ServiceRelated svc={svc} />

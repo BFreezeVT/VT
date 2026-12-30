@@ -1,12 +1,12 @@
 import "@/App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navigation from "./sections/Navigation";
-import PasswordGate from "./components/PasswordGate";
 import HeroSection from "./sections/HeroSection";
 import TrustIndicators from "./sections/TrustIndicators";
 import { Component, useEffect, useRef, useCallback, lazy, Suspense } from "react";
 import DiscoveryCall from "./pages/DiscoveryCall";
 import { useLocation } from "react-router-dom";
+import { trackHubSpotPageView } from "./lib/hubspot";
 
 // Route-level code splitting - each non-homepage page (and its dependencies like recharts/jspdf)
 // ships in its own chunk instead of bloating the initial homepage bundle every visitor downloads.
@@ -44,6 +44,7 @@ const ReferralProgram = lazy(() => import("./pages/ReferralProgram"));
 const ServicesHub = lazy(() => import("./pages/ServicesHub"));
 const IndustriesHub = lazy(() => import("./pages/IndustriesHub"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const AnswerPage = lazy(() => import("./pages/AnswerPage"));
 
 // Below-fold homepage sections - each ships in its own chunk instead of bloating the
 // initial bundle every visitor downloads. Navigation, HeroSection and TrustIndicators
@@ -89,22 +90,49 @@ function lerpColor(stops, t) {
   return `rgb(${Math.round(stops[lower][0] + (stops[upper][0] - stops[lower][0]) * frac)},${Math.round(stops[lower][1] + (stops[upper][1] - stops[lower][1]) * frac)},${Math.round(stops[lower][2] + (stops[upper][2] - stops[lower][2]) * frac)})`;
 }
 
+function HubSpotPageView() {
+  const { pathname } = useLocation();
+  const firstRender = useRef(true);
+  useEffect(() => {
+    // The tracking script records the initial page view itself. Report
+    // client-side route changes so SPA navigation keeps attribution intact.
+    if (firstRender.current) { firstRender.current = false; return; }
+    trackHubSpotPageView(pathname);
+  }, [pathname]);
+  return null;
+}
+
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
   useEffect(() => {
-    if (hash) {
-      const id = hash.replace("#", "");
-      requestAnimationFrame(() => {
-        const el = document.getElementById(id);
-        if (el) {
-          el.scrollIntoView({ behavior: "smooth" });
-        } else {
-          window.scrollTo(0, 0);
-        }
-      });
-    } else {
+    if (!hash) {
       window.scrollTo(0, 0);
+      return undefined;
     }
+    const id = hash.replace("#", "");
+    // Route chunks are lazy, so the target may not exist on the first frame.
+    // Retry briefly instead of giving up and dumping the visitor at the top.
+    // Assessment deep links (#start) jump instantly: the click already said
+    // "start", a long smooth scroll halfway down the page is the friction
+    // this removes.
+    let attempts = 0;
+    let timer;
+    const tryScroll = () => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView({ behavior: id === "start" ? "auto" : "smooth" });
+      } else if (attempts < 40) {
+        attempts += 1;
+        timer = setTimeout(tryScroll, 50);
+      } else {
+        window.scrollTo(0, 0);
+      }
+    };
+    const frame = requestAnimationFrame(tryScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      clearTimeout(timer);
+    };
   }, [pathname, hash]);
   return null;
 }
@@ -204,8 +232,8 @@ class RouteErrorBoundary extends Component {
 function App() {
   return (
     <BrowserRouter>
-      <PasswordGate>
         <ScrollToTop />
+        <HubSpotPageView />
         <RouteErrorBoundary>
         <Suspense fallback={<RouteFallback />}>
           <Routes>
@@ -243,12 +271,12 @@ function App() {
           <Route path="/referral-program" element={<ReferralProgram />} />
           <Route path="/services" element={<ServicesHub />} />
           <Route path="/industries" element={<IndustriesHub />} />
+          <Route path="/answers/:answerSlug" element={<AnswerPage />} />
           <Route path="/:aiSlug" element={<AIPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
         </RouteErrorBoundary>
-      </PasswordGate>
     </BrowserRouter>
   );
 }

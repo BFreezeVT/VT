@@ -1,4 +1,5 @@
 import Breadcrumbs from "../../components/Breadcrumbs";
+import { Link } from "react-router-dom";
 import OfferLayout from "../Offers/OfferLayout";
 import OfferLeadForm from "../Offers/OfferLeadForm";
 
@@ -62,13 +63,13 @@ export default function FreeNetworkAssessment() {
             <OfferLeadForm
               offerName="Free Network Assessment"
               sourcePage="free-network-assessment"
-              heading="Sign me up for the free assessment"
-              subheading="Simply fill out the form on this page to get started."
+              heading="Request the in-depth network review"
+              subheading="Start with the online Business Technology Assessment for an instant snapshot, or use this form to request the deeper network review."
               testId="free-network-assessment-form"
               buttonText="Sign Me Up for the Free Assessment"
             />
             <p className="text-center text-sm text-[#94a8be] mt-4">
-              Prefer to talk? Call us at <a href="tel:9529417333" className="text-white hover:underline">(952) 941-7333</a> or schedule a 10-minute Discovery Call.
+              Prefer to start online? <Link to="/business-technology-assessment#start" className="text-white hover:underline">Start the Business Technology Assessment</Link> or call <a href="tel:9529417333" className="text-white hover:underline">(952) 941-7333</a>.
             </p>
           </div>
         </div>

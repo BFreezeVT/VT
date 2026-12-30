@@ -128,7 +128,7 @@ export default function IndustriesHub() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">
-                <Link to="/business-technology-assessment">Free Business Technology Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
+                <Link to="/business-technology-assessment#start">Free Business Technology Assessment <ArrowRight className="w-4 h-4 ml-2" /></Link>
               </Button>
               <Button asChild variant="outline" className="border-white/20 text-white hover:bg-white/10">
                 <Link to="/contact">Contact Us</Link>

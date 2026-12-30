@@ -34,7 +34,7 @@ export default function InitialConsultation() {
   return (
     <OfferLayout
       title="Initial Consultation | Veracity Technologies"
-      description="Schedule a free initial consultation with Veracity Technologies in Minnetonka, MN. A remote assessment shows where you are overpaying, whether your systems are truly secured, and how to lower IT costs, with no obligation."
+      description="Start with a free Business Technology Assessment from Veracity Technologies in Minnetonka, MN, then request an initial consultation to review where you are overpaying, whether your systems are truly secured, and how to lower IT costs."
       slug="initial-consultation"
       pageName="Initial Consultation"
       testId="initial-consultation-page"
@@ -51,20 +51,20 @@ export default function InitialConsultation() {
           </div>
           <p className="overline text-[#0077B3] mb-4 text-center">Free Offer for Twin Cities Businesses</p>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none text-white mb-6 text-center" style={{ fontFamily: "Outfit" }}>
-            Contact Us Today to Schedule Your Initial Consultation
+            Start With Your Assessment, Then Talk With Us
           </h1>
           <p className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-12 max-w-2xl mx-auto text-center">
-            This assessment can be conducted 100% remote, with or without your current IT company or department knowing. We can give you the full details on our initial consultation call.
+            This assessment can be conducted 100% remote, with or without your current IT company or department knowing. Complete the online assessment first for an instant snapshot, then use the consultation to review what it cannot tell you.
           </p>
 
           <div className="max-w-2xl mx-auto">
             <OfferLeadForm
               offerName="Initial Consultation"
               sourcePage="initial-consultation"
-              heading="Schedule your initial consultation"
+              heading="Request your initial consultation"
               subheading="Tell us where to reach you and we will set up a time that works."
               testId="initial-consultation-form"
-              buttonText="Schedule My Initial Consultation"
+              buttonText="Request My Initial Consultation"
             />
             <p className="text-center text-sm text-[#94a8be] mt-4">
               Prefer to talk? Call us at <a href="tel:9529417333" className="text-white hover:underline">(952) 941-7333</a>

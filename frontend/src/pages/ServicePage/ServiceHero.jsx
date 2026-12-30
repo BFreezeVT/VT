@@ -10,7 +10,7 @@ export default function ServiceHero({ svc }) {
   return (
     <section data-testid="service-page-hero" aria-label={svc.headline} className="py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6">
-        <Breadcrumbs items={[{ label: "Services", to: "/#core-services" }, { label: svc.name }]} />
+        <Breadcrumbs items={[{ label: "Services", to: "/services" }, { label: svc.name }]} />
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
@@ -23,7 +23,7 @@ export default function ServiceHero({ svc }) {
             <p data-testid="service-page-subhead" className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-8 max-w-2xl">
               {svc.subhead}
             </p>
-            <Link to="/business-technology-assessment" data-testid="service-page-hero-cta">
+            <Link to="/business-technology-assessment#start" data-testid="service-page-hero-cta">
               <Button className="bg-white text-[#1e6bb8] hover:bg-white/90 rounded-sm font-bold text-base px-8 h-12 whitespace-normal h-auto min-h-12 max-w-full text-center">
                 {svc.ctaText} <ArrowRight className="w-4 h-4 ml-1" />
               </Button>

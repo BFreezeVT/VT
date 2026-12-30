@@ -81,20 +81,20 @@ export default function HeroSection() {
             data-testid="hero-subhead"
             className="text-base md:text-lg text-[#33475e] leading-relaxed mb-10 max-w-2xl animate-fade-in-up stagger-3"
           >
-            Helping organizations reduce risk, strengthen cybersecurity, and leverage AI responsibly.
+            Helping organizations of 10 to 300 users reduce risk, strengthen cybersecurity, and leverage AI responsibly, with deep expertise in financial services, commercial construction, manufacturing, and high-compliance industries.
           </p>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 animate-fade-in-up stagger-4">
             <Link
               data-testid="hero-cta-button"
-              to="/business-technology-assessment"
+              to="/business-technology-assessment#start"
               className="bg-[#0077B3] text-white hover:bg-[#005f8f] rounded-sm font-bold text-base px-8 h-12 animate-pulse-glow inline-flex items-center justify-center"
             >
               Business Technology Assessment
             </Link>
             <Link
               data-testid="hero-cta-ai-assessment"
-              to="/ai-readiness-assessment"
+              to="/ai-readiness-assessment#start"
               className="bg-white text-[#0077B3] border-2 border-[#0077B3] hover:bg-[#eef4fa] rounded-sm font-bold text-base px-8 h-12 inline-flex items-center justify-center"
             >
               AI Readiness Assessment

@@ -5,10 +5,10 @@ import { Phone, Mail, MapPin, ChevronLeft } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import HubSpotForm from "../../components/HubSpotForm";
+import { HUBSPOT_CONTACT_FORM_ID } from "../../lib/hubspot";
 import SiteHeader from "../../components/SiteHeader";
 import SiteFooter from "../../components/SiteFooter";
 
-const CONTACT_FORM_ID = "bf8e1dfe-fdde-49cf-a04f-04eba9e63e92";
 const PAGE_URL = "https://www.veracitytechmn.com/contact";
 const PAGE_TITLE = "Contact Us | Veracity Technologies";
 const PAGE_DESC =
@@ -116,7 +116,7 @@ export default function ContactUs() {
             </div>
 
             <div className="bg-white rounded-lg p-6 sm:p-8">
-              <HubSpotForm formId={CONTACT_FORM_ID} testId="contact-us-hubspot-form" />
+              <HubSpotForm formId={HUBSPOT_CONTACT_FORM_ID} testId="contact-us-hubspot-form" />
             </div>
           </div>
         </section>

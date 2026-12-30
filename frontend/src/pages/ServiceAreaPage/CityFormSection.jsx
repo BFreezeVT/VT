@@ -4,13 +4,13 @@ import { Input } from "../../components/ui/input";
 import { useAssessmentCompleted } from "../../lib/assessmentCompletion";
 
 export default function CityFormSection({ city, submitted, error, submitLead }) {
-  // The "Schedule Your Free {City} IT Audit" form only renders after the
+  // The city review form only renders after the
   // visitor has completed an assessment or submitted a form, since the form
-  // itself is a request to schedule the audit.
+  // itself is a request for the in-depth review.
   const completed = useAssessmentCompleted();
   if (!completed) return null;
   return (
-    <section id="city-form" data-testid="city-form-section" aria-label={`Schedule IT audit in ${city.name}`} className="py-20 bg-[#1c2f4a]">
+    <section id="city-form" data-testid="city-form-section" aria-label={`Request an in-depth technology review in ${city.name}`} className="py-20 bg-[#1c2f4a]">
       <div className="max-w-3xl mx-auto px-6">
         <div className="grid-border-card p-8 lg:p-10">
           {!submitted ? (
@@ -19,7 +19,7 @@ export default function CityFormSection({ city, submitted, error, submitLead }) 
                 className="text-2xl font-bold text-white mb-2 text-center"
                 style={{ fontFamily: "Outfit, sans-serif" }}
               >
-                {city.ctaText}
+                Request Your In-Depth {city.name} Technology Review
               </h2>
               <p className="text-[#94a8be] text-sm mb-8 text-center">
                 Get a comprehensive, non-invasive review of your {city.name} business’s IT and cybersecurity posture.
@@ -71,7 +71,7 @@ export default function CityFormSection({ city, submitted, error, submitLead }) 
                 </div>
                 <div className="sm:col-span-2">
                   <Button data-testid="city-form-submit" type="submit" className="w-full bg-[#0077B3] hover:bg-[#0077B3]/90 text-white rounded-sm font-semibold h-12 text-base">
-                    {city.ctaText}
+                    Request My In-Depth Review
                   </Button>
                 </div>
               </form>

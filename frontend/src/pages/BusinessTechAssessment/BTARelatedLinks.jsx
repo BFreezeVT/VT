@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import aiPagesData from "../../data/aiPagesData";
 import industryData from "../../data/industryData";
+import { aiPagePath } from "../../lib/assessmentLinks";
 
 export default function BTARelatedLinks() {
   return (
@@ -9,7 +10,7 @@ export default function BTARelatedLinks() {
         <p className="text-[#94a8be] text-sm mb-4 text-center">Explore the AI Readiness content cluster:</p>
         <div className="flex justify-center gap-3 flex-wrap mb-10">
           {aiPagesData.map((p) => (
-            <Link key={p.slug} to={`/${p.slug}`} data-testid={`bta-ai-link-${p.slug}`} className="text-xs text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-4 py-2 transition-colors">
+            <Link key={p.slug} to={aiPagePath(p.slug)} data-testid={`bta-ai-link-${p.slug}`} className="text-xs text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-4 py-2 transition-colors">
               {p.name}
             </Link>
           ))}

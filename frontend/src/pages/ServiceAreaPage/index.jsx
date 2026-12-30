@@ -27,7 +27,7 @@ export default function ServiceAreaPage() {
   const { citySlug } = useParams();
   const city = cityData.find((c) => c.slug === citySlug);
   const { submitted, error, submitLead } = useLeadSubmit();
-  // The "Schedule Your Free {City} IT Audit" nav button only renders after
+  // The city form button only renders after
   // the visitor has completed an assessment or submitted a form.
   const completed = useAssessmentCompleted();
   const otherCities = useMemo(
@@ -39,7 +39,7 @@ export default function ServiceAreaPage() {
     if (city) {
       document.title = `IT Support in ${city.name}, MN | Veracity Technologies`;
       const metaDesc = document.querySelector('meta[name="description"]');
-      const desc = `Managed IT & cybersecurity in ${city.name}, MN - 24/7 monitoring, proactive support, and a free audit from Veracity Technologies. Call (952) 941-7333.`;
+      const desc = `Managed IT & cybersecurity in ${city.name}, MN - 24/7 monitoring, proactive support, and a free Business Technology Assessment from Veracity Technologies. Call (952) 941-7333.`;
       if (metaDesc) metaDesc.setAttribute("content", desc);
       const canonical = document.querySelector('link[rel="canonical"]');
       const cityUrl = `https://www.veracitytechmn.com/service-areas/${city.slug}`;

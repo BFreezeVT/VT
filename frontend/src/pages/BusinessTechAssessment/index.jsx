@@ -35,6 +35,14 @@ export default function BusinessTechAssessment() {
 
       <main role="main">
         <BTAHero />
+
+        {/* Assessment first: every assessment link on the site deep-links to
+            #start and lands here, directly under the hero. The explanatory
+            sections below stay for readers who want depth before starting. */}
+        <div id="start" className="bg-[#1c2f4a] scroll-mt-20">
+          <FreeAuditOffer track="technology" />
+        </div>
+
         <BTAAreasGrid />
 
         {/* Maturity comparison table (GEO) */}
@@ -45,11 +53,6 @@ export default function BusinessTechAssessment() {
         </section>
 
         <BTAAnswerBoxes />
-
-        {/* Embedded assessment tool */}
-        <div className="bg-[#1c2f4a]">
-          <FreeAuditOffer track="technology" />
-        </div>
 
         <BTARelatedLinks />
       </main>
