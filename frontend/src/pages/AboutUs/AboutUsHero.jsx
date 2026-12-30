@@ -12,7 +12,7 @@ export default function AboutUsHero() {
           The IT Partner Twin Cities Businesses Have Trusted Since 1989
         </h1>
         <p className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-10 max-w-2xl mx-auto">
-          Veracity Technologies is a SOC 2 certified Managed Service Provider in Minnetonka, Minnesota. For more than 35 years, we have helped small and midsize businesses in financial services, construction, manufacturing, and high-compliance industries keep their technology secure, compliant, and running, so they can focus on growth and serving their clients.
+          Veracity Technologies is a Managed Service Provider in Minnetonka, Minnesota, with SOC 2 controls. Veracity was named to the <a href="https://www.crn.com/rankings-and-lists/msp2026-details?c=384" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">CRN 2026 Managed Service Provider 500</a> and to <a href="https://themspsummit.com/article/2026-msp-501-from-301-to-400/" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">the 2026 MSP 501</a>. For more than 35 years, we have helped small and midsize businesses in financial services, construction, manufacturing, and high-compliance industries keep their technology secure, compliant, and running, so they can focus on growth and serving their clients.
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-0 border-t border-white/10 pt-8 max-w-2xl mx-auto">

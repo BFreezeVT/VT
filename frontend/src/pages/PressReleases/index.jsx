@@ -25,7 +25,7 @@ const SAMPLE_OUTLETS = [
 export default function PressReleases() {
   useEffect(() => {
     const title = "Press Releases | Veracity Technologies";
-    const desc = "Veracity Technologies named to CRN's 2026 MSP 500 for Managed IT and Cybersecurity. Read our latest press releases and coverage.";
+    const desc = "Veracity Technologies named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Read our latest press releases and coverage.";
     const url = "https://www.veracitytechmn.com/press-releases";
     document.title = title;
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -68,7 +68,7 @@ export default function PressReleases() {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         name: "Press Releases - Veracity Technologies",
-        description: "Veracity Technologies named to CRN's 2026 MSP 500 for Managed IT and Cybersecurity. Read our latest press releases and coverage.",
+        description: "Veracity Technologies named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Read our latest press releases and coverage.",
         url: "https://www.veracitytechmn.com/press-releases",
         publisher: { "@type": "Organization", name: "Veracity Technologies" },
       }) }} />
@@ -111,7 +111,7 @@ export default function PressReleases() {
                 Veracity Technologies Named to CRN&apos;s 2026 MSP 500 for Managed IT and Cybersecurity
               </h2>
               <p className="text-[#94a8be] leading-relaxed mb-6">
-                Minnetonka-based MSP recognized by CRN for delivering managed IT services, cybersecurity, and compliance IT support to regulated industries across Minnesota and the Twin Cities.
+                Minnetonka-based MSP recognized by CRN for delivering managed IT services, cybersecurity, and compliance IT support to regulated industries across Minnesota and the Twin Cities. The CRN list was published online on February 11, 2026, and the press release followed on May 7, 2026. <a href="https://www.crn.com/rankings-and-lists/msp2026-details?c=384" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">View the CRN listing</a>.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="flex items-start gap-3">
@@ -129,6 +129,23 @@ export default function PressReleases() {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="pb-24" aria-label="MSP 501 recognition">
+          <div className="max-w-5xl mx-auto px-6">
+            <div className="grid-border-card p-8">
+              <div className="flex items-center gap-3 mb-4">
+                <Award className="w-8 h-8 text-[#0077B3]" />
+                <span className="text-[#0077B3] text-sm font-bold">MSP 501, 2026</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4" style={{ fontFamily: "Outfit, sans-serif" }}>
+                Veracity Technologies Named to the 2026 MSP 501
+              </h2>
+              <p className="text-[#94a8be] leading-relaxed">
+                Veracity Technologies, based in Minnetonka, Minnesota, was named to the 2026 MSP 501 from MSP Summit, part of the Channel Partners portfolio. <a href="https://themspsummit.com/article/2026-msp-501-from-301-to-400/" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">View the official MSP 501 listing</a>.
+              </p>
             </div>
           </div>
         </section>
@@ -151,7 +168,7 @@ export default function PressReleases() {
           <div className="max-w-5xl mx-auto px-6 text-center">
             <h2 className="text-3xl font-bold text-white mb-4" style={{ fontFamily: "Outfit, sans-serif" }}>Talk to the Team Behind the Recognition</h2>
             <p className="text-[#94a8be] leading-relaxed max-w-2xl mx-auto mb-8">
-              Find out what a CRN MSP 500 provider can do for your business. Start with a free business technology assessment.
+              Find out what a CRN 2026 Managed Service Provider 500 provider, named to the 2026 MSP 501, can do for your business. Start with a free business technology assessment.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild className="bg-[#0077B3] hover:bg-[#00639a] text-white">

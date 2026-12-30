@@ -3,8 +3,8 @@ import { ShieldCheck, Clock, HeartHandshake, GraduationCap, Award, Building2 } f
 const REASONS = [
   {
     icon: ShieldCheck,
-    title: "SOC 2 Certified Security",
-    body: "Veracity is a SOC 2 certified Managed Service Provider, which means our security controls are independently audited. Your data, your clients, and your compliance obligations are protected by enterprise-grade controls, not promises.",
+    title: "SOC 2",
+    body: "Veracity operates with SOC 2 controls. Your data, your clients, and your compliance obligations are protected by enterprise-grade controls, not promises.",
   },
   {
     icon: Building2,
@@ -29,7 +29,7 @@ const REASONS = [
   {
     icon: Award,
     title: "Proven Expertise, Built Over Decades",
-    body: "With more than 35 years in business, Veracity brings deep managed IT, cybersecurity, and compliance experience to Twin Cities businesses, backed by SOC 2 controls.",
+    body: "With more than 35 years in business, Veracity brings deep managed IT, cybersecurity, and compliance experience to Twin Cities businesses, backed by SOC 2 controls. Veracity was named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501.",
   },
 ];
 

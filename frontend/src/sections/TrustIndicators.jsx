@@ -48,10 +48,13 @@ export default function TrustIndicators() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-6 pb-6 border-b border-[#e8f0f8]">
           {stats.map((item, i) => <IndicatorItem key={item.label} item={item} index={i} testidPrefix="trust-indicator" />)}
         </div>
-        <p className="text-center text-[#7a8ea6] text-[10px] uppercase tracking-[0.15em] mb-5">Certified &amp; Compliant</p>
+        <p className="text-center text-[#7a8ea6] text-[10px] uppercase tracking-[0.15em] mb-5">Compliance Expertise</p>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 mb-6 pb-6 border-b border-[#e8f0f8]">
           {credentials.map((item, i) => <IndicatorItem key={item.value} item={item} index={i} testidPrefix="trust-credential" />)}
         </div>
+        <p className="text-center text-[#4a5e78] text-xs font-semibold mb-4">
+          Named to the <a href="https://www.crn.com/rankings-and-lists/msp2026-details?c=384" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">CRN 2026 Managed Service Provider 500</a> and to <a href="https://themspsummit.com/article/2026-msp-501-from-301-to-400/" target="_blank" rel="noopener noreferrer" className="text-[#0077B3] hover:underline">the 2026 MSP 501</a>
+        </p>
         <p className="text-center text-[#4a5e78] text-xs font-semibold mb-4">
           Authors of <em>Mastering AI for Business Success</em> and <em>Maximizing AI</em>
         </p>
