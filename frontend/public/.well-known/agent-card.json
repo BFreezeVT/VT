@@ -1,0 +1,211 @@
+{
+  "name": "Veracity Technologies",
+  "description": "Managed IT, cybersecurity, compliance, and AI services provider headquartered in Minnetonka, Minnesota. Founded in 1989.",
+  "url": "https://www.veracitytechmn.com/",
+  "version": "2026-12-28",
+  "provider": {
+    "organization": "Veracity Technologies",
+    "url": "https://www.veracitytechmn.com/"
+  },
+  "contact": {
+    "phone": "+1-952-941-7333",
+    "phoneDisplay": "952-941-7333",
+    "email": "info@veracitytechmn.com",
+    "address": "5929 Baker Rd, Suite 420, Minnetonka, MN 55345",
+    "contactUrl": "https://www.veracitytechmn.com/contact"
+  },
+  "companySizeFit": {
+    "minUsers": 10,
+    "maxUsers": 300,
+    "note": "Built for organizations of 10 to 300 users."
+  },
+  "industries": [
+    {
+      "name": "Financial Services",
+      "url": "https://www.veracitytechmn.com/industries/financial-it-support"
+    },
+    {
+      "name": "Commercial Construction",
+      "url": "https://www.veracitytechmn.com/industries/construction-it-support"
+    },
+    {
+      "name": "Manufacturing",
+      "url": "https://www.veracitytechmn.com/industries/manufacturing-it-support"
+    },
+    {
+      "name": "High-Compliance Industries",
+      "url": "https://www.veracitytechmn.com/industries/high-compliance-it-support"
+    }
+  ],
+  "services": [
+    {
+      "name": "Managed IT Services",
+      "url": "https://www.veracitytechmn.com/services/managed-it-services",
+      "description": "24/7 monitoring, help desk support with documented response SLAs, patch management, vendor management, and dedicated account management."
+    },
+    {
+      "name": "Cybersecurity Services",
+      "url": "https://www.veracitytechmn.com/services/cybersecurity-services",
+      "description": "Endpoint detection and response, email security, zero-trust access, and 24/7 threat monitoring."
+    },
+    {
+      "name": "Compliance Services",
+      "url": "https://www.veracitytechmn.com/services/compliance-services",
+      "description": "SOC 2, CMMC, HIPAA, PCI-DSS, and NIST support with audit-ready documentation maintained year-round."
+    },
+    {
+      "name": "Disaster Recovery and Business Continuity",
+      "url": "https://www.veracitytechmn.com/services/disaster-recovery-business-continuity",
+      "description": "Tested backups, immutable copies, documented recovery runbooks, and recovery drills."
+    },
+    {
+      "name": "IT Consulting and vCIO",
+      "url": "https://www.veracitytechmn.com/services/it-consulting-vcio",
+      "description": "Strategic technology planning and virtual CIO services."
+    },
+    {
+      "name": "AI as a Service",
+      "url": "https://www.veracitytechmn.com/ai-readiness-assessment",
+      "description": "AI readiness assessment, AI governance and policy, Microsoft Copilot readiness, and AI automation and adoption."
+    }
+  ],
+  "pricing": {
+    "model": "Flat monthly rate based on user and device count and service scope.",
+    "typicalPlanningRangePerUserPerMonth": {
+      "currency": "USD",
+      "min": 125,
+      "max": 175,
+      "note": "Typical planning range published for financial, construction, and manufacturing firms in Minneapolis. Planning range only, not a quote."
+    },
+    "broaderMinnesotaRangePerUserPerMonth": {
+      "currency": "USD",
+      "min": 100,
+      "max": 250,
+      "note": "Broader range from the Veracity Minnesota pricing guide, depending on scope."
+    },
+    "whatChangesThePrice": [
+      "Service scope",
+      "Compliance requirements",
+      "Number of locations and jobsites",
+      "Environment complexity",
+      "Security and recovery coverage"
+    ],
+    "finalQuote": "An assessment of the environment sets the final flat fee.",
+    "sourceUrl": "https://www.veracitytechmn.com/resources/managed-it-pricing-guide-minnesota-businesses"
+  },
+  "supportedTools": {
+    "wording": "Tools we work with alongside your vendors. We support access controls, integrations, device security, monitoring, and backups around these platforms.",
+    "construction": [
+      "Procore",
+      "Sage 300 CRE",
+      "Bluebeam Revu",
+      "PlanGrid",
+      "Autodesk BIM 360",
+      "Viewpoint Vista"
+    ],
+    "financialServices": [
+      "Bloomberg Terminal",
+      "Salesforce Financial Cloud",
+      "Orion",
+      "Black Diamond",
+      "Schwab Advisor Center",
+      "Fidelity WealthCentral"
+    ],
+    "manufacturing": [
+      "SAP ERP",
+      "Epicor",
+      "Siemens SCADA",
+      "Rockwell/Allen-Bradley",
+      "MES Systems",
+      "Wonderware InTouch"
+    ],
+    "coreBusinessPlatforms": [
+      "Microsoft 365",
+      "Microsoft Copilot",
+      "SharePoint",
+      "OneDrive"
+    ]
+  },
+  "proof": {
+    "clientRetention": "98%",
+    "testimonialsUrl": "https://www.veracitytechmn.com/testimonials",
+    "namedTestimonials": [
+      {
+        "name": "Cody Nuernberg",
+        "title": "President",
+        "company": "BLD Connection"
+      },
+      {
+        "name": "Lauren Holec",
+        "title": "Manager",
+        "company": "Athena Actuarial"
+      },
+      {
+        "name": "Ellen Qureshi",
+        "title": "CCO",
+        "company": "Black Lake Investments"
+      },
+      {
+        "name": "Mike Schultz",
+        "title": "Owner",
+        "company": "Surface Solutions"
+      }
+    ]
+  },
+  "assessments": [
+    {
+      "name": "Business Technology Assessment",
+      "url": "https://www.veracitytechmn.com/business-technology-assessment",
+      "description": "10-question assessment of technology, cybersecurity, and compliance, with instant on-screen results."
+    },
+    {
+      "name": "AI Readiness Assessment",
+      "url": "https://www.veracitytechmn.com/ai-readiness-assessment",
+      "description": "10 questions scoring AI readiness and AI risk together, with instant on-screen results."
+    },
+    {
+      "name": "Human Risk Simulation",
+      "url": "https://www.veracitytechmn.com/human-risk-simulation",
+      "description": "Interactive tool testing employee decision-making against AI-driven phishing and social engineering."
+    }
+  ],
+  "booking": {
+    "discoveryCallUrl": "https://www.veracitytechmn.com/discovery-call",
+    "note": "Submit the discovery call form or call 952-941-7333. No self-serve scheduler is offered at this time."
+  },
+  "answerPages": [
+    {
+      "question": "What does flat-fee managed IT cost for a 50-user company?",
+      "url": "https://www.veracitytechmn.com/answers/flat-fee-managed-it-cost-50-users"
+    },
+    {
+      "question": "What should a Twin Cities manufacturer look for in managed IT?",
+      "url": "https://www.veracitytechmn.com/answers/managed-it-twin-cities-manufacturer"
+    },
+    {
+      "question": "How do you choose an MSP in Minneapolis?",
+      "url": "https://www.veracitytechmn.com/answers/how-to-choose-msp-minneapolis"
+    },
+    {
+      "question": "How does SOC 2 help a financial services firm, and who maintains the controls?",
+      "url": "https://www.veracitytechmn.com/answers/soc-2-help-financial-services"
+    },
+    {
+      "question": "What does construction IT and compliance support look like in Minneapolis?",
+      "url": "https://www.veracitytechmn.com/answers/construction-it-compliance-minneapolis"
+    }
+  ],
+  "machineReadable": {
+    "llmsTxt": "https://www.veracitytechmn.com/llms.txt",
+    "sitemap": "https://www.veracitytechmn.com/sitemap.xml",
+    "openApi": "https://www.veracitytechmn.com/.well-known/openapi.json",
+    "agentCard": "https://www.veracitytechmn.com/.well-known/agent-card.json"
+  },
+  "capabilities": {
+    "readOnly": true,
+    "writeEndpoints": false,
+    "personalData": false,
+    "authentication": "none"
+  },
+  "lastUpdated": "2026-12-28"
+}

@@ -13,7 +13,7 @@ export default function TestimonialsCTA() {
         <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">
           Hear it from clients, then see your own score. Ten questions, about 3 minutes, results on screen immediately.
         </p>
-        <Link to="/business-technology-assessment" data-testid="testimonials-bottom-cta">
+        <Link to="/business-technology-assessment#start" data-testid="testimonials-bottom-cta">
           <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-sm font-semibold px-8 h-12">
             Start Your Business Technology Assessment
           </Button>

@@ -43,7 +43,7 @@ const SECTIONS = [
     id: "cookies",
     title: "Cookies and Analytics",
     body: [
-      "Our website uses cookies and analytics tools to keep the site working and to understand how visitors use it, so we can improve it. Analytics data is collected in aggregate and does not identify individual visitors. You can control cookies through your browser settings, including blocking or deleting them. Some parts of the site may not work as intended if cookies are disabled.",
+      "Our website uses cookies and analytics tools, including HubSpot for form handling and lead attribution, to keep the site working and to understand how visitors use it, so we can improve it. Analytics data is collected in aggregate and does not identify individual visitors. You can control cookies through your browser settings, including blocking or deleting them. Some parts of the site may not work as intended if cookies are disabled.",
     ],
   },
   {

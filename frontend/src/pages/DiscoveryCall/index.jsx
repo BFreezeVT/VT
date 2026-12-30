@@ -5,10 +5,10 @@ import { Phone, ChevronLeft } from "lucide-react";
 import { Button } from "../../components/ui/button";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import HubSpotForm from "../../components/HubSpotForm";
+import { HUBSPOT_DISCOVERY_FORM_ID } from "../../lib/hubspot";
 import SiteHeader from "../../components/SiteHeader";
 import SiteFooter from "../../components/SiteFooter";
 
-const DISCOVERY_FORM_ID = "8ec4ccdb-2282-4bde-a039-5fac32ca2ef7";
 const PAGE_URL = "https://www.veracitytechmn.com/discovery-call";
 const PAGE_TITLE = "Book a Discovery Call | Veracity Technologies";
 const PAGE_DESC =
@@ -82,7 +82,7 @@ export default function DiscoveryCall() {
               Book Your Discovery Call
             </h1>
             <p className="text-base md:text-lg text-[#94a8be] leading-relaxed mb-10 max-w-2xl mx-auto">
-              A short, no-pressure conversation about your technology, security, and compliance needs. Pick a time that works for you and we will take it from there.
+              A short, no-pressure conversation about your technology, security, and compliance needs. Tell us how to reach you in the form below and we will follow up to schedule a time that works for you.
             </p>
           </div>
         </section>
@@ -90,7 +90,17 @@ export default function DiscoveryCall() {
         <section className="pb-20">
           <div className="max-w-3xl mx-auto px-6">
             <div className="bg-white rounded-lg p-6 sm:p-8">
-              <HubSpotForm formId={DISCOVERY_FORM_ID} testId="discovery-call-hubspot-form" />
+              <HubSpotForm formId={HUBSPOT_DISCOVERY_FORM_ID} testId="discovery-call-hubspot-form" />
+            </div>
+            <div className="bg-white/5 border border-white/10 rounded-lg p-6 sm:p-8 mt-8">
+              <h2 className="text-xl font-bold text-white mb-3">Budget planning, before we talk</h2>
+              <p className="text-base text-[#c7d5e4] leading-relaxed">
+                Veracity serves organizations of 10 to 300 users. As a typical planning range, our published
+                pricing guidance is $125 to $175 per user per month for financial, construction, and
+                manufacturing firms in Minneapolis, within a broader Minnesota range of $100 to $250 per user
+                per month depending on scope. These are planning ranges, not quotes. The discovery call and an
+                assessment of your environment set the final flat fee.
+              </p>
             </div>
             <p className="text-center text-[#94a8be] text-sm mt-6">
               Prefer to talk now? Call us at{" "}

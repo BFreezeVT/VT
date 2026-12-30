@@ -84,9 +84,13 @@ export default function AIPage() {
 
       <main role="main">
         <AIPageHero page={page} />
+        {page.slug === "ai-readiness-assessment" && (
+          <div id="start" className="scroll-mt-20">
+            <FreeAuditOffer track="ai" />
+          </div>
+        )}
         <AIPageAnswerBox page={page} />
         <AIPageFramework page={page} />
-        {page.slug === "ai-readiness-assessment" && <FreeAuditOffer track="ai" />}
         <AIPageFAQ page={page} />
         <AIPageCTA page={page} />
         <AIPageRelated otherPages={otherPages} />

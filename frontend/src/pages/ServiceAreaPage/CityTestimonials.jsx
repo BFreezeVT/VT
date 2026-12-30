@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Quote } from "lucide-react";
+import { aiPagePath } from "../../lib/assessmentLinks";
 
 export default function CityTestimonials({ city, cityTestimonials, relatedIndustry, relatedAIPages, btaAnchors }) {
   return (
@@ -41,17 +42,24 @@ export default function CityTestimonials({ city, cityTestimonials, relatedIndust
                   IT for {relatedIndustry.name} in {city.name}
                 </Link>
                 {relatedAIPages.map((p, i) => (
-                  <Link key={p.slug} to={`/${p.slug}`} data-testid={`city-related-ai-link-${i}`} className="text-xs text-[#94a8be] border border-white/10 hover:border-[#0077B3] hover:text-white px-4 py-2 transition-colors">
+                  <Link key={p.slug} to={aiPagePath(p.slug)} data-testid={`city-related-ai-link-${i}`} className="text-xs text-[#94a8be] border border-white/10 hover:border-[#0077B3] hover:text-white px-4 py-2 transition-colors">
                     {p.name}
                   </Link>
                 ))}
               </div>
             </>
           )}
+          <p className="text-[#94a8be] text-sm mb-4">Services for {city.name} businesses:</p>
+          <div className="flex flex-wrap justify-center gap-3 mb-8">
+            <Link to="/services/managed-it-services" className="text-xs text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-4 py-2 transition-colors">Managed IT Services</Link>
+            <Link to="/services/cybersecurity-services" className="text-xs text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-4 py-2 transition-colors">Cybersecurity Services</Link>
+            <Link to="/services/compliance-services" className="text-xs text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-4 py-2 transition-colors">Compliance Services</Link>
+            <Link to="/services/it-consulting-vcio" className="text-xs text-[#0077B3] border border-white/10 hover:border-[#0077B3] px-4 py-2 transition-colors">IT Consulting and vCIO</Link>
+          </div>
           <p className="text-[#94a8be] text-sm mb-4">Find out where {city.name} businesses stand today:</p>
           <div className="flex flex-wrap justify-center gap-3">
             {btaAnchors.map((anchor, i) => (
-              <Link key={anchor} to="/business-technology-assessment" data-testid={`city-bta-link-${i}`} className="text-xs font-semibold text-white bg-[#0077B3] hover:bg-[#005f8f] px-4 py-2 transition-colors">
+              <Link key={`${anchor}-${i}`} to={anchor.includes("AI Readiness") ? "/ai-readiness-assessment#start" : "/business-technology-assessment#start"} data-testid={`city-bta-link-${i}`} className="text-xs font-semibold text-white bg-[#0077B3] hover:bg-[#005f8f] px-4 py-2 transition-colors">
                 {anchor}
               </Link>
             ))}

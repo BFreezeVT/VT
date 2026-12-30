@@ -3,6 +3,7 @@ import { Button } from "../../components/ui/button";
 import { Input } from "../../components/ui/input";
 import { Trophy, RotateCcw, CheckCircle, Flame, Share2, Send } from "lucide-react";
 import axios from "axios";
+import { withHubSpotAttribution, identifyHubSpotLead } from "../../lib/hubspot";
 import { DIFFICULTIES, BADGES } from "../../data/cyberGameData";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
@@ -19,7 +20,7 @@ export default function GameResults({
     const fd = new FormData(e.target);
     setGameEmailError(false);
     try {
-      await axios.post(`${API}/leads`, {
+      await axios.post(`${API}/leads`, withHubSpotAttribution({
         company: fd.get("company") || "",
         name: fd.get("name") || "",
         email: fd.get("email"),
@@ -27,7 +28,8 @@ export default function GameResults({
         source_page: "human-risk-simulation",
         situation: `Human Risk Score: ${humanRiskScore}/100 (${config.label} level). Best streak: ${bestStreak}.`,
         contact_preference: fd.get("contact_preference") || "call",
-      });
+      }));
+      identifyHubSpotLead({ email: fd.get("email"), name: fd.get("name") || "", company: fd.get("company") || "", contact_preference: fd.get("contact_preference") || "call" });
       setGameEmailSent(true);
     } catch (err) {
       console.error("Failed to submit Human Risk Simulation lead:", err);

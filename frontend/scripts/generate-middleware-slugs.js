@@ -32,15 +32,23 @@ function getBlogSlugs() {
   return [...slugs].sort();
 }
 
-function getLegacyRedirectSlugs(prefix) {
+function getLegacyRedirects() {
   const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, "vercel.json"), "utf8"));
-  const out = [];
-  for (const r of vercel.redirects || []) {
-    if (typeof r.source === "string" && r.source.startsWith(prefix)) {
-      out.push(r.source.slice(prefix.length));
-    }
-  }
-  return out.sort();
+  return (vercel.redirects || [])
+    .filter((r) => typeof r.source === "string" && typeof r.destination === "string")
+    .sort((a, b) => a.source.localeCompare(b.source));
+}
+
+function getLegacyRedirectSlugs(prefix) {
+  return getLegacyRedirects()
+    .filter((r) => r.source.startsWith(prefix))
+    .map((r) => r.source.slice(prefix.length))
+    .sort();
+}
+
+function redirectLiteral(redirects) {
+  const lines = redirects.map((r) => `  ${JSON.stringify(r.source)}: ${JSON.stringify(r.destination)},`);
+  return `const LEGACY_REDIRECTS = {\n${lines.join("\n")}\n};`;
 }
 
 function setLiteral(name, values) {
@@ -53,11 +61,15 @@ function main() {
   const industries = extractSlugs("industryData.js");
   const services = extractSlugs("coreServicesData.js");
   const blog = getBlogSlugs();
+  const answers = extractSlugs("answerPagesData.js");
   const legacyCities = getLegacyRedirectSlugs("/service-areas/");
   const legacyBlog = getLegacyRedirectSlugs("/resources/");
 
-  // Legacy redirect sources must pass the middleware so the redirect in
-  // vercel.json can fire; they are not valid pages on their own.
+  // Legacy redirect sources stay in the slug sets as a fallback, and the
+  // full redirect map below is generated from vercel.json so middleware
+  // returns the 308 itself. Relying on platform ordering let aliases such
+  // as /service-areas/minnetonka-it-services-support render full duplicate
+  // city content instead of redirecting to the canonical city page.
   const citySlugs = [...new Set([...cities, ...legacyCities])].sort();
   const blogSlugs = [...new Set([...blog, ...legacyBlog])].sort();
 
@@ -72,6 +84,10 @@ function main() {
     setLiteral("SERVICE_SLUGS", services),
     "",
     setLiteral("BLOG_SLUGS", blogSlugs),
+    "",
+    setLiteral("ANSWER_SLUGS", answers),
+    "",
+    redirectLiteral(getLegacyRedirects()),
     "// END GENERATED SLUG SETS",
   ].join("\n");
 
@@ -86,7 +102,7 @@ function main() {
   const updated = mw.slice(0, start) + block + mw.slice(endLine);
   fs.writeFileSync(mwPath, updated);
   console.log(
-    `middleware.js slug sets regenerated: ${citySlugs.length} city (${cities.length} current + ${legacyCities.length} legacy), ${industries.length} industry, ${services.length} service, ${blogSlugs.length} blog (${blog.length} current + ${legacyBlog.length} legacy).`
+    `middleware.js slug sets and ${getLegacyRedirects().length} legacy redirects regenerated: ${citySlugs.length} city (${cities.length} current + ${legacyCities.length} legacy), ${industries.length} industry, ${services.length} service, ${blogSlugs.length} blog (${blog.length} current + ${legacyBlog.length} legacy), ${answers.length} answer.`
   );
 }
 

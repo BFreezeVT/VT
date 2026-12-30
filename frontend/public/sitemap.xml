@@ -5,25 +5,25 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
     <url>
         <loc>https://www.veracitytechmn.com/</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/business-technology-assessment</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/resources</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -89,13 +89,13 @@
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/free-network-assessment</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/initial-consultation</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -173,523 +173,553 @@
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/services</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/industries</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/minnetonka-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/minneapolis-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/st-paul-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/bloomington-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/brooklyn-park-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/plymouth-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/maple-grove-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/eden-prairie-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/woodbury-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/eagan-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/burnsville-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/twin-cities-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/st-louis-park-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/edina-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/lakeville-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/shakopee-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/richfield-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/roseville-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/coon-rapids-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/apple-valley-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/chanhassen-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/excelsior-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/victoria-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/waconia-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/chaska-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/stillwater-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/blaine-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/anoka-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/andover-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/st-cloud-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/wayzata-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/mound-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/minnetrista-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/elk-river-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/rogers-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/albertville-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/orono-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/medina-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/hopkins-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/savage-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/golden-valley-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/prior-lake-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/champlin-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/white-bear-lake-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/vadnais-heights-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/delano-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/litchfield-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/norwood-young-america-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/hutchinson-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/st-peter-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/le-sueur-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/belle-plaine-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/jordan-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/faribault-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/northfield-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/new-prague-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/hastings-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/mankato-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/new-ulm-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/buffalo-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/st-michael-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/monticello-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/zimmerman-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/north-branch-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/service-areas/forest-lake-mn</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/industries/financial-it-support</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/industries/construction-it-support</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/industries/manufacturing-it-support</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/industries/high-compliance-it-support</loc>
-        <lastmod>2025-12-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/services/managed-it-services</loc>
-        <lastmod>2026-02-05</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/services/cybersecurity-services</loc>
-        <lastmod>2026-02-05</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/services/disaster-recovery-business-continuity</loc>
-        <lastmod>2026-02-05</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/services/it-consulting-vcio</loc>
-        <lastmod>2026-02-05</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/services/compliance-services</loc>
-        <lastmod>2026-02-05</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-readiness-assessment</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-governance</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-risk-assessment</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-security-assessment</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/microsoft-copilot-readiness</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-policy-development</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-data-governance</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/shadow-ai-risk-assessment</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-automation-consulting</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/ai-adoption-strategy</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.veracitytechmn.com/responsible-ai-consulting</loc>
-        <lastmod>2026-02-01</lastmod>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/answers/flat-fee-managed-it-cost-50-users</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/answers/managed-it-twin-cities-manufacturer</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/answers/how-to-choose-msp-minneapolis</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/answers/soc-2-help-financial-services</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/answers/construction-it-compliance-minneapolis</loc>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1962,6 +1992,60 @@
     <url>
         <loc>https://www.veracitytechmn.com/resources/ai-hackers-break-in-under-three-hours</loc>
         <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/lifestance-breach-vendor-access-minnesota</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/cisa-patch-deadline-december-7-three-exploited-flaws</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/exchange-zero-day-december-2026-owa-cve-2026-145693</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/december-2026-patch-tuesday-1329-fixes-two-exploited-zero-days</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/nemesiis-iis-exploitation-december-2026</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/microsoft-emergency-iis-patch-december-2026-cve-2026-105519</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/ai-governance-for-financial-firms-minnesota</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/cisco-firewall-vpn-flaw-exploited-december-2026-minnesota</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.veracitytechmn.com/resources/minnesota-paid-leave-payroll-tax-january-1-2027</loc>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>

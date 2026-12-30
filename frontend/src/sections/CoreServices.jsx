@@ -43,7 +43,7 @@ const services = [
     title: "AI as a Service",
     outcome: "AI readiness, governance, Copilot, and automation, done safely.",
     features: ["AI Readiness Assessment", "AI governance and policy", "Microsoft Copilot readiness", "Workflow automation and adoption"],
-    link: "/ai-readiness-assessment",
+    link: "/ai-readiness-assessment#start",
   },
 ];
 

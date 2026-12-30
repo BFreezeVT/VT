@@ -13,7 +13,7 @@ export default function ClientSuccessCTA() {
         <p className="text-[#3a5068] text-base mb-8 max-w-xl mx-auto">
           Client results start with a clear baseline. Take the Business Technology Assessment and see your score on screen immediately.
         </p>
-        <Link to="/business-technology-assessment" data-testid="client-success-bottom-cta">
+        <Link to="/business-technology-assessment#start" data-testid="client-success-bottom-cta">
           <Button className="bg-[#003B71] hover:bg-[#002a52] text-white rounded-sm font-semibold px-8 h-12">
             Start Your Business Technology Assessment
           </Button>
