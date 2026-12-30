@@ -10694,5 +10694,80 @@ Sources: Microsoft Security Response Center, customer guidance for the out-of-ba
 
         Compliance services: https://www.veracitytechmn.com/services/compliance-services. Construction IT support: https://www.veracitytechmn.com/industries/construction-it-support. Related: How to Prepare for a Compliance Audit: https://www.veracitytechmn.com/resources/prepare-for-compliance-audit.
 
-        Sources: Minnesota Paid Leave, IRS tax change for employers and Employer taxes and Paid Leave, pl.mn.gov; Minnesota Paid Leave, premium rate unchanged for 2027, pl.mn.gov; Lathrop GPM, Minnesota Paid Leave Changes: What Employers Need to Know for 2027, December 2026. Status checked December 23, 2026. General information, not tax or legal advice for a specific company."""}
+        Sources: Minnesota Paid Leave, IRS tax change for employers and Employer taxes and Paid Leave, pl.mn.gov; Minnesota Paid Leave, premium rate unchanged for 2027, pl.mn.gov; Lathrop GPM, Minnesota Paid Leave Changes: What Employers Need to Know for 2027, December 2026. Status checked December 23, 2026. General information, not tax or legal advice for a specific company."""},
+    {"slug": "microsoft-365-scanner-email-password-shutoff-january-2027", "title": "Your Scanner Still Emails With a Password. Microsoft Starts Turning That Off in January.", "excerpt": "Microsoft starts turning off password sign-in for scanners, copiers, and apps that send mail through Microsoft 365 toward the end of January 2027. Here is how Twin Cities operations leaders find every affected sender, pick the right fix, and use the March 31, 2027 exemption only as a bridge.", "category": "Managed IT", "published_date": "2026-12-30", "read_time": "6 min read", "content": """        If you run operations at a Twin Cities construction, manufacturing, financial services, or high-compliance firm, here is the January problem nobody puts on the calendar: the copier that scans invoices to email, the accounting system that sends statements, and the backup tool that emails alerts may all sign in to Microsoft 365 with a plain username and password. Microsoft said on December 16, 2026 that it will begin turning that password sign-in off toward the end of January 2027, gradually, tenant by tenant. When it reaches your company, those devices and apps stop sending mail until someone fixes how they sign in. Microsoft warned blocked messages will be by design, with no urgent escalation, so find these senders now, not the morning scans stop arriving.
+        
+        ## What exactly is Microsoft turning off?
+        
+        The technical name is Basic authentication for SMTP AUTH in Exchange Online. Plainly: some devices and programs send email by logging in to smtp.office365.com with a mailbox address and a stored password. That password-only login is what goes away. Employees reading mail in Outlook are not the issue. Machines sending mail with a password typed in years ago are.
+        
+        Microsoft's December 16, 2026 reminder sets the timeline:
+        
+        - Toward the end of January 2027: rollout begins for existing tenants, slowly, with no single date for every company.
+        - New tenants after January 2027: password sign-in for this sending is unavailable by default. OAuth is the supported path.
+        - March 31, 2027: temporary exemptions end.
+        - Second half of 2027: Microsoft announces the final removal date.
+        
+        ## Which senders in a Twin Cities firm are at risk?
+        
+        Every place mail leaves without a person pressing send: the copier or scanner using scan to email in the office, plant, or jobsite trailer; accounting or ERP software emailing invoices and statements; backup and monitoring tools emailing alerts; website forms, CRM workflows, and scripts sending through a Microsoft 365 mailbox; older industry software configured once with a mailbox password.
+        
+        Sender addresses are a clue. Mailboxes named scan@, noreply@, alerts@, or invoices@ are exactly what this change catches. If nobody can say how a device signs in, assume a password until proven otherwise.
+        
+        ## How to find your affected senders this week
+        
+        In the Exchange admin center, under Reports and then Mail flow, open the SMTP AUTH Clients Submission report. It lists senders using Basic Auth (the password method going away) versus Modern Auth (the method that stays), and can cover up to 90 days, which catches month-end statement runs.
+        
+        Then: export the list and give every Basic Auth sender an owner; match each sender to its device or program and note whether recipients are internal or external, since that decides the fix; test each fix and confirm mail arrives, including outside your company where relevant.
+        
+        ## The fixes, matched to the sender
+        
+        Microsoft documents four main paths, because a scanner emailing your own staff and software emailing customers need different fixes:
+        
+        | Sender situation | Supported path |
+        | --- | --- |
+        | App or device that supports modern sign-in | SMTP AUTH with OAuth, the same sending route with a modern login instead of a password |
+        | Alerts and scans to your own people only | High Volume Email, built for internal recipients |
+        | Device sending to your own people only, no sign-in possible | Direct Send, which delivers to your domain without authentication |
+        | Device or app that must reach outside recipients and cannot do modern sign-in | SMTP relay through a connector, authenticated by your network address or a certificate |
+        
+        One caution: internal-only options cannot relay to the internet, so a scanner emailing signed documents to a customer or bank needs a different route than one emailing your own project managers. Older copiers often cannot do modern sign-in at all. Learning that in January beats learning it during a bid package or month-end statement run.
+        
+        ## The exemption is a bridge, not a plan
+        
+        If a sender cannot be fixed in time, a self-service diagnostic can exempt up to 50 mailboxes until March 31, 2027. A Global Admin or Exchange Admin runs it, up to 10 addresses at a time. No setting inside Exchange Online grants this exemption, so a mailbox that looks enabled is not protected unless the diagnostic says so.
+        
+        Treat it like a temporary generator: it keeps operations running while the permanent fix is installed, and March 31, 2027 is the day it stops.
+        
+        ## Questions operations leaders are asking
+        
+        ### Will our employees' Outlook stop working?
+        
+        No. This change targets devices and applications sending mail with a stored password. People signing in to Outlook and Microsoft 365 apps with modern sign-in are not what Microsoft is turning off.
+        
+        ### Our scanner works today. Does that mean we are fine?
+        
+        No. The rollout is gradual and starts toward the end of January 2027, so working today only means it has not reached your tenant yet. The report described above is how you know whether you are exposed.
+        
+        ### Can we just turn the setting back on?
+        
+        Microsoft says no setting in the service grants an exemption from this change. The diagnostic is the only exemption route, it caps at 50 mailboxes, and it ends March 31, 2027.
+        
+        ### What should we ask our IT provider or copier vendor?
+        
+        Ask one question and require a written answer: show us the list of every sender still using password sign-in, and the fix and date for each one. If the answer is a shrug, that is your January risk in one sentence.
+        
+        ## The January checklist
+        
+        1. Pull the SMTP AUTH Clients Submission report and export every Basic Auth sender.
+        2. Assign each sender an owner, a recipient type (internal or external), and a fix from the table above.
+        3. Fix the customer-facing senders first: invoices, statements, signed documents, and alerts someone acts on.
+        4. Use the exemption only for senders with a scheduled permanent fix, and record the March 31, 2027 end date.
+        5. Re-run the report after each fix and confirm zero Basic Auth senders remain before the end of January 2027.
+        
+        Veracity Technologies in Minnetonka helps Twin Cities construction, manufacturing, financial services, and high-compliance firms find quiet failure points like this one before they stop work. If you want a second set of eyes on your sender list, start with a free Business Technology Assessment. Call (952) 941-7333. Wish to learn more? Reach out today.
+        
+        Managed IT services: https://www.veracitytechmn.com/services/managed-it-services. Manufacturing IT support: https://www.veracitytechmn.com/industries/manufacturing-it-support. Related: Business email compromise: https://www.veracitytechmn.com/resources/business-email-compromise.
+        
+        Sources: Microsoft 365 Messaging Team, Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon, December 16, 2026, techcommunity.microsoft.com; Microsoft, Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline, updated December 2026; Microsoft Learn, SMTP AUTH clients report in the new EAC in Exchange Online; Microsoft Learn, How to set up a multifunction device or application to send email using Microsoft 365 or Office 365. Status checked December 30, 2026."""}
 ]
