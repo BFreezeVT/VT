@@ -8,7 +8,7 @@ import SiteHeader from "../../components/SiteHeader";
 import SiteFooter from "../../components/SiteFooter";
 
 const HOME_TITLE = "Veracity Technologies | AI-Powered Cybersecurity & Managed IT";
-const HOME_DESC = "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant, CMMC registered. Free assessment available.";
+const HOME_DESC = "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Free assessment available.";
 const HOME_CANONICAL = "https://www.veracitytechmn.com/";
 
 function OfferNav() {

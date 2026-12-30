@@ -20,7 +20,7 @@ export default function ClientSuccess() {
     if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/client-success");
     return () => {
       document.title = "Veracity Technologies | AI-Powered Cybersecurity & Managed IT";
-      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2 compliant, CMMC registered. Free assessment available.");
+      if (metaDesc) metaDesc.setAttribute("content", "Managed IT & cybersecurity for Minnesota businesses, powered by AI and automation. SOC 2. Named to the CRN 2026 Managed Service Provider 500 and the 2026 MSP 501. Free assessment available.");
       if (canonical) canonical.setAttribute("href", "https://www.veracitytechmn.com/");
     };
   }, []);
