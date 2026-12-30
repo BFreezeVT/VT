@@ -35,9 +35,14 @@ MINI_PDF_BYTES = b"%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n2 0 obj
 MINI_PDF_B64 = base64.b64encode(MINI_PDF_BYTES).decode()
 NOT_A_PDF_B64 = base64.b64encode(b"hello world, not a pdf").decode()
 
-# CI environments without SMTP secrets configured can't actually send email - skip the one
-# test that requires a real send rather than failing the whole suite over missing credentials.
+# The one test that requires a real SMTP send is opt-in only. Merely having SMTP
+# credentials configured is not enough: in CI the mailbox provider can reject mail
+# from a GitHub runner (auth, IP reputation, app-password rotation), which failed
+# this whole check on every PR on 2026-12-30 while the backend was unchanged and
+# healthy. Set RUN_LIVE_SMTP_TESTS=1 explicitly for a manual live-send run; the
+# token, binding, rate-limit, and SMTP-not-configured (503) tests always run.
 SMTP_CONFIGURED = bool(os.environ.get("SMTP_HOST") and os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASS"))
+RUN_LIVE_SMTP_TESTS = SMTP_CONFIGURED and os.environ.get("RUN_LIVE_SMTP_TESTS") == "1"
 
 
 @pytest.fixture
@@ -201,7 +206,7 @@ class TestEmailReportSendAndRateLimit:
         _db.rate_limit_global_log.delete_many({})
         yield
 
-    @pytest.mark.skipif(not SMTP_CONFIGURED, reason="SMTP credentials not configured in this environment")
+    @pytest.mark.skipif(not RUN_LIVE_SMTP_TESTS, reason="live SMTP send test is opt-in: set RUN_LIVE_SMTP_TESTS=1 with working SMTP credentials")
     def test_valid_email_report_send_success(self, api_client):
         email = "test_reports_qa@example.com"
         lead_id, token = _create_matching_lead(api_client, email)
